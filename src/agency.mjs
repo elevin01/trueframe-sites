@@ -109,7 +109,7 @@ export function renderAgency(a, demos) {
 </main>
 
 <footer class="foot wrap">
-  <p>${esc(a.name)}</p>
+  <p>${esc(a.legal || a.name)}</p>
 </footer>
 </body>
 </html>
