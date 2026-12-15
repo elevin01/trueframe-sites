@@ -4,7 +4,7 @@ body{margin:0;font-family:"Schibsted Grotesk",system-ui,sans-serif;font-size:17p
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{line-height:1.12;margin:0 0 .5em;letter-spacing:-.02em}
-h1{font-size:clamp(2.2rem,5.2vw,4rem);font-weight:800;max-width:19ch}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;max-width:16ch}
 h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800}
 h3{font-size:1.1rem;font-weight:700;letter-spacing:-.01em}
 p{margin:0 0 1em}
@@ -57,7 +57,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .price-side{border-top:3px solid var(--ink);padding-top:16px}
 .price-side p{color:var(--soft)}
 
-.faq{max-width:780px}
+.faq details{max-width:780px}
 .faq details{border-top:1px solid var(--line);padding:6px 0}
 .faq details:last-of-type{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;font-weight:700;font-size:1.08rem;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}

@@ -77,7 +77,7 @@ ${
       <a class="btn btn-primary btn-lg" href="#estimate">Get a free estimate</a>
       <a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>
     </div>
-    <p class="hero-note">${esc(b.license)} ${esc(b.hours)}</p>
+    <p class="hero-note">${esc(b.license)}</p>
   </div>
 </section>
 
@@ -146,7 +146,7 @@ ${
     <div>
       <h2>${esc(d.about.title)}</h2>
       <p>${esc(d.about.text)}</p>
-      <p><a class="text-link" href="tel:${b.phoneHref}">Talk to us at ${esc(b.phone)}</a></p>
+      
     </div>
     <figure>${img(base, d.about.image, `${b.short} crew at work`, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
   </div>
@@ -155,8 +155,7 @@ ${
 <section id="areas" class="section section-tint">
   <div class="wrap areas">
     <h2>Where we work</h2>
-    <p>We work within about 30 minutes of ${esc(b.city)}, including:</p>
-    <ul class="area-list">${d.areas.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
+        <ul class="area-list">${d.areas.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
   </div>
 </section>
 
@@ -164,7 +163,7 @@ ${
   <div class="wrap estimate">
     <div>
       <h2>Get a free estimate</h2>
-      <p>Send a few details and we will call you back the same business day. If you would rather talk now, call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
+      <p>We call back the same business day. Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
       <p class="muted">${esc(b.hours)}</p>
     </div>
     <form class="form" id="estimate-form" novalidate>
@@ -174,12 +173,12 @@ ${
       <div class="field"><label for="f-type">Project</label><select id="f-type" name="type">${d.projectTypes
         .map((p) => `<option>${esc(p)}</option>`)
         .join("")}</select></div>
-      <div class="field field-wide"><label for="f-msg">Anything we should know? <span class="muted">(optional)</span></label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+      <div class="field field-wide"><label for="f-msg">Details <span class="muted">(optional)</span></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
       <p class="form-error" id="form-error" role="alert" hidden>Please add your name, a phone number and a 5-digit ZIP code so we can call you back.</p>
       <button class="btn btn-primary btn-lg field-wide" type="submit">Request my estimate</button>
       <div class="form-done field-wide" id="form-done" hidden role="status">
         <h3>Thanks, we have your request.</h3>
-        <p>${d.demo ? "This is a demo, so nothing was sent. On a live site the request goes straight to the owner's phone and inbox." : "We will call you back the same business day."}</p>
+        <p>${d.demo ? "Demo only, so nothing was sent." : "We will call you back the same business day."}</p>
       </div>
     </form>
   </div>

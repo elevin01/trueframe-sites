@@ -11,8 +11,8 @@
     "phoneHref": "+16145550142",
     "email": "office@example.com",
     "address": "Columbus, Ohio",
-    "hours": "Mon to Fri, 7 AM to 5 PM. Sat by appointment.",
-    "license": "Licensed and insured in Ohio. License no. on request.",
+    "hours": "Mon to Fri, 7 AM to 5 PM",
+    "license": "Licensed and insured in Ohio.",
     "founded": "Family-owned"
   },
   "theme": {
@@ -24,41 +24,123 @@
     "bodyFont": "Public Sans"
   },
   "hero": {
-    "headline": "Kitchens, baths and roofs for Columbus homes, built by one crew from first visit to final walkthrough.",
-    "sub": "We give you a written, line-item estimate within a week of the visit, and the same project lead answers your calls until the job is done.",
+    "headline": "Kitchens, baths and roofs for Columbus homes.",
+    "sub": "Free on-site estimate, in writing within a week. One project lead from start to finish.",
     "image": "hero"
   },
   "services": [
-    { "name": "Kitchen remodeling", "text": "Layouts, cabinets, counters, tile, lighting and plumbing, handled by our own crew and a licensed electrician and plumber we have worked with for years.", "image": "kitchen" },
-    { "name": "Bathroom remodeling", "text": "Walk-in showers, tub-to-shower conversions, new vanities and full gut renovations, with waterproofing done before any tile goes up." , "image": "bath"},
-    { "name": "Roof replacement and repair", "text": "Architectural shingle roofs, leak repairs and storm damage. We photograph the decking before the new roof goes on so you can see what was under it.", "image": "roof" },
-    { "name": "Basement finishing", "text": "Framing, insulation, drywall, flooring, egress windows and built-ins to turn the basement into a room the family uses.", "image": "basement" },
-    { "name": "Decks and outdoor living", "text": "Composite and wood decks, railings, steps and lighting, permitted and built to code.", "image": "deck" }
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile, lighting and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Walk-in showers, tub conversions and full renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Roof replacement and repair",
+      "text": "New roofs, leak repairs and storm damage.",
+      "image": "roof"
+    },
+    {
+      "name": "Basement finishing",
+      "text": "Turn an unfinished basement into usable space.",
+      "image": "basement"
+    },
+    {
+      "name": "Decks and outdoor living",
+      "text": "Composite and wood decks, built to code.",
+      "image": "deck"
+    }
   ],
   "projects": [
-    { "title": "Galley kitchen opened into the dining room", "where": "Clintonville", "image": "kitchen" },
-    { "title": "Tub replaced with a curbless walk-in shower", "where": "Upper Arlington", "image": "bath" },
-    { "title": "Full tear-off and new architectural shingle roof", "where": "Westerville", "image": "roof" },
-    { "title": "Unfinished basement turned into a family room", "where": "Dublin", "image": "basement" },
-    { "title": "Composite deck with lighting and wide stairs", "where": "Worthington", "image": "deck" }
+    {
+      "title": "Galley kitchen opened into the dining room",
+      "where": "Clintonville",
+      "image": "kitchen"
+    },
+    {
+      "title": "Tub replaced with a curbless walk-in shower",
+      "where": "Upper Arlington",
+      "image": "bath"
+    },
+    {
+      "title": "Full tear-off and new architectural shingle roof",
+      "where": "Westerville",
+      "image": "roof"
+    },
+    {
+      "title": "Unfinished basement turned into a family room",
+      "where": "Dublin",
+      "image": "basement"
+    },
+    {
+      "title": "Composite deck with lighting and wide stairs",
+      "where": "Worthington",
+      "image": "deck"
+    }
   ],
   "steps": [
-    { "name": "Call or send the form", "text": "Tell us what you want done. We call back the same business day to set up a visit." },
-    { "name": "Free on-site visit", "text": "The project lead measures, looks at what is behind the walls where we can, and talks through options and budget." },
-    { "name": "Written estimate", "text": "You get a line-item estimate and a start date. No pressure and no expiring discounts." },
-    { "name": "Build and walkthrough", "text": "One crew, a clean site every evening, and a final walkthrough where we fix anything on your list." }
+    {
+      "name": "Call or send the form",
+      "text": "We call back the same day."
+    },
+    {
+      "name": "Free visit",
+      "text": "We measure and talk through options."
+    },
+    {
+      "name": "Written estimate",
+      "text": "Line by line, with a start date."
+    },
+    {
+      "name": "Build",
+      "text": "Clean site daily and a final walkthrough."
+    }
   ],
-  "reviewsNote": "Sample reviews for this demo. A live site shows the company's own Google reviews.",
+  "reviewsNote": "Sample reviews for this demo.",
   "reviews": [
-    { "quote": "They found rot under the old shower pan that another company missed, showed us photos, and fixed it without turning it into a fight about money.", "name": "Sample review", "where": "Bathroom remodel" },
-    { "quote": "The crew cleaned up every single day. Our kids could still use the house while the kitchen was being done.", "name": "Sample review", "where": "Kitchen remodel" },
-    { "quote": "We got the estimate in writing, line by line, and the final bill matched it.", "name": "Sample review", "where": "Roof replacement" }
+    {
+      "quote": "They found rot under the old shower pan that another company missed, and fixed it without a fight about money.",
+      "name": "Sample review",
+      "where": "Bathroom"
+    },
+    {
+      "quote": "The crew cleaned up every single day.",
+      "name": "Sample review",
+      "where": "Kitchen"
+    },
+    {
+      "quote": "The final bill matched the written estimate.",
+      "name": "Sample review",
+      "where": "Roof"
+    }
   ],
   "about": {
     "title": "A small crew that answers its phone",
-    "text": "Kestrel is a family-owned remodeling company based in Columbus. We take on a limited number of projects at a time so that the person who gives you the estimate is the same person who runs your job. We pull the permits, we carry liability and workers' comp insurance, and we put the warranty in writing.",
+    "text": "Family-owned and based in Columbus. The person who gives you the estimate runs your job, and the warranty is in writing.",
     "image": "detail"
   },
-  "areas": ["Columbus", "Clintonville", "Dublin", "Gahanna", "Grandview Heights", "Hilliard", "New Albany", "Upper Arlington", "Westerville", "Worthington"],
-  "projectTypes": ["Kitchen", "Bathroom", "Roof", "Basement", "Deck", "Something else"]
+  "areas": [
+    "Columbus",
+    "Clintonville",
+    "Dublin",
+    "Gahanna",
+    "Grandview Heights",
+    "Hilliard",
+    "New Albany",
+    "Upper Arlington",
+    "Westerville",
+    "Worthington"
+  ],
+  "projectTypes": [
+    "Kitchen",
+    "Bathroom",
+    "Roof",
+    "Basement",
+    "Deck",
+    "Something else"
+  ]
 }
