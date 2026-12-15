@@ -1,0 +1,75 @@
+{
+  "slug": "gfs-contracting",
+  "mockup": true,
+  "business": {
+    "name": "GFS Contracting",
+    "short": "GFS Contracting",
+    "city": "Ronkonkoma",
+    "state": "NY",
+    "phone": "(631) 285-3476",
+    "phoneHref": "+16312853476",
+    "address": "Ronkonkoma, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Decks and porches in Ronkonkoma.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "deck",
+    "note": "Deck and porch specialists since 2017. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Decks",
+      "text": "New decks and deck rebuilds.",
+      "image": "deck"
+    },
+    {
+      "name": "Porches",
+      "text": "Covered and open front porches.",
+      "image": "porch"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Porches",
+      "image": "porch"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Decks",
+    "Porches",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

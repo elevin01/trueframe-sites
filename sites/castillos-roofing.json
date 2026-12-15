@@ -1,0 +1,75 @@
+{
+  "slug": "castillos-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Castillo's Roofing",
+    "short": "Castillo's Roofing",
+    "city": "New City",
+    "state": "NY",
+    "phone": "(845) 598-5099",
+    "phoneHref": "+18455985099",
+    "address": "New City, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing in New City, NY.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hero",
+    "note": "Roofing experience since 2003."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

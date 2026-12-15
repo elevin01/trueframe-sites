@@ -1,0 +1,95 @@
+{
+  "slug": "extreme-plumbing",
+  "mockup": true,
+  "business": {
+    "name": "Extreme Plumbing NY",
+    "short": "Extreme Plumbing NY",
+    "city": "Wantagh",
+    "state": "NY",
+    "phone": "(516) 586-3828",
+    "phoneHref": "+15165863828",
+    "address": "Wantagh, NY"
+  },
+  "theme": {
+    "ink": "#12283a",
+    "accent": "#0e7c86",
+    "surface": "#eef4f5",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Plumbing and heating in Wantagh.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "boiler",
+    "note": "Family-owned."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Plumbing",
+      "text": "Repairs, fixtures and new lines.",
+      "image": "bath"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Oil-to-gas conversions",
+      "text": "Switch your heating from oil to gas.",
+      "image": "boiler"
+    },
+    {
+      "name": "Generators",
+      "text": "Backup power for your home.",
+      "image": "panel"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Plumbing",
+      "image": "bath"
+    },
+    {
+      "title": "Heating",
+      "image": "hvac_tech"
+    },
+    {
+      "title": "Generators",
+      "image": "panel"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Plumbing",
+    "Heating",
+    "Oil-to-gas conversions",
+    "Generators",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

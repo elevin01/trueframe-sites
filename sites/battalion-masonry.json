@@ -1,0 +1,87 @@
+{
+  "slug": "battalion-masonry",
+  "mockup": true,
+  "business": {
+    "name": "Battalion Masonry & Landscape",
+    "short": "Battalion Masonry & Landscape",
+    "city": "Ronkonkoma",
+    "state": "NY",
+    "phone": "(516) 698-3826",
+    "phoneHref": "+15166983826",
+    "address": "Ronkonkoma, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Masonry, paving and landscape design in Ronkonkoma.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "In business since 2020."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Paving",
+      "text": "Paver patios, walkways and driveways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Landscape design",
+      "text": "Planting and outdoor layouts.",
+      "image": "pavers"
+    },
+    {
+      "name": "Tile",
+      "text": "Tile floors and walls.",
+      "image": "bath"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Masonry",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Paving",
+    "Masonry",
+    "Landscape design",
+    "Tile",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

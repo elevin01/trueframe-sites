@@ -33,9 +33,9 @@ export function renderContractor(d, { base = "../../", agency } = {}) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(b.name)} | ${esc(d.services.map((s) => s.name.split(" ")[0]).slice(0, 3).join(", "))} in ${esc(b.city)}, ${esc(b.state)}</title>
+<title>${esc(b.name)} | ${esc(d.services.slice(0, 2).map((s) => s.name).join(" and "))} in ${esc(b.city)}, ${esc(b.state)}</title>
 <meta name="description" content="${esc(d.hero.sub)}">
-${d.demo ? '<meta name="robots" content="noindex">' : ""}
+${d.demo || d.mockup ? '<meta name="robots" content="noindex">' : ""}
 <meta property="og:title" content="${esc(b.name)}">
 <meta property="og:description" content="${esc(d.hero.headline)}">
 <meta property="og:image" content="${base}img/${d.hero.image}-1200.jpg">
@@ -48,6 +48,8 @@ ${fontLink(t)}
 ${
   d.demo
     ? `<div class="demo-bar">This is a demo site by <a href="${base}">${esc(agency.name)}</a>. ${esc(b.name)} is a fictional company and the phone number is not in service.</div>`
+    : d.mockup
+    ? `<div class="demo-bar">A homepage mockup made by <a href="${base}">${esc(agency.name)}</a> for ${esc(b.name)}. Not the company's official site. Photos are placeholders.</div>`
     : ""
 }
 <header class="site-header">
@@ -56,12 +58,12 @@ ${
     <nav class="nav" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#work">Our work</a>
-      <a href="#about">About</a>
-      <a href="#areas">Areas</a>
+      ${d.about ? '<a href="#about">About</a>' : ""}
+      ${d.areas && d.areas.length ? '<a href="#areas">Areas</a>' : ""}
     </nav>
     <div class="header-cta">
       ${phoneLink}
-      <a class="btn btn-primary" href="#estimate">Free estimate</a>
+      <a class="btn btn-primary" href="#estimate">${esc(d.ctaShort || "Free estimate")}</a>
     </div>
   </div>
 </header>
@@ -74,16 +76,16 @@ ${
     <h1>${esc(d.hero.headline)}</h1>
     <p class="lede">${esc(d.hero.sub)}</p>
     <div class="hero-actions">
-      <a class="btn btn-primary btn-lg" href="#estimate">Get a free estimate</a>
+      <a class="btn btn-primary btn-lg" href="#estimate">${esc(d.cta || "Get a free estimate")}</a>
       <a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>
     </div>
-    <p class="hero-note">${esc(b.license)}</p>
+    ${d.hero.note || b.license ? `<p class="hero-note">${esc(d.hero.note || b.license)}</p>` : ""}
   </div>
 </section>
 
 <section id="services" class="section">
   <div class="wrap">
-    <h2>What we build</h2>
+    <h2>${esc(d.servicesTitle || "What we build")}</h2>
     <div class="services">
       <figure class="services-photo">
         ${img(base, d.services[0].image, d.services[0].name, { sizes: "(min-width: 900px) 45vw, 100vw" })}
@@ -102,7 +104,7 @@ ${
 <section id="work" class="section section-tint">
   <div class="wrap">
     <div class="section-head">
-      <h2>Recent projects</h2>
+      <h2>${esc(d.projectsTitle || "Recent projects")}</h2>
       <a class="text-link" href="#estimate">Start yours</a>
     </div>
     <div class="gallery">
@@ -110,7 +112,7 @@ ${
         .map(
           (p, i) => `<figure class="${i === 0 ? "g-big" : ""}">
         ${img(base, p.image, p.title, { sizes: i === 0 ? "(min-width: 900px) 60vw, 100vw" : "(min-width: 900px) 30vw, 100vw" })}
-        <figcaption><strong>${esc(p.title)}</strong><span>${esc(p.where)}</span></figcaption>
+        <figcaption><strong>${esc(p.title)}</strong>${p.where ? `<span>${esc(p.where)}</span>` : ""}</figcaption>
       </figure>`
         )
         .join("\n      ")}
@@ -118,16 +120,16 @@ ${
   </div>
 </section>
 
-<section class="section">
+${d.steps && d.steps.length ? `<section class="section">
   <div class="wrap">
     <h2>How a project goes</h2>
     <ol class="steps">
       ${d.steps.map((s) => `<li><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join("\n      ")}
     </ol>
   </div>
-</section>
+</section>` : ""}
 
-<section class="section section-ink">
+${d.reviews && d.reviews.length ? `<section class="section section-ink">
   <div class="wrap">
     <h2>What homeowners say</h2>
     <div class="reviews">
@@ -139,9 +141,9 @@ ${
     </div>
     ${d.reviewsNote ? `<p class="fine">${esc(d.reviewsNote)}</p>` : ""}
   </div>
-</section>
+</section>` : ""}
 
-<section id="about" class="section">
+${d.about ? `<section id="about" class="section">
   <div class="wrap about">
     <div>
       <h2>${esc(d.about.title)}</h2>
@@ -150,21 +152,21 @@ ${
     </div>
     <figure>${img(base, d.about.image, `${b.short} crew at work`, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
   </div>
-</section>
+</section>` : ""}
 
-<section id="areas" class="section section-tint">
+${d.areas && d.areas.length ? `<section id="areas" class="section section-tint">
   <div class="wrap areas">
     <h2>Where we work</h2>
         <ul class="area-list">${d.areas.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
   </div>
-</section>
+</section>` : ""}
 
 <section id="estimate" class="section">
   <div class="wrap estimate">
     <div>
-      <h2>Get a free estimate</h2>
-      <p>We call back the same business day. Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
-      <p class="muted">${esc(b.hours)}</p>
+      <h2>${esc(d.cta || "Get a free estimate")}</h2>
+      <p>${esc(d.estimateText || "We call back the same business day.")} Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
+      ${b.hours ? `<p class="muted">${esc(b.hours)}</p>` : ""}
     </div>
     <form class="form" id="estimate-form" novalidate>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
@@ -178,7 +180,7 @@ ${
       <button class="btn btn-primary btn-lg field-wide" type="submit">Request my estimate</button>
       <div class="form-done field-wide" id="form-done" hidden role="status">
         <h3>Thanks, we have your request.</h3>
-        <p>${d.demo ? "Demo only, so nothing was sent." : "We will call you back the same business day."}</p>
+        <p>${d.demo || d.mockup ? "This is a mockup, so nothing was sent." : "We will call you back soon."}</p>
       </div>
     </form>
   </div>
@@ -189,11 +191,11 @@ ${
   <div class="wrap footer-row">
     <div>
       <p class="brand">${esc(b.name)}</p>
-      <p>${esc(b.address)}<br>${esc(b.license)}</p>
+      <p>${esc(b.address)}${b.license ? `<br>${esc(b.license)}` : ""}</p>
     </div>
     <div>
       <p><a href="tel:${b.phoneHref}">${esc(b.phone)}</a></p>
-      <p>${esc(b.hours)}</p>
+      ${b.hours ? `<p>${esc(b.hours)}</p>` : ""}
     </div>
     <p class="fine">Website by <a href="${base}">${esc(agency.name)}</a></p>
   </div>
@@ -201,7 +203,7 @@ ${
 
 <div class="call-bar">
   <a class="btn btn-ghost-dark" href="tel:${b.phoneHref}">Call now</a>
-  <a class="btn btn-primary" href="#estimate">Free estimate</a>
+  <a class="btn btn-primary" href="#estimate">${esc(d.ctaShort || "Free estimate")}</a>
 </div>
 
 <script>

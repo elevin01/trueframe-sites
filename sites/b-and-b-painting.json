@@ -1,0 +1,81 @@
+{
+  "slug": "b-and-b-painting",
+  "mockup": true,
+  "business": {
+    "name": "B & B Painting By The Pro's",
+    "short": "B & B Painting By The Pro's",
+    "city": "Bay Shore",
+    "state": "NY",
+    "phone": "(516) 983-3842",
+    "phoneHref": "+15169833842",
+    "address": "Bay Shore, NY"
+  },
+  "theme": {
+    "ink": "#22262b",
+    "accent": "#2f6b4f",
+    "surface": "#f1f3f1",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Painting and deck waterproofing in Bay Shore.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "paint_ext",
+    "note": "Since 2000. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Interior painting",
+      "text": "Walls, ceilings and trim.",
+      "image": "paint_int"
+    },
+    {
+      "name": "Exterior painting",
+      "text": "Siding, trim and doors.",
+      "image": "paint_ext"
+    },
+    {
+      "name": "Deck waterproofing",
+      "text": "Sealing decks against weather.",
+      "image": "deck"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Interior painting",
+      "image": "paint_int"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Interior painting",
+    "Exterior painting",
+    "Deck waterproofing",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

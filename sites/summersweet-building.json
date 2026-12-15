@@ -1,0 +1,98 @@
+{
+  "slug": "summersweet-building",
+  "mockup": true,
+  "business": {
+    "name": "Summersweet Building",
+    "short": "Summersweet Building",
+    "city": "Middle Island",
+    "state": "NY",
+    "phone": "(631) 901-5365",
+    "phoneHref": "+16319015365",
+    "address": "Middle Island, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Kitchens, baths, decks and framing in Middle Island.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "cape",
+    "note": "Serving Middle Island and Ridge."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Decks",
+      "text": "New decks and deck rebuilds.",
+      "image": "deck"
+    },
+    {
+      "name": "Framing",
+      "text": "Framing for additions and renovations.",
+      "image": "detail"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Kitchen remodeling",
+      "image": "kitchen"
+    },
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    },
+    {
+      "title": "Decks",
+      "image": "deck"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [
+    "Middle Island",
+    "Ridge"
+  ],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Decks",
+    "Framing",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

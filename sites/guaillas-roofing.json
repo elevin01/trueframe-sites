@@ -1,0 +1,100 @@
+{
+  "slug": "guaillas-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Guaillas Roofing",
+    "short": "Guaillas Roofing",
+    "city": "Middletown",
+    "state": "NY",
+    "phone": "(845) 648-7140",
+    "phoneHref": "+18456487140",
+    "address": "Middletown, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, siding and gutters in Middletown.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "metal_roof",
+    "note": "Rated 4.9 stars on 224 Google reviews. In business since 2010."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Siding",
+    "Gutters",
+    "Something else"
+  ],
+  "about": {
+    "title": "Even a 200-year-old barn",
+    "text": "Guaillas has been roofing around Middletown since 2010, including saving the roof of a 200-year-old barn.",
+    "image": "gutters"
+  },
+  "servicesTitle": "What we do"
+}

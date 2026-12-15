@@ -1,0 +1,101 @@
+{
+  "slug": "teall-painting",
+  "mockup": true,
+  "business": {
+    "name": "Teall Painting",
+    "short": "Teall Painting",
+    "city": "Huntington Station",
+    "state": "NY",
+    "phone": "(516) 522-4681",
+    "phoneHref": "+15165224681",
+    "address": "Huntington Station, NY"
+  },
+  "theme": {
+    "ink": "#22262b",
+    "accent": "#2f6b4f",
+    "surface": "#f1f3f1",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Painting inside and out in Huntington Station.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "paint_ext",
+    "note": "Every job is backed by a 2-year warranty."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Interior painting",
+      "text": "Walls, ceilings and trim.",
+      "image": "paint_int"
+    },
+    {
+      "name": "Exterior painting",
+      "text": "Siding, trim and doors.",
+      "image": "paint_ext"
+    },
+    {
+      "name": "Cabinet painting",
+      "text": "A new look for your kitchen without replacing cabinets.",
+      "image": "cabinets"
+    },
+    {
+      "name": "Drywall",
+      "text": "Drywall repair and finishing before paint.",
+      "image": "paint_int"
+    },
+    {
+      "name": "Deck refinishing",
+      "text": "Cleaning, staining and sealing decks.",
+      "image": "deck"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Interior painting",
+      "image": "paint_int"
+    },
+    {
+      "title": "Cabinet painting",
+      "image": "cabinets"
+    },
+    {
+      "title": "Deck refinishing",
+      "image": "deck"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Interior painting",
+    "Exterior painting",
+    "Cabinet painting",
+    "Drywall",
+    "Deck refinishing",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

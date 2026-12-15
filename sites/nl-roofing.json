@@ -1,0 +1,95 @@
+{
+  "slug": "nl-roofing",
+  "mockup": true,
+  "business": {
+    "name": "NL Roofing & Carpentry",
+    "short": "NL Roofing & Carpentry",
+    "city": "Middletown",
+    "state": "NY",
+    "phone": "(646) 509-4534",
+    "phoneHref": "+16465094534",
+    "address": "Middletown, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, siding and carpentry in Middletown.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "siding",
+    "note": "Rated 4.9 from 45 reviews. More than 12 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Carpentry",
+      "text": "Trim, framing and repair carpentry.",
+      "image": "detail"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Carpentry",
+      "image": "detail"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Siding",
+    "Carpentry",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

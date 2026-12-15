@@ -1,0 +1,86 @@
+{
+  "slug": "sk-temperature",
+  "mockup": true,
+  "business": {
+    "name": "SK Temperature Control",
+    "short": "SK Temperature Control",
+    "city": "Commack",
+    "state": "NY",
+    "phone": "(631) 388-3315",
+    "phoneHref": "+16313883315",
+    "address": "Commack, NY"
+  },
+  "theme": {
+    "ink": "#0f2a3d",
+    "accent": "#1d6fd1",
+    "surface": "#eef3f7",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Heating, cooling and plumbing in Commack.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "ac_unit",
+    "note": "Founded in 2012. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Plumbing",
+      "text": "Repairs, fixtures and new lines.",
+      "image": "bath"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Heating",
+      "image": "hvac_tech"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Heating",
+    "Air conditioning",
+    "Plumbing",
+    "Something else"
+  ],
+  "about": {
+    "title": "Clear prices, up front",
+    "text": "SK Temperature Control lists its HVAC pricing openly, so you know the cost before work starts.",
+    "image": "bath"
+  },
+  "servicesTitle": "What we do"
+}

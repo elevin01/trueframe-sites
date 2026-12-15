@@ -1,0 +1,75 @@
+{
+  "slug": "complete-quality-electric",
+  "mockup": true,
+  "business": {
+    "name": "Complete Quality Electric",
+    "short": "Complete Quality Electric",
+    "city": "Levittown",
+    "state": "NY",
+    "phone": "(516) 305-2579",
+    "phoneHref": "+15163052579",
+    "address": "Levittown, NY"
+  },
+  "theme": {
+    "ink": "#1a1d24",
+    "accent": "#d18a00",
+    "surface": "#f4f3ef",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#1a1d24"
+  },
+  "hero": {
+    "headline": "Electrical work for homes and businesses in Levittown.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "lighting",
+    "note": "Since 2003. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Residential electrical",
+      "text": "Panels, wiring, lighting and repairs for homes.",
+      "image": "panel"
+    },
+    {
+      "name": "Commercial electrical",
+      "text": "Electrical work for businesses.",
+      "image": "lighting"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Residential electrical",
+      "image": "panel"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Residential electrical",
+    "Commercial electrical",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}

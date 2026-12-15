@@ -1,0 +1,95 @@
+{
+  "slug": "gonzales-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Gonzales Roofing & Gutters",
+    "short": "Gonzales Roofing & Gutters",
+    "city": "Middletown",
+    "state": "NY",
+    "phone": "(845) 381-0384",
+    "phoneHref": "+18453810384",
+    "address": "Middletown, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofs and gutters in Middletown.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "metal_roof",
+    "note": "Rated 4.9 stars on 318 Google reviews. More than 15 years in business."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Metal roofs",
+      "text": "Standing seam and other metal roofing.",
+      "image": "metal_roof"
+    },
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Gutters and gutter guards",
+      "text": "Seamless gutters and guards that keep debris out.",
+      "image": "gutters"
+    },
+    {
+      "name": "Insurance claims",
+      "text": "Help with storm damage insurance claims.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "projects": [
+    {
+      "title": "Flat roofs",
+      "image": "roof"
+    },
+    {
+      "title": "Gutters and gutter guards",
+      "image": "gutters"
+    },
+    {
+      "title": "Insurance claims",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Metal roofs",
+    "Flat roofs",
+    "Gutters and gutter guards",
+    "Insurance claims",
+    "Something else"
+  ],
+  "servicesTitle": "What we do"
+}
