@@ -57,6 +57,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .amount{font-size:clamp(3rem,7vw,5rem);font-weight:800;letter-spacing:-.04em;line-height:1;margin:.1em 0 .3em}
 .price-side{border-top:3px solid var(--ink);padding-top:16px}
 .price-side p{color:var(--soft)}
+.founding{margin-bottom:28px}
 
 .faq{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start}
 .faq details{border-top:1px solid var(--line);padding:6px 0}
