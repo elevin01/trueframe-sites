@@ -26,7 +26,7 @@ export function renderAgency(a, demos) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(a.name)} | Websites for remodelers, roofers and HVAC companies</title>
-<meta name="description" content="Fixed-price websites for home-improvement contractors. ${esc(a.price)}, written for you, built for phones, live in about three weeks.">
+<meta name="description" content="Fixed-price websites for home-improvement contractors. ${esc(a.price)}, written for you, built for phones, live in about a week.">
 <meta property="og:title" content="${esc(a.name)}">
 <meta property="og:description" content="Fixed-price websites for home-improvement contractors.">
 <meta property="og:image" content="img/hero-1200.jpg">
@@ -45,21 +45,22 @@ export function renderAgency(a, demos) {
 
 <main>
 <section class="hero wrap">
+<div class="hero-text">
   <h1>Websites that get contractors more calls.</h1>
-  <p class="lede">For remodelers, roofers and HVAC companies. ${esc(a.price)} fixed, live in about three weeks.</p>
+  <p class="lede">For remodelers, roofers and HVAC companies. ${esc(a.price)} fixed, live in about a week.</p>
   <div class="actions">
     <a class="btn btn-lg" href="#mockup">Get a free homepage mockup</a>
     <a class="link" href="demo/${demo.slug}/">See a finished demo site</a>
   </div>
-</section>
-
-<section class="wrap showcase">
+</div>
+<div class="hero-demo">
   <a class="frame" href="demo/${demo.slug}/" aria-label="Open the ${esc(demo.business.name)} demo site">
     <div class="frame-bar"><span></span><span></span><span></span><em>Demo site</em></div>
     <img src="img/hero-1200.jpg" srcset="img/hero-640.jpg 640w, img/hero-1200.jpg 1200w, img/hero-1920.jpg 1920w" sizes="(min-width:1180px) 1100px, 100vw" alt="Homepage of the ${esc(demo.business.name)} demo site" width="1200" height="675">
     <div class="frame-copy"><strong>${esc(demo.business.name)}</strong><span>${esc(demo.hero.headline)}</span></div>
   </a>
   <p class="caption">A demo for a fictional remodeler. Try it on your phone.</p>
+</div>
 </section>
 
 <section id="included" class="section wrap">
@@ -96,7 +97,9 @@ export function renderAgency(a, demos) {
 
 <section id="faq" class="section wrap faq">
   <h2>Questions</h2>
+  <div>
   ${faqs.map(([q, ans]) => `<details><summary>${esc(q)}</summary><p>${esc(ans)}</p></details>`).join("\n  ")}
+  </div>
 </section>
 
 <section id="mockup" class="section cta">

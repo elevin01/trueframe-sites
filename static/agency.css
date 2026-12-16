@@ -25,7 +25,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .top nav a{text-decoration:none;font-weight:500;color:var(--soft)}
 .top nav a:hover{color:var(--ink)}
 
-.hero{padding:84px 0 40px}
+.hero{padding:72px 0 40px;display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,4.4vw,3.6rem)}
 .lede{font-size:1.2rem;color:var(--soft);max-width:58ch}
 .actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 28px;margin-top:28px}
 
@@ -35,9 +36,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .frame-bar span{width:10px;height:10px;border-radius:50%;background:#cfd5da}
 .frame-bar em{font-style:normal;font-size:.8rem;color:var(--soft);margin-left:12px}
 .frame img{width:100%;aspect-ratio:16/8;object-fit:cover}
-.frame-copy{position:absolute;left:0;right:0;bottom:0;padding:48px 32px 28px;color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75))}
+.frame-copy{position:absolute;left:0;right:0;bottom:0;padding:40px 24px 20px;color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75))}
 .frame-copy strong{display:block;font-size:.95rem;margin-bottom:4px}
-.frame-copy span{display:block;font-size:clamp(1.1rem,2.2vw,1.7rem);font-weight:800;line-height:1.2;max-width:30ch}
+.frame-copy span{display:block;font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;line-height:1.2;max-width:30ch}
 .caption{font-size:.92rem;color:var(--soft);margin-top:12px}
 
 .section{padding:80px 0}
@@ -57,7 +58,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .price-side{border-top:3px solid var(--ink);padding-top:16px}
 .price-side p{color:var(--soft)}
 
-.faq details{max-width:780px}
+.faq{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start}
 .faq details{border-top:1px solid var(--line);padding:6px 0}
 .faq details:last-of-type{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;font-weight:700;font-size:1.08rem;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -67,14 +68,17 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .faq details p{color:var(--soft);margin:0 0 16px}
 
 .cta{background:var(--ink);color:#fff}
-.cta p{max-width:56ch;color:#c9d0d5;font-size:1.1rem}
+.cta{text-align:center}
+.cta p{max-width:56ch;margin-inline:auto;color:#c9d0d5;font-size:1.1rem}
 .foot{padding:28px 0 40px;color:var(--soft);font-size:.9rem}
 
 @media (max-width:860px){
   .top nav{display:none}
   .top-row{justify-content:space-between}
   .hero{padding:56px 0 28px}
-  .included,.price{grid-template-columns:1fr}
+  .included,.price,.hero,.faq{grid-template-columns:1fr}
+  .hero{gap:32px}
+  .faq{gap:16px}
   .steps{grid-template-columns:1fr 1fr}
   .frame-copy{position:static;background:var(--ink);padding:18px 20px}
   .section{padding:60px 0}
