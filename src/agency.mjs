@@ -86,8 +86,8 @@ export function renderAgency(a, demos) {
 <section id="price" class="section wrap price">
   <div class="price-main">
     ${a.special ? `<h2>${esc(a.special.name)}</h2>
-    <p class="amount">${esc(a.special.price)} <s class="was">${esc(a.price)}</s></p>
-    <p>Book by ${esc(a.special.deadline)}. Limited to ${esc(a.special.spots)} projects. Half to start, half at launch.</p>` : `<h2>One fixed price</h2>
+    <p class="amount">${esc(a.special.price)}</p>
+    <p>Book by ${esc(a.special.deadline)} and launch before the spring rush. Limited to ${esc(a.special.spots)} projects. After that the price is ${esc(a.price)}.</p>` : `<h2>One fixed price</h2>
     <p class="amount">${esc(a.price)}</p>
     <p>Half to start, half at launch.</p>`}
     <a class="btn btn-lg" href="#mockup">Get a free mockup first</a>
