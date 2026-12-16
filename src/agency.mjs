@@ -48,6 +48,7 @@ export function renderAgency(a, demos) {
 <div class="hero-text">
   <h1>Websites that get contractors more calls.</h1>
   <p class="lede">For remodelers, roofers and HVAC companies. ${esc(a.price)} fixed, live in about a week.</p>
+  ${a.special ? `<p class="special-note"><strong>${esc(a.special.name)}:</strong> ${esc(a.special.price)} if you book by ${esc(a.special.deadline)}.</p>` : ""}
   <div class="actions">
     <a class="btn btn-lg" href="#mockup">Get a free homepage mockup</a>
     <a class="link" href="demo/${demo.slug}/">See a finished demo site</a>
@@ -64,7 +65,7 @@ export function renderAgency(a, demos) {
 </section>
 
 <section id="included" class="section wrap">
-  <h2>What you get for ${esc(a.price)}</h2>
+  <h2>What you get</h2>
   <dl class="included">
     ${included.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("\n    ")}
   </dl>
@@ -84,16 +85,14 @@ export function renderAgency(a, demos) {
 
 <section id="price" class="section wrap price">
   <div class="price-main">
-    <h2>One fixed price</h2>
+    ${a.special ? `<h2>${esc(a.special.name)}</h2>
+    <p class="amount">${esc(a.special.price)} <s class="was">${esc(a.price)}</s></p>
+    <p>Book by ${esc(a.special.deadline)}. Limited to ${esc(a.special.spots)} projects. Half to start, half at launch.</p>` : `<h2>One fixed price</h2>
     <p class="amount">${esc(a.price)}</p>
-    <p>Half to start, half at launch.</p>
+    <p>Half to start, half at launch.</p>`}
     <a class="btn btn-lg" href="#mockup">Get a free mockup first</a>
   </div>
   <div class="price-side">
-    ${a.foundingPrice ? `<div class="founding">
-      <h3>Founding clients: ${esc(a.foundingPrice)}</h3>
-      <p>For our first ${esc(a.foundingSpots)} clients, in exchange for a short review.</p>
-    </div>` : ""}
     <h3>Optional care plan, ${esc(a.carePrice)} a month</h3>
     <p>Hosting, updates and monthly edits. Cancel any time.</p>
   </div>
