@@ -90,6 +90,10 @@ export function renderAgency(a, demos) {
     <a class="btn btn-lg" href="#mockup">Get a free mockup first</a>
   </div>
   <div class="price-side">
+    ${a.foundingPrice ? `<div class="founding">
+      <h3>Founding clients: ${esc(a.foundingPrice)}</h3>
+      <p>For our first ${esc(a.foundingSpots)} clients, in exchange for a short review.</p>
+    </div>` : ""}
     <h3>Optional care plan, ${esc(a.carePrice)} a month</h3>
     <p>Hosting, updates and monthly edits. Cancel any time.</p>
   </div>
