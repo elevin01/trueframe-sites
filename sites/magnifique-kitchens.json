@@ -1,0 +1,81 @@
+{
+  "slug": "magnifique-kitchens",
+  "mockup": true,
+  "business": {
+    "name": "Magnifique Kitchens & Baths",
+    "short": "Magnifique Kitchens & Baths",
+    "city": "Mount Vernon",
+    "state": "NY",
+    "phone": "(914) 297-2173",
+    "phoneHref": "+19142972173",
+    "address": "Mount Vernon, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Kitchens and baths in Mount Vernon.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "kitchen",
+    "note": "Kitchen and bath renovations."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Kitchen cabinets",
+      "text": "Cabinet lines and door styles for your kitchen.",
+      "image": "cabinets"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Kitchen cabinets",
+    "Something else"
+  ]
+}

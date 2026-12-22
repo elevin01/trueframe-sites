@@ -1,0 +1,101 @@
+{
+  "slug": "american-supreme",
+  "mockup": true,
+  "business": {
+    "name": "American Supreme Construction",
+    "short": "American Supreme Construction",
+    "city": "Lodi",
+    "state": "NJ",
+    "phone": "(201) 414-0258",
+    "phoneHref": "+12014140258",
+    "address": "Lodi, NJ"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, masonry and decks in Lodi.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "deck",
+    "note": "BBB accredited, A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Decks",
+      "text": "New decks and deck rebuilds.",
+      "image": "deck"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    },
+    {
+      "title": "Masonry",
+      "image": "stone"
+    },
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Decks",
+    "Bathroom remodeling",
+    "Masonry",
+    "Roof replacement",
+    "Siding",
+    "Something else"
+  ]
+}

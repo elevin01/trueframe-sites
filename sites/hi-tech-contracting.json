@@ -1,0 +1,87 @@
+{
+  "slug": "hi-tech-contracting",
+  "mockup": true,
+  "business": {
+    "name": "Hi Tech Contracting & Restoration",
+    "short": "Hi Tech Contracting & Restoration",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(718) 510-6000",
+    "phoneHref": "+17185106000",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Masonry, roofing and restoration in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "stone",
+    "note": "Founded in 2014. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Brickwork and pointing",
+      "text": "Brick repair, pointing and restoration.",
+      "image": "stone"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Flat roofs",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Brickwork and pointing",
+    "Waterproofing",
+    "Flat roofs",
+    "Sidewalks and concrete",
+    "Something else"
+  ]
+}

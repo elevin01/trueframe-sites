@@ -1,0 +1,101 @@
+{
+  "slug": "affordable-roofing-si",
+  "mockup": true,
+  "business": {
+    "name": "Affordable Roofing and Gutters",
+    "short": "Affordable Roofing and Gutters",
+    "city": "Staten Island",
+    "state": "NY",
+    "phone": "(917) 355-1875",
+    "phoneHref": "+19173551875",
+    "address": "Staten Island, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofs, gutters and siding in Staten Island.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "gutters",
+    "note": "More than 30 years of experience. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Gutters and gutter guards",
+      "text": "Seamless gutters and guards that keep debris out.",
+      "image": "gutters"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Skylights",
+      "text": "Skylight installs and repair.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Gutters and gutter guards",
+    "Siding",
+    "Skylights",
+    "Something else"
+  ]
+}

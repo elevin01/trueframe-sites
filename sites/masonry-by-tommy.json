@@ -1,0 +1,87 @@
+{
+  "slug": "masonry-by-tommy",
+  "mockup": true,
+  "business": {
+    "name": "Masonry by Tommy",
+    "short": "Masonry by Tommy",
+    "city": "Lodi",
+    "state": "NJ",
+    "phone": "(862) 668-0439",
+    "phoneHref": "+18626680439",
+    "address": "Lodi, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Pavers, walls and masonry in Lodi.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "BBB A+ rating. Accredited since 2018."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Driveways and patios",
+      "text": "Paver driveways, patios and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Retaining walls",
+      "text": "Walls that hold the grade and look right.",
+      "image": "stone"
+    },
+    {
+      "name": "Drainage",
+      "text": "Drainage systems that move water away.",
+      "image": "pavers"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Retaining walls",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Driveways and patios",
+    "Retaining walls",
+    "Drainage",
+    "Sidewalks and concrete",
+    "Something else"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "brick-tech",
+  "mockup": true,
+  "business": {
+    "name": "Brick Tech Contracting",
+    "short": "Brick Tech Contracting",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(718) 200-0699",
+    "phoneHref": "+17182000699",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Masonry and waterproofing in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "stone",
+    "note": "More than 30 years of family construction experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Brickwork and pointing",
+      "text": "Brick repair, pointing and restoration.",
+      "image": "stone"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Retaining walls",
+      "text": "Walls that hold the grade and look right.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Sidewalks and concrete",
+      "image": "pavers"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Brickwork and pointing",
+    "Sidewalks and concrete",
+    "Waterproofing",
+    "Retaining walls",
+    "Something else"
+  ]
+}
