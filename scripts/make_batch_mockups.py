@@ -50,6 +50,29 @@ S = {  # service name -> (line, image)
  "Masonry": ("Steps, walls and stonework.", "stone"),
  "Landscape design": ("Planting and outdoor layouts.", "pavers"),
  "Tile": ("Tile floors and walls.", "bath"),
+ "Shingle roofs": ("Asphalt shingle roofs, new and replaced.", "roof"),
+ "Slate and tile roofs": ("Repair and restoration of slate, tile and wood shingle roofs.", "roof"),
+ "Copper work": ("Copper roofing, flashing and repairs.", "metal_roof"),
+ "Commercial roofing": ("Roofing for commercial buildings.", "metal_roof"),
+ "Skylights": ("Skylight installs and repair.", "hero"),
+ "Chimney repair": ("Chimney repairs and flashing.", "stone"),
+ "Windows": ("Replacement windows.", "cape"),
+ "Doors": ("Entry and exterior doors.", "porch"),
+ "Additions": ("More space, from one room to a full level.", "cape"),
+ "Basement remodeling": ("Finished, usable basements.", "basement"),
+ "Exterior carpentry": ("Siding, trim and historic exterior details.", "detail"),
+ "Waterproofing": ("Keeping water out of walls and foundations.", "stone"),
+ "Brickwork and pointing": ("Brick repair, pointing and restoration.", "stone"),
+ "Sidewalks and concrete": ("Sidewalks, steps and concrete repair.", "pavers"),
+ "Driveways and patios": ("Paver driveways, patios and walkways.", "pavers"),
+ "Retaining walls": ("Walls that hold the grade and look right.", "stone"),
+ "Drainage": ("Drainage systems that move water away.", "pavers"),
+ "Drain and sewer": ("Drain cleaning, camera inspections and sewer lines.", "bath"),
+ "Bathroom plumbing": ("Sinks, showers, toilets and fixtures.", "bath"),
+ "Residential fencing": ("Wood, chain link, steel and aluminum fences.", "fence"),
+ "Commercial fencing": ("Fencing for businesses and properties.", "railing"),
+ "Automatic gates": ("Gate operators, service and maintenance.", "railing"),
+ "Kitchen cabinets": ("Cabinet lines and door styles for your kitchen.", "cabinets"),
 }
 # slug: (short name, theme, headline, hero image, services, note, about or None, areas)
 P = {
@@ -73,16 +96,42 @@ P = {
  "everything-custom-by-david": ("Everything Custom by David", "remodel", "Kitchens, baths and decks in Huntington Station.", "kitchen", ["Kitchen remodeling", "Bathroom remodeling", "Decks"], "In business since 2018.", None, []),
  "valdez-painting": ("Valdez Painting", "paint", "Painting in Amityville.", "paint_ext", ["Interior painting", "Exterior painting"], "In business since 2021.", None, []),
  "nl-roofing": ("NL Roofing & Carpentry", "roof", "Roofing, siding and carpentry in Middletown.", "siding", ["Roof replacement", "Roof repair", "Siding", "Carpentry"], "Rated 4.9 from 45 reviews. More than 12 years of experience.", None, []),
+# Batch 2, facts checked on each company's own site 2026-12-22.
+ "lela-roofing": ("Lela Construction", "roof", "Roofing in Staten Island.", "hero", ["Roof replacement", "Roof repair"], "Residential and commercial roofing. BBB A+ rating.", None, []),
+ "tristate-building-renovation": ("Tristate Buildings Renovation", "mason", "Roofing, masonry and restoration in the Bronx.", "stone", ["Masonry", "Roof repair", "Waterproofing", "Sidewalks and concrete"], "More than 25 years of Bronx construction experience.", None, []),
+ "ernest-and-sons": ("Ernest & Sons", "mason", "Masonry, paving and contracting in West Orange.", "pavers", ["Masonry", "Sidewalks and concrete", "Chimney repair", "Home remodeling"], "BBB A+ rating. Accredited since 2008.", None, []),
+ "roccos-roofing": ("Rocco's All Type Roofing", "roof", "Shingle, flat and rubber roofs in Brooklyn.", "roof", ["Shingle roofs", "Flat roofs", "Roof repair", "Skylights", "Gutters"], "More than 40 years of roofing experience.", None, []),
+ "jay-cue-construction": ("Jay-Cue Construction", "remodel", "Kitchens, baths and additions in North Bergen.", "kitchen", ["Kitchen remodeling", "Bathroom remodeling", "Additions", "Siding"], "A tradition of quality and dependability since 1976.", None, []),
+ "windheim-plumbing": ("Windheim Plumbing & Heating", "plumb", "Plumbing and heating in Nutley since 1911.", "boiler", ["Plumbing", "Heating", "Drain and sewer", "Boilers and water heaters", "Oil-to-gas conversions"], "More than 100 years of experience.", None, []),
+ "affordable-roofing-si": ("Affordable Roofing and Gutters", "roof", "Roofs, gutters and siding in Staten Island.", "gutters", ["Roof replacement", "Roof repair", "Gutters and gutter guards", "Siding", "Skylights"], "More than 30 years of experience. BBB A+ rating.", None, []),
+ "sam-allen": ("Sam Allen Corp.", "remodel", "Remodeling and roofing in the Bronx.", "bath", ["Kitchen remodeling", "Bathroom remodeling", "Home remodeling", "Roof repair"], "BBB accredited, A+ rating.", None, []),
+ "american-secured-fence": ("American Secured Fencing", "fence", "Fences and automatic gates in the Bronx.", "fence", ["Residential fencing", "Commercial fencing", "Automatic gates"], "More than 20 years in fencing. BBB A+ rating.", None, []),
+ "nys-finest-roofing": ("NY's Finest Roofing and Siding", "roof", "Roofing and siding in Massapequa.", "siding", ["Roof replacement", "Flat roofs", "Siding", "Gutters", "Windows"], "More than 25 years of experience.", None, []),
+ "jims-roofing-repair": ("Jim's Roofing Repair", "roof", "Roof and chimney repair in Bergenfield.", "hero", ["Roof repair", "Roof replacement", "Chimney repair", "Gutters"], "In business since 2001. BBB A+ rating.", None, []),
+ "jamar-construction": ("Jamar Construction", "remodel", "Siding, windows and roofing in Glen Rock.", "siding", ["Siding", "Windows", "Roof replacement", "Doors", "Decks"], "Family-run since 1987. BBB A+ rating.", None, []),
+ "debenedetto-masonry": ("A. DeBenedetto Construction", "mason", "Masonry, paving and waterproofing in Wayne.", "pavers", ["Masonry", "Paving", "Waterproofing", "Home remodeling"], "In business since 1952.", None, []),
+ "reynolds-plumbing": ("Reynolds Plumbing & Heating", "plumb", "Plumbing and heating in Cranford since 1930.", "boiler", ["Plumbing", "Heating"], "Founded in 1930 by Floyd Reynolds.", None, []),
+ "tiger-roofing": ("Tiger Roofing", "roof", "Roofing, siding and gutters in Cedar Knolls.", "metal_roof", ["Roof replacement", "Commercial roofing", "Siding", "Gutters"], "Roofing since 1978. BBB A+ rating.", None, []),
+ "peter-traub-roofing": ("Peter W. Traub Roofing & Carpentry", "roof", "Slate, copper and historic roofs in Berkeley Heights.", "roof", ["Slate and tile roofs", "Copper work", "Gutters", "Chimney repair", "Exterior carpentry"], "Established in 1985. BBB A+ rating.", None, []),
+ "magnifique-kitchens": ("Magnifique Kitchens & Baths", "remodel", "Kitchens and baths in Mount Vernon.", "kitchen", ["Kitchen remodeling", "Bathroom remodeling", "Kitchen cabinets"], "Kitchen and bath renovations.", None, []),
+ "nunez-construction": ("Nunez Construction and Painting", "remodel", "Remodeling and painting in Flushing.", "basement", ["Kitchen remodeling", "Bathroom remodeling", "Basement remodeling", "Interior painting", "Exterior painting"], "BBB accredited, A+ rating.", None, []),
+ "primary-plumbing": ("Primary Plumbing & Heating", "plumb", "Plumbing and heating in Dyker Heights.", "boiler", ["Plumbing", "Heating"], "BBB A+ rating. Accredited since 2013.", None, []),
+ "picture-perfect-plumbing": ("Picture Perfect Plumbing and Heating", "plumb", "Plumbing, heating and cooling in Brooklyn.", "bath", ["Plumbing", "Bathroom plumbing", "Boilers and water heaters", "Air conditioning"], "Family-owned. BBB A+ rating.", None, []),
+ "elite-roofing": ("Elite Roofing Contractor", "roof", "Roofing in Jersey City and Hudson County.", "roof", ["Shingle roofs", "Flat roofs", "Gutters", "Skylights", "Copper work"], "Serving Hudson County for more than 40 years.", None, []),
+ "masonry-by-tommy": ("Masonry by Tommy", "mason", "Pavers, walls and masonry in Lodi.", "pavers", ["Driveways and patios", "Retaining walls", "Drainage", "Sidewalks and concrete"], "BBB A+ rating. Accredited since 2018.", None, []),
+ "hi-tech-contracting": ("Hi Tech Contracting & Restoration", "mason", "Masonry, roofing and restoration in Brooklyn.", "stone", ["Brickwork and pointing", "Waterproofing", "Flat roofs", "Sidewalks and concrete"], "Founded in 2014. BBB A+ rating.", None, []),
+ "brick-tech": ("Brick Tech Contracting", "mason", "Masonry and waterproofing in Brooklyn.", "stone", ["Brickwork and pointing", "Sidewalks and concrete", "Waterproofing", "Retaining walls"], "More than 30 years of family construction experience.", None, []),
+ "american-supreme": ("American Supreme Construction", "remodel", "Roofing, masonry and decks in Lodi.", "deck", ["Decks", "Bathroom remodeling", "Masonry", "Roof replacement", "Siding"], "BBB accredited, A+ rating.", None, []),
 }
-assert set(P) == set(rows), set(rows) ^ set(P)
+assert set(rows) <= set(P), set(rows) - set(P)
 STEPS = [
  {"name": "Call or send the form", "text": "Tell us about the job."},
  {"name": "We take a look", "text": "We see the job and answer questions."},
  {"name": "Your estimate", "text": "A clear price before work starts."},
  {"name": "The work", "text": "Done, cleaned up and checked with you."},
 ]
-for slug, (short, theme, headline, hero, services, note, about, areas) in P.items():
-    r = rows[slug]
+for slug, r in rows.items():
+    short, theme, headline, hero, services, note, about, areas = P[slug]
     city, state = r["city"].rsplit(" ", 1)
     digits = re.sub(r"\D", "", r["phone"])
     svc = [{"name": n, "text": S[n][0], "image": S[n][1]} for n in services]
@@ -111,4 +160,4 @@ for slug, (short, theme, headline, hero, services, note, about, areas) in P.item
     }
     if about: d["about"] = {"title": about[0], "text": about[1], "image": svc[-1]["image"]}
     json.dump(d, open(f"{out}/{slug}.json", "w"), indent=2)
-print(len(P), "written")
+print(len(rows), "written")

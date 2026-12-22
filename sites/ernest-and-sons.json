@@ -1,0 +1,87 @@
+{
+  "slug": "ernest-and-sons",
+  "mockup": true,
+  "business": {
+    "name": "Ernest & Sons",
+    "short": "Ernest & Sons",
+    "city": "West Orange",
+    "state": "NJ",
+    "phone": "(973) 669-3779",
+    "phoneHref": "+19736693779",
+    "address": "West Orange, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Masonry, paving and contracting in West Orange.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "BBB A+ rating. Accredited since 2008."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    },
+    {
+      "name": "Chimney repair",
+      "text": "Chimney repairs and flashing.",
+      "image": "stone"
+    },
+    {
+      "name": "Home remodeling",
+      "text": "Renovations and repairs around the house.",
+      "image": "basement"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Masonry",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Masonry",
+    "Sidewalks and concrete",
+    "Chimney repair",
+    "Home remodeling",
+    "Something else"
+  ]
+}

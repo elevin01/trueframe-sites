@@ -1,0 +1,75 @@
+{
+  "slug": "lela-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Lela Construction",
+    "short": "Lela Construction",
+    "city": "Staten Island",
+    "state": "NY",
+    "phone": "(917) 743-6555",
+    "phoneHref": "+19177436555",
+    "address": "Staten Island, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing in Staten Island.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hero",
+    "note": "Residential and commercial roofing. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Something else"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "debenedetto-masonry",
+  "mockup": true,
+  "business": {
+    "name": "A. DeBenedetto Construction",
+    "short": "A. DeBenedetto Construction",
+    "city": "Wayne",
+    "state": "NJ",
+    "phone": "(973) 751-0673",
+    "phoneHref": "+19737510673",
+    "address": "Wayne, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Masonry, paving and waterproofing in Wayne.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "In business since 1952."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Paving",
+      "text": "Paver patios, walkways and driveways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Home remodeling",
+      "text": "Renovations and repairs around the house.",
+      "image": "basement"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Masonry",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Masonry",
+    "Paving",
+    "Waterproofing",
+    "Home remodeling",
+    "Something else"
+  ]
+}

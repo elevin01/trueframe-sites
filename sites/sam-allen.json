@@ -1,0 +1,95 @@
+{
+  "slug": "sam-allen",
+  "mockup": true,
+  "business": {
+    "name": "Sam Allen Corp.",
+    "short": "Sam Allen Corp.",
+    "city": "Bronx",
+    "state": "NY",
+    "phone": "(347) 257-9627",
+    "phoneHref": "+13472579627",
+    "address": "Bronx, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Remodeling and roofing in the Bronx.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "bath",
+    "note": "BBB accredited, A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Home remodeling",
+      "text": "Renovations and repairs around the house.",
+      "image": "basement"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Kitchen remodeling",
+      "image": "kitchen"
+    },
+    {
+      "title": "Home remodeling",
+      "image": "basement"
+    },
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Home remodeling",
+    "Roof repair",
+    "Something else"
+  ]
+}

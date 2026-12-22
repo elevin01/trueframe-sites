@@ -1,0 +1,81 @@
+{
+  "slug": "american-secured-fence",
+  "mockup": true,
+  "business": {
+    "name": "American Secured Fencing",
+    "short": "American Secured Fencing",
+    "city": "Bronx",
+    "state": "NY",
+    "phone": "(718) 320-5200",
+    "phoneHref": "+17183205200",
+    "address": "Bronx, NY"
+  },
+  "theme": {
+    "ink": "#1d2a22",
+    "accent": "#3d7a3a",
+    "surface": "#f0f3ef",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Fences and automatic gates in the Bronx.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "fence",
+    "note": "More than 20 years in fencing. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Residential fencing",
+      "text": "Wood, chain link, steel and aluminum fences.",
+      "image": "fence"
+    },
+    {
+      "name": "Commercial fencing",
+      "text": "Fencing for businesses and properties.",
+      "image": "railing"
+    },
+    {
+      "name": "Automatic gates",
+      "text": "Gate operators, service and maintenance.",
+      "image": "railing"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Commercial fencing",
+      "image": "railing"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Residential fencing",
+    "Commercial fencing",
+    "Automatic gates",
+    "Something else"
+  ]
+}

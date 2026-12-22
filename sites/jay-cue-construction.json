@@ -1,0 +1,95 @@
+{
+  "slug": "jay-cue-construction",
+  "mockup": true,
+  "business": {
+    "name": "Jay-Cue Construction",
+    "short": "Jay-Cue Construction",
+    "city": "North Bergen",
+    "state": "NJ",
+    "phone": "(201) 865-3033",
+    "phoneHref": "+12018653033",
+    "address": "North Bergen, NJ"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Kitchens, baths and additions in North Bergen.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "kitchen",
+    "note": "A tradition of quality and dependability since 1976."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Additions",
+      "text": "More space, from one room to a full level.",
+      "image": "cape"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    },
+    {
+      "title": "Additions",
+      "image": "cape"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Additions",
+    "Siding",
+    "Something else"
+  ]
+}

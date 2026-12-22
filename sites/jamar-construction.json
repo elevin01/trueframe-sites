@@ -1,0 +1,101 @@
+{
+  "slug": "jamar-construction",
+  "mockup": true,
+  "business": {
+    "name": "Jamar Construction",
+    "short": "Jamar Construction",
+    "city": "Glen Rock",
+    "state": "NJ",
+    "phone": "(201) 265-2658",
+    "phoneHref": "+12012652658",
+    "address": "Glen Rock, NJ"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Siding, windows and roofing in Glen Rock.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "siding",
+    "note": "Family-run since 1987. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Windows",
+      "text": "Replacement windows.",
+      "image": "cape"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Doors",
+      "text": "Entry and exterior doors.",
+      "image": "porch"
+    },
+    {
+      "name": "Decks",
+      "text": "New decks and deck rebuilds.",
+      "image": "deck"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Windows",
+      "image": "cape"
+    },
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Doors",
+      "image": "porch"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Siding",
+    "Windows",
+    "Roof replacement",
+    "Doors",
+    "Decks",
+    "Something else"
+  ]
+}

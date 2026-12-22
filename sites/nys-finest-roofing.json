@@ -1,0 +1,101 @@
+{
+  "slug": "nys-finest-roofing",
+  "mockup": true,
+  "business": {
+    "name": "NY's Finest Roofing and Siding",
+    "short": "NY's Finest Roofing and Siding",
+    "city": "Massapequa",
+    "state": "NY",
+    "phone": "(833) 476-6369",
+    "phoneHref": "+18334766369",
+    "address": "Massapequa, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and siding in Massapequa.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "siding",
+    "note": "More than 25 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    },
+    {
+      "name": "Windows",
+      "text": "Replacement windows.",
+      "image": "cape"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    },
+    {
+      "title": "Windows",
+      "image": "cape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Flat roofs",
+    "Siding",
+    "Gutters",
+    "Windows",
+    "Something else"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "peter-traub-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Peter W. Traub Roofing & Carpentry",
+    "short": "Peter W. Traub Roofing & Carpentry",
+    "city": "Berkeley Heights",
+    "state": "NJ",
+    "phone": "(908) 464-9655",
+    "phoneHref": "+19084649655",
+    "address": "Berkeley Heights, NJ"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Slate, copper and historic roofs in Berkeley Heights.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "roof",
+    "note": "Established in 1985. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Slate and tile roofs",
+      "text": "Repair and restoration of slate, tile and wood shingle roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Copper work",
+      "text": "Copper roofing, flashing and repairs.",
+      "image": "metal_roof"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    },
+    {
+      "name": "Chimney repair",
+      "text": "Chimney repairs and flashing.",
+      "image": "stone"
+    },
+    {
+      "name": "Exterior carpentry",
+      "text": "Siding, trim and historic exterior details.",
+      "image": "detail"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Copper work",
+      "image": "metal_roof"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    },
+    {
+      "title": "Chimney repair",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Slate and tile roofs",
+    "Copper work",
+    "Gutters",
+    "Chimney repair",
+    "Exterior carpentry",
+    "Something else"
+  ]
+}
