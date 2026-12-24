@@ -1,0 +1,101 @@
+{
+  "slug": "city-roofing",
+  "mockup": true,
+  "business": {
+    "name": "City Roofing Company",
+    "short": "City Roofing Company",
+    "city": "Bronx",
+    "state": "NY",
+    "phone": "(718) 310-7333",
+    "phoneHref": "+17183107333",
+    "address": "Bronx, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Flat, shingle and metal roofs in the Bronx.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "roof",
+    "note": "More than 20 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Shingle roofs",
+      "text": "Asphalt shingle roofs, new and replaced.",
+      "image": "roof"
+    },
+    {
+      "name": "Metal roofs",
+      "text": "Standing seam and other metal roofing.",
+      "image": "metal_roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Metal roofs",
+      "image": "metal_roof"
+    },
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Flat roofs",
+    "Shingle roofs",
+    "Metal roofs",
+    "Roof repair",
+    "Gutters",
+    "Something else"
+  ]
+}

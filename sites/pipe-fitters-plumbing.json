@@ -1,0 +1,87 @@
+{
+  "slug": "pipe-fitters-plumbing",
+  "mockup": true,
+  "business": {
+    "name": "Pipe Fitters Plumbing Heating & Cooling",
+    "short": "Pipe Fitters Plumbing Heating & Cooling",
+    "city": "Kenilworth",
+    "state": "NJ",
+    "phone": "(908) 241-2362",
+    "phoneHref": "+19082412362",
+    "address": "Kenilworth, NJ"
+  },
+  "theme": {
+    "ink": "#12283a",
+    "accent": "#0e7c86",
+    "surface": "#eef4f5",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Plumbing, heating and cooling in Kenilworth.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "boiler",
+    "note": "More than 20 years in business. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Plumbing",
+      "text": "Repairs, fixtures and new lines.",
+      "image": "bath"
+    },
+    {
+      "name": "Drain and sewer",
+      "text": "Drain cleaning, camera inspections and sewer lines.",
+      "image": "bath"
+    },
+    {
+      "name": "Boilers and water heaters",
+      "text": "Installs and replacements.",
+      "image": "boiler"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Plumbing",
+      "image": "bath"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Plumbing",
+    "Drain and sewer",
+    "Boilers and water heaters",
+    "Heating",
+    "Something else"
+  ]
+}

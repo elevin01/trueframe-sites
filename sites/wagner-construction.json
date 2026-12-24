@@ -1,0 +1,101 @@
+{
+  "slug": "wagner-construction",
+  "mockup": true,
+  "business": {
+    "name": "Wagner Construction",
+    "short": "Wagner Construction",
+    "city": "Hicksville",
+    "state": "NY",
+    "phone": "(516) 461-2627",
+    "phoneHref": "+15164612627",
+    "address": "Hicksville, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and remodeling in Hicksville since 1981.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hero",
+    "note": "In business since 1981."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Decks",
+      "text": "New decks and deck rebuilds.",
+      "image": "deck"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    },
+    {
+      "title": "Decks",
+      "image": "deck"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Siding",
+    "Decks",
+    "Masonry",
+    "Kitchen remodeling",
+    "Something else"
+  ]
+}

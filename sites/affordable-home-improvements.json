@@ -1,0 +1,101 @@
+{
+  "slug": "affordable-home-improvements",
+  "mockup": true,
+  "business": {
+    "name": "Affordable Home Improvements",
+    "short": "Affordable Home Improvements",
+    "city": "Staten Island",
+    "state": "NY",
+    "phone": "(718) 356-6969",
+    "phoneHref": "+17183566969",
+    "address": "Staten Island, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Windows, siding and roofing in Staten Island.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "siding",
+    "note": "Family-owned and operated since 1991."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Windows",
+      "text": "Replacement windows.",
+      "image": "cape"
+    },
+    {
+      "name": "Doors",
+      "text": "Entry and exterior doors.",
+      "image": "porch"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Windows",
+      "image": "cape"
+    },
+    {
+      "title": "Doors",
+      "image": "porch"
+    },
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Windows",
+    "Doors",
+    "Siding",
+    "Roof replacement",
+    "Gutters",
+    "Something else"
+  ]
+}

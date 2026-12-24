@@ -1,0 +1,95 @@
+{
+  "slug": "muzi-construction",
+  "mockup": true,
+  "business": {
+    "name": "Muzi Construction",
+    "short": "Muzi Construction",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(347) 578-7546",
+    "phoneHref": "+13475787546",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Brickwork, concrete and remodeling in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "stone",
+    "note": "BBB accredited, A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Brickwork and pointing",
+      "text": "Brick repair, pointing and restoration.",
+      "image": "stone"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    },
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Sidewalks and concrete",
+      "image": "pavers"
+    },
+    {
+      "title": "Kitchen remodeling",
+      "image": "kitchen"
+    },
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Brickwork and pointing",
+    "Sidewalks and concrete",
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Something else"
+  ]
+}

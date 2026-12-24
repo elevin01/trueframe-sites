@@ -1,0 +1,101 @@
+{
+  "slug": "liberty-home-improvement",
+  "mockup": true,
+  "business": {
+    "name": "Liberty Home Improvement",
+    "short": "Liberty Home Improvement",
+    "city": "Monroe Township",
+    "state": "NJ",
+    "phone": "(888) 418-1351",
+    "phoneHref": "+18884181351",
+    "address": "Monroe Township, NJ"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Siding, roofing and windows in Monroe Township.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "siding",
+    "note": "More than 25 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Windows",
+      "text": "Replacement windows.",
+      "image": "cape"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    },
+    {
+      "name": "Additions",
+      "text": "More space, from one room to a full level.",
+      "image": "cape"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Windows",
+      "image": "cape"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Siding",
+    "Roof replacement",
+    "Windows",
+    "Gutters",
+    "Additions",
+    "Something else"
+  ]
+}

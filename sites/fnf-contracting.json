@@ -1,0 +1,87 @@
+{
+  "slug": "fnf-contracting",
+  "mockup": true,
+  "business": {
+    "name": "F & F Contracting",
+    "short": "F & F Contracting",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(917) 385-2556",
+    "phoneHref": "+19173852556",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, masonry and brownstone work in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "stone",
+    "note": "Serving New York City since 2006."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Brownstone restoration",
+      "text": "Restoration of brownstone fronts and stoops.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Masonry",
+    "Roof repair",
+    "Waterproofing",
+    "Brownstone restoration",
+    "Something else"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "marcels-kitchens",
+  "mockup": true,
+  "business": {
+    "name": "Marcel's Custom Kitchens & Baths",
+    "short": "Marcel's Custom Kitchens & Baths",
+    "city": "Massapequa",
+    "state": "NY",
+    "phone": "(516) 799-6678",
+    "phoneHref": "+15167996678",
+    "address": "Massapequa, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Kitchens and baths in Massapequa since 1977.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "kitchen",
+    "note": "Since 1977. BBB accredited since 1995."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Basement remodeling",
+      "text": "Finished, usable basements.",
+      "image": "basement"
+    },
+    {
+      "name": "Kitchen cabinets",
+      "text": "Cabinet lines and door styles for your kitchen.",
+      "image": "cabinets"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    },
+    {
+      "title": "Basement remodeling",
+      "image": "basement"
+    },
+    {
+      "title": "Kitchen cabinets",
+      "image": "cabinets"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Basement remodeling",
+    "Kitchen cabinets",
+    "Something else"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "honey-do-men",
+  "mockup": true,
+  "business": {
+    "name": "Honey Do Men",
+    "short": "Honey Do Men",
+    "city": "Carmel",
+    "state": "NY",
+    "phone": "(914) 214-1360",
+    "phoneHref": "+19142141360",
+    "address": "Carmel, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Remodeling and repairs in Carmel.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "deck",
+    "note": "26 years in business. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Home remodeling",
+      "text": "Renovations and repairs around the house.",
+      "image": "basement"
+    },
+    {
+      "name": "Additions",
+      "text": "More space, from one room to a full level.",
+      "image": "cape"
+    },
+    {
+      "name": "Exterior carpentry",
+      "text": "Siding, trim and historic exterior details.",
+      "image": "detail"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Home remodeling",
+      "image": "basement"
+    },
+    {
+      "title": "Additions",
+      "image": "cape"
+    },
+    {
+      "title": "Exterior carpentry",
+      "image": "detail"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Home remodeling",
+    "Additions",
+    "Exterior carpentry",
+    "Sidewalks and concrete",
+    "Something else"
+  ]
+}

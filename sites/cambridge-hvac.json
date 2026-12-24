@@ -1,0 +1,81 @@
+{
+  "slug": "cambridge-hvac",
+  "mockup": true,
+  "business": {
+    "name": "Cambridge HVAC",
+    "short": "Cambridge HVAC",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(718) 676-0995",
+    "phoneHref": "+17186760995",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#0f2a3d",
+    "accent": "#1d6fd1",
+    "surface": "#eef3f7",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Heating and air conditioning in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "ac_unit",
+    "note": "More than 12 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Ductwork",
+      "text": "Duct design, installation and repair.",
+      "image": "hvac_tech"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Heating",
+      "image": "hvac_tech"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Air conditioning",
+    "Heating",
+    "Ductwork",
+    "Something else"
+  ]
+}
