@@ -1,0 +1,87 @@
+{
+  "slug": "global-united-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Global United Contracting",
+    "short": "Global United Contracting",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(646) 423-4423",
+    "phoneHref": "+16464234423",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Flat, shingle and slate roofs in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "roof",
+    "note": "More than 25 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Shingle roofs",
+      "text": "Asphalt shingle roofs, new and replaced.",
+      "image": "roof"
+    },
+    {
+      "name": "Slate and tile roofs",
+      "text": "Repair and restoration of slate, tile and wood shingle roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Flat roofs",
+    "Shingle roofs",
+    "Slate and tile roofs",
+    "Roof repair",
+    "Something else"
+  ]
+}

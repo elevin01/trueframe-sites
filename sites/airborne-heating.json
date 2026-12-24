@@ -1,0 +1,81 @@
+{
+  "slug": "airborne-heating",
+  "mockup": true,
+  "business": {
+    "name": "Airborne Heating and Air Conditioning",
+    "short": "Airborne Heating and Air Conditioning",
+    "city": "Shoreham",
+    "state": "NY",
+    "phone": "(631) 744-6598",
+    "phoneHref": "+16317446598",
+    "address": "Shoreham, NY"
+  },
+  "theme": {
+    "ink": "#0f2a3d",
+    "accent": "#1d6fd1",
+    "surface": "#eef3f7",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Heating and air conditioning in Shoreham.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hvac_tech",
+    "note": "High-efficiency heat pumps, installed and maintained."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Heat pumps",
+      "text": "High-efficiency heating and cooling in one system.",
+      "image": "ac_unit"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Air conditioning",
+      "image": "ac_unit"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Heating",
+    "Air conditioning",
+    "Heat pumps",
+    "Something else"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "phil-kouffman-builder",
+  "mockup": true,
+  "business": {
+    "name": "Phil Kouffman Builder",
+    "short": "Phil Kouffman Builder",
+    "city": "East Hampton",
+    "state": "NY",
+    "phone": "(631) 831-8300",
+    "phoneHref": "+16318318300",
+    "address": "East Hampton, NY"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Custom homes and renovations in East Hampton.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "cape",
+    "note": "Three generations of builders."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Custom homes",
+      "text": "New homes built to your plans.",
+      "image": "cape"
+    },
+    {
+      "name": "Home remodeling",
+      "text": "Renovations and repairs around the house.",
+      "image": "basement"
+    },
+    {
+      "name": "Additions",
+      "text": "More space, from one room to a full level.",
+      "image": "cape"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Home remodeling",
+      "image": "basement"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Custom homes",
+    "Home remodeling",
+    "Additions",
+    "Something else"
+  ]
+}

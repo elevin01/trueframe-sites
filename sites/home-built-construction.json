@@ -1,0 +1,101 @@
+{
+  "slug": "home-built-construction",
+  "mockup": true,
+  "business": {
+    "name": "Home Built Construction",
+    "short": "Home Built Construction",
+    "city": "Somerset",
+    "state": "NJ",
+    "phone": "(800) 268-3108",
+    "phoneHref": "+18002683108",
+    "address": "Somerset, NJ"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Home building and remodeling in Somerset.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "kitchen",
+    "note": "More than 20 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Additions",
+      "text": "More space, from one room to a full level.",
+      "image": "cape"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    },
+    {
+      "title": "Additions",
+      "image": "cape"
+    },
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Additions",
+    "Roof replacement",
+    "Siding",
+    "Something else"
+  ]
+}

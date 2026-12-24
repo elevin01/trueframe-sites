@@ -1,0 +1,101 @@
+{
+  "slug": "atlantic-exteriors",
+  "mockup": true,
+  "business": {
+    "name": "Atlantic Exteriors",
+    "short": "Atlantic Exteriors",
+    "city": "Smithtown",
+    "state": "NY",
+    "phone": "(516) 520-6687",
+    "phoneHref": "+15165206687",
+    "address": "Smithtown, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and siding in Smithtown.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "siding",
+    "note": "In business since 2001."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Commercial roofing",
+      "text": "Roofing for commercial buildings.",
+      "image": "metal_roof"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    },
+    {
+      "name": "Skylights",
+      "text": "Skylight installs and repair.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Commercial roofing",
+      "image": "metal_roof"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Commercial roofing",
+    "Siding",
+    "Gutters",
+    "Skylights",
+    "Something else"
+  ]
+}

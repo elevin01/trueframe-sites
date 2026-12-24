@@ -1,0 +1,81 @@
+{
+  "slug": "baschnagel-bros",
+  "mockup": true,
+  "business": {
+    "name": "Baschnagel Bros.",
+    "short": "Baschnagel Bros.",
+    "city": "Whitestone",
+    "state": "NY",
+    "phone": "(718) 767-1919",
+    "phoneHref": "+17187671919",
+    "address": "Whitestone, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing in Whitestone for more than 100 years.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "metal_roof",
+    "note": "More than 100 years in business. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Residential roofing",
+      "text": "Roofing for homes.",
+      "image": "roof"
+    },
+    {
+      "name": "Commercial roofing",
+      "text": "Roofing for commercial buildings.",
+      "image": "metal_roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Residential roofing",
+      "image": "roof"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Residential roofing",
+    "Commercial roofing",
+    "Roof repair",
+    "Something else"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "nj-masonry-pavers",
+  "mockup": true,
+  "business": {
+    "name": "NJ Masonry and Pavers",
+    "short": "NJ Masonry and Pavers",
+    "city": "Keansburg",
+    "state": "NJ",
+    "phone": "(732) 347-5463",
+    "phoneHref": "+17323475463",
+    "address": "Keansburg, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Pavers, walkways and pool decks in Keansburg.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "15 years of experience. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Driveways and patios",
+      "text": "Paver driveways, patios and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Stoops and walkways",
+      "text": "Steps, stoops and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Pool decks",
+      "text": "Paver decks around the pool.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Masonry",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Driveways and patios",
+    "Stoops and walkways",
+    "Masonry",
+    "Pool decks",
+    "Something else"
+  ]
+}

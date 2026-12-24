@@ -1,0 +1,87 @@
+{
+  "slug": "newbridge-contracting",
+  "mockup": true,
+  "business": {
+    "name": "Newbridge Contracting",
+    "short": "Newbridge Contracting",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(917) 455-6999",
+    "phoneHref": "+19174556999",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Masonry, roofing and waterproofing in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "stone",
+    "note": "Masonry, roofing and facade work in Brooklyn."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Facade restoration",
+      "text": "Repair and restoration of building fronts.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Masonry",
+    "Roof repair",
+    "Waterproofing",
+    "Facade restoration",
+    "Something else"
+  ]
+}

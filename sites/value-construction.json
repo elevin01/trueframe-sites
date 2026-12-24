@@ -1,0 +1,95 @@
+{
+  "slug": "value-construction",
+  "mockup": true,
+  "business": {
+    "name": "Value Construction NYC",
+    "short": "Value Construction NYC",
+    "city": "Bronx",
+    "state": "NY",
+    "phone": "(646) 996-1740",
+    "phoneHref": "+16469961740",
+    "address": "Bronx, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, waterproofing and facades in the Bronx.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "metal_roof",
+    "note": "More than 15 years in business."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Facade restoration",
+      "text": "Repair and restoration of building fronts.",
+      "image": "stone"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Waterproofing",
+      "image": "stone"
+    },
+    {
+      "title": "Sidewalks and concrete",
+      "image": "pavers"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof repair",
+    "Waterproofing",
+    "Facade restoration",
+    "Sidewalks and concrete",
+    "Something else"
+  ]
+}

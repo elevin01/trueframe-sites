@@ -1,0 +1,95 @@
+{
+  "slug": "point-line-roofing",
+  "mockup": true,
+  "business": {
+    "name": "Point Line Roofing & Waterproofing",
+    "short": "Point Line Roofing & Waterproofing",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(347) 616-2219",
+    "phoneHref": "+13476162219",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and waterproofing in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "metal_roof",
+    "note": "Roofing and waterproofing in Brooklyn."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Paving",
+      "text": "Paver patios, walkways and driveways.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Waterproofing",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Waterproofing",
+    "Paving",
+    "Something else"
+  ]
+}

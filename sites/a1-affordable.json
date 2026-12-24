@@ -1,0 +1,101 @@
+{
+  "slug": "a1-affordable",
+  "mockup": true,
+  "business": {
+    "name": "A-1 Affordable Construction",
+    "short": "A-1 Affordable Construction",
+    "city": "Clifton",
+    "state": "NJ",
+    "phone": "(973) 556-0927",
+    "phoneHref": "+19735560927",
+    "address": "Clifton, NJ"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Chimneys, roofing and masonry in Clifton.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "stone",
+    "note": "Since 1985. BBB A+ rating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Chimney repair",
+      "text": "Chimney repairs and flashing.",
+      "image": "stone"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Chimney repair",
+    "Roof replacement",
+    "Gutters",
+    "Masonry",
+    "Siding",
+    "Something else"
+  ]
+}
