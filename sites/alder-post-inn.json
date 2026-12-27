@@ -1,0 +1,57 @@
+{
+  "slug": "alder-post-inn",
+  "kind": "hotel",
+  "demo": true,
+  "business": {
+    "name": "The Alder Post Inn",
+    "short": "the inn",
+    "tagline": "Twelve-room inn",
+    "city": "Rhinebeck",
+    "state": "NY",
+    "phone": "(845) 555-0164",
+    "phoneHref": "+18455550164",
+    "address": "Rhinebeck, NY 12572"
+  },
+  "theme": {
+    "ink": "#16263a",
+    "accent": "#24508c",
+    "accentInk": "#ffffff",
+    "surface": "#eef2f6",
+    "headingFont": "Hanken Grotesk",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "A twelve-room inn, a short walk from Rhinebeck village.",
+    "sub": "Breakfast is included when you book with us directly.",
+    "image": "inn_exterior",
+    "alt": "The front porch of the Alder Post Inn"
+  },
+  "rooms": [
+    {
+      "name": "King room",
+      "text": "King bed, two tall windows over the back lawn, and a bathroom with a walk-in shower.",
+      "rate": "From $239 a night",
+      "image": "room_king"
+    },
+    {
+      "name": "Queen room",
+      "text": "Queen bed on the top floor under the eaves, with a writing desk by the window.",
+      "rate": "From $189 a night",
+      "image": "room_queen"
+    },
+    {
+      "name": "Fireplace suite",
+      "text": "Separate sitting room with a gas fireplace and a sofa bed. Sleeps four.",
+      "rate": "From $329 a night",
+      "image": "room_suite"
+    }
+  ],
+  "feature": {
+    "nav": "Breakfast",
+    "title": "Breakfast until 10:30",
+    "text": "Eggs, toast, fruit and coffee, cooked to order and served in the front room or on the porch. Tell us about allergies when you book.",
+    "image": "breakfast",
+    "alt": "Breakfast on a table by the window"
+  },
+  "formText": "Check-in is from 3 PM and check-out is by 11 AM. Free cancellation up to 7 days ahead."
+}

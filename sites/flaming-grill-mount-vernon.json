@@ -1,0 +1,105 @@
+{
+  "slug": "flaming-grill-mount-vernon",
+  "kind": "restaurant",
+  "mockup": true,
+  "groups": true,
+  "cuisine": [
+    "Chinese",
+    "American",
+    "Buffet"
+  ],
+  "business": {
+    "name": "Flaming Grill & Modern Buffet",
+    "short": "Flaming Grill",
+    "tagline": "Buffet",
+    "city": "Mount Vernon",
+    "state": "NY",
+    "phone": "(914) 668-7888",
+    "phoneHref": "+19146687888",
+    "address": "440 E Sandford Blvd, Mount Vernon, NY 10550",
+    "hours": [
+      [
+        "Sunday to Thursday",
+        "11 AM to 10 PM"
+      ],
+      [
+        "Friday and Saturday",
+        "11 AM to 10:30 PM"
+      ]
+    ]
+  },
+  "theme": {
+    "ink": "#2a1a16",
+    "accent": "#b3261e",
+    "accentInk": "#ffffff",
+    "surface": "#f4f1f0",
+    "headingFont": "Epilogue",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "Hibachi, sushi and seafood, all in one buffet.",
+    "sub": "Open every day from 11 AM on East Sandford Boulevard in Mount Vernon.",
+    "image": "buffet",
+    "alt": "A buffet line with hot dishes"
+  },
+  "menuTitle": "On the buffet",
+  "menuNav": "Buffet",
+  "menuNote": "Your lunch, dinner and kids' prices would go here.",
+  "menu": [
+    {
+      "section": "From the grill",
+      "items": [
+        {
+          "name": "Hibachi station"
+        },
+        {
+          "name": "Meat dishes"
+        }
+      ]
+    },
+    {
+      "section": "Cold and fresh",
+      "items": [
+        {
+          "name": "Sushi"
+        },
+        {
+          "name": "Fruit"
+        }
+      ]
+    },
+    {
+      "section": "Hot dishes",
+      "items": [
+        {
+          "name": "Seafood"
+        },
+        {
+          "name": "Chinese and American dishes"
+        }
+      ]
+    },
+    {
+      "section": "To finish",
+      "items": [
+        {
+          "name": "Desserts"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "image": "hibachi",
+      "alt": "Beef, shrimp and vegetables on a hibachi grill"
+    },
+    {
+      "image": "sushi",
+      "alt": "Assorted sushi"
+    }
+  ],
+  "cta": "Plan a group meal",
+  "formTitle": "Bringing a group?",
+  "submit": "Send group request",
+  "formText": "Tell us the day, time and number of people."
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "trattoria-ondina",
+  "kind": "restaurant",
+  "demo": true,
+  "cuisine": "Italian",
+  "business": {
+    "name": "Trattoria Ondina",
+    "short": "Ondina",
+    "tagline": "Italian restaurant",
+    "city": "Tarrytown",
+    "state": "NY",
+    "phone": "(914) 555-0137",
+    "phoneHref": "+19145550137",
+    "address": "Main Street, Tarrytown, NY 10591",
+    "hours": [
+      [
+        "Tuesday to Thursday",
+        "5 to 9:30 PM"
+      ],
+      [
+        "Friday and Saturday",
+        "5 to 10:30 PM"
+      ],
+      [
+        "Sunday",
+        "4 to 9 PM"
+      ],
+      [
+        "Monday",
+        "Closed"
+      ]
+    ]
+  },
+  "theme": {
+    "ink": "#1c2a22",
+    "accent": "#1f6b45",
+    "accentInk": "#ffffff",
+    "surface": "#eef3f0",
+    "headingFont": "Epilogue",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "Handmade pasta on Main Street in Tarrytown.",
+    "sub": "Dinner Tuesday to Sunday. Walk-ins are welcome at the bar.",
+    "image": "dining_room",
+    "alt": "The dining room at Trattoria Ondina"
+  },
+  "menuNote": "Tell your server about any allergies.",
+  "menu": [
+    {
+      "section": "To start",
+      "items": [
+        {
+          "name": "Fried artichokes",
+          "text": "Lemon and mint",
+          "price": "$15"
+        },
+        {
+          "name": "Burrata",
+          "text": "Roasted peppers, grilled bread",
+          "price": "$17"
+        },
+        {
+          "name": "Meatballs",
+          "text": "Tomato, pecorino",
+          "price": "$14"
+        }
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        {
+          "name": "Rigatoni with pork ragu",
+          "text": "Cooked four hours, pecorino",
+          "price": "$26"
+        },
+        {
+          "name": "Linguine with clams",
+          "text": "White wine, garlic, chili",
+          "price": "$28"
+        },
+        {
+          "name": "Ricotta gnocchi",
+          "text": "Brown butter and sage",
+          "price": "$25"
+        }
+      ]
+    },
+    {
+      "section": "Mains",
+      "items": [
+        {
+          "name": "Whole roasted branzino",
+          "text": "Lemon and herbs",
+          "price": "$38"
+        },
+        {
+          "name": "Chicken under a brick",
+          "text": "Broccoli rabe",
+          "price": "$31"
+        },
+        {
+          "name": "Eggplant parmigiana",
+          "text": "Basil, mozzarella",
+          "price": "$24"
+        }
+      ]
+    },
+    {
+      "section": "Dessert",
+      "items": [
+        {
+          "name": "Tiramisu",
+          "text": "",
+          "price": "$12"
+        },
+        {
+          "name": "Olive oil cake",
+          "text": "Seasonal fruit",
+          "price": "$11"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "image": "pasta",
+      "alt": "Rigatoni with pork ragu"
+    },
+    {
+      "image": "fish",
+      "alt": "Whole roasted branzino with lemon"
+    }
+  ],
+  "feature": {
+    "nav": "Private parties",
+    "title": "Private parties for up to 24",
+    "text": "The back room seats 24 at one long table. We set a family-style menu with you ahead of time, so there is one price per person and no separate checks to sort out.",
+    "image": "private_room",
+    "alt": "The private dining room set for a party"
+  },
+  "formText": "We hold tables for 15 minutes."
+}

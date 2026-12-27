@@ -1,0 +1,83 @@
+{
+  "slug": "chopstix-teaneck",
+  "kind": "restaurant",
+  "mockup": true,
+  "groups": true,
+  "cuisine": [
+    "Chinese",
+    "Kosher"
+  ],
+  "business": {
+    "name": "Chopstix",
+    "short": "Chopstix",
+    "tagline": "Glatt kosher Chinese food",
+    "city": "Teaneck",
+    "state": "NJ",
+    "phone": "(201) 833-0200",
+    "phoneHref": "+12018330200",
+    "address": "172 West Englewood Ave, Teaneck, NJ 07666",
+    "hours": [
+      [
+        "Sunday to Thursday",
+        "11:30 AM to 9 PM"
+      ],
+      [
+        "Friday",
+        "11:30 AM to 2:30 PM"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ]
+    ]
+  },
+  "theme": {
+    "ink": "#1d2326",
+    "accent": "#a3271f",
+    "accentInk": "#ffffff",
+    "surface": "#f1f3f3",
+    "headingFont": "Epilogue",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "Glatt kosher Chinese food in Teaneck.",
+    "sub": "Takeout, delivery and catering from West Englewood Avenue.",
+    "image": "chinese_dishes",
+    "alt": "Chinese takeout dishes on a table"
+  },
+  "menuTitle": "Ways to order",
+  "menuNav": "Ordering",
+  "menuNote": "Your full menu would be typed out here, with prices, in place of the PDF.",
+  "menu": [
+    {
+      "section": "At home",
+      "items": [
+        {
+          "name": "Takeout",
+          "text": "Call ahead and pick up"
+        },
+        {
+          "name": "Delivery",
+          "text": "Available in the local area"
+        }
+      ]
+    },
+    {
+      "section": "Further away and for groups",
+      "items": [
+        {
+          "name": "Frozen meals",
+          "text": "Shipped outside the delivery area"
+        },
+        {
+          "name": "Catering",
+          "text": "Business lunches and special events"
+        }
+      ]
+    }
+  ],
+  "cta": "Ask about catering",
+  "formTitle": "Ask about catering",
+  "submit": "Send catering request",
+  "formText": "Tell us the day, time and number of people."
+}

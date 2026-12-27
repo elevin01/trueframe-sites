@@ -1,0 +1,59 @@
+{
+  "slug": "sophies-garden-inn",
+  "kind": "hotel",
+  "mockup": true,
+  "business": {
+    "name": "Sophie's Garden Inn",
+    "short": "Sophie's",
+    "tagline": "Bed and breakfast and wine bar",
+    "city": "Pine Bush",
+    "state": "NY",
+    "phone": "(845) 744-2764",
+    "phoneHref": "+18457442764",
+    "address": "85 Depot Street, Pine Bush, NY 12566",
+    "hours": [
+      [
+        "Wine bar, Friday and Saturday",
+        "3 to 10 PM"
+      ],
+      [
+        "Wine bar, Sunday",
+        "1 to 8 PM"
+      ]
+    ]
+  },
+  "theme": {
+    "ink": "#2b2230",
+    "accent": "#7a2f4f",
+    "accentInk": "#ffffff",
+    "surface": "#f4f1f4",
+    "headingFont": "Hanken Grotesk",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "A bed and breakfast with its own wine and whiskey bar.",
+    "sub": "Stay on Depot Street in Pine Bush, with wine, whiskey, boards and bites downstairs from Friday to Sunday.",
+    "image": "room_queen",
+    "alt": "A guest room with a queen bed"
+  },
+  "rooms": [
+    {
+      "name": "Guest rooms",
+      "text": "Your photos, bed sizes and rates for each room would go here.",
+      "image": "room_king"
+    },
+    {
+      "name": "Third-floor loft",
+      "text": "A private loft at the top of the house.",
+      "image": "room_suite"
+    }
+  ],
+  "feature": {
+    "nav": "Wine bar and events",
+    "title": "Celebrations at the inn",
+    "text": "From small celebrations to gatherings that use the full property, with grazing tables and curated pours. Overnight stays can be arranged for hosts and guests of honor.",
+    "image": "wine_board",
+    "alt": "A grazing board with wine and whiskey"
+  },
+  "formText": "Send your dates and we will confirm by phone."
+}

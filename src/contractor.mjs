@@ -1,13 +1,13 @@
 // Renders one contractor site from a JSON config (see sites/*.json).
 // Re-skin for a prospect: copy a JSON file, change the text, theme and images, run `node build.mjs`.
 
-const esc = (s = "") =>
+export const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-const img = (base, name, alt, { sizes = "100vw", eager = false, cls = "" } = {}) =>
+export const img = (base, name, alt, { sizes = "100vw", eager = false, cls = "" } = {}) =>
   `<img class="${cls}" src="${base}img/${name}-1200.jpg" srcset="${base}img/${name}-640.jpg 640w, ${base}img/${name}-1200.jpg 1200w, ${base}img/${name}-1920.jpg 1920w" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" width="1200" height="900">`;
 
-const fontLink = (t) => {
+export const fontLink = (t) => {
   const fams = [...new Set([t.headingFont, t.bodyFont])]
     .map((f) => `family=${f.replace(/ /g, "+")}:wght@400;500;600;700;800`)
     .join("&");

@@ -1,0 +1,53 @@
+{
+  "slug": "inn-on-the-hudson",
+  "kind": "hotel",
+  "mockup": true,
+  "business": {
+    "name": "Inn on the Hudson",
+    "short": "the inn",
+    "tagline": "Hotel",
+    "city": "Peekskill",
+    "state": "NY",
+    "phone": "(914) 739-1500",
+    "phoneHref": "+19147391500",
+    "address": "634 Main Street, Peekskill, NY 10566"
+  },
+  "theme": {
+    "ink": "#14272e",
+    "accent": "#1b6478",
+    "accentInk": "#ffffff",
+    "surface": "#edf3f4",
+    "headingFont": "Hanken Grotesk",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "Stay in Peekskill, close to Bear Mountain and West Point.",
+    "sub": "53 non-smoking rooms on Main Street, with free continental breakfast.",
+    "image": "room_king",
+    "alt": "A guest room with a king bed"
+  },
+  "rooms": [
+    {
+      "name": "King room",
+      "text": "One king bed. Non-smoking, with satellite HDTV and internet access.",
+      "image": "room_suite"
+    },
+    {
+      "name": "Queen room",
+      "text": "One queen bed. Non-smoking, with satellite HDTV and internet access.",
+      "image": "room_queen"
+    },
+    {
+      "name": "Two double beds",
+      "text": "Two double beds, with or without a terrace. Non-smoking."
+    }
+  ],
+  "feature": {
+    "nav": "Breakfast",
+    "title": "Breakfast is included",
+    "text": "Continental breakfast is free for guests, and there is a snack shop in the lobby.",
+    "image": "breakfast",
+    "alt": "Breakfast on a table by the window"
+  },
+  "formText": "Send your dates and we will confirm by phone."
+}
