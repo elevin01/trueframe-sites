@@ -2,20 +2,85 @@
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-export function renderAgency(a, demos) {
-  const demo = demos.find((d) => d.slug === a.demoSlug) || demos[0];
+// One offer page per kind of client. Contractors are the site root; the others live at /<path>/.
+export const AUDIENCES = [
+  {
+    path: "",
+    link: "Remodelers, roofers and HVAC companies",
+    demoSlug: "kestrel-home-remodeling",
+    demoKind: "remodeler",
+    title: "Websites for remodelers, roofers and HVAC companies",
+    who: "home-improvement contractors",
+    headline: "Websites that get contractors more calls.",
+    forWhom: "For remodelers, roofers and HVAC companies.",
+    rush: "launch before the spring rush",
+    included: [
+      ["Up to 8 pages", "Home, services, about, service areas and contact."],
+      ["Copy written for you", "From one 30-minute call."],
+      ["Estimate form", "Requests go straight to your inbox."],
+      ["Built for phones", "Click-to-call on every page."],
+      ["Local search basics", "Service-area pages and Google profile check."],
+      ["Setup included", "Domain, hosting, SSL and analytics."]
+    ],
+    faqs: [["What do you need from me?", "One call, your logo and some job photos. Phone photos are fine."]]
+  },
+  {
+    path: "restaurants",
+    link: "Restaurants, cafes and bars",
+    demoSlug: "trattoria-ondina",
+    demoKind: "restaurant",
+    title: "Websites for restaurants, cafes and bars",
+    who: "independent restaurants",
+    headline: "A restaurant website with the menu up front.",
+    forWhom: "For independent restaurants, cafes and bars.",
+    rush: "launch before spring",
+    included: [
+      ["Up to 8 pages", "Home, menu, private parties, about and contact."],
+      ["A menu people can read", "Typed onto the page, so nobody has to pinch and zoom a PDF."],
+      ["Your ordering and booking links", "Toast, Resy, OpenTable, DoorDash or a phone number."],
+      ["Built for phones", "Hours, directions and click-to-call on every page."],
+      ["Local search basics", "Menu and hours set up for Google, plus a profile check."],
+      ["Setup included", "Domain, hosting, SSL and analytics."]
+    ],
+    faqs: [
+      ["What do you need from me?", "One call, your current menu and some photos. Phone photos are fine."],
+      ["Who updates the menu?", "We do, as part of the care plan. Email us the change."],
+      ["Do you charge a fee on orders?", "No. Your ordering service's own fees still apply."]
+    ]
+  },
+  {
+    path: "hotels",
+    link: "Inns, motels and small hotels",
+    demoSlug: "alder-post-inn",
+    demoKind: "inn",
+    title: "Websites for inns, motels and small hotels",
+    who: "independent inns, motels and hotels",
+    headline: "Give guests a reason to book with you directly.",
+    forWhom: "For independent inns, motels and small hotels.",
+    rush: "launch before the summer season",
+    included: [
+      ["Up to 8 pages", "Home, rooms, location, about, policies and contact."],
+      ["Every room type shown", "Photos, beds and what is included."],
+      ["Your booking engine connected", "Check-dates buttons on every page. If you don't have one, we help you pick it."],
+      ["Built for phones", "Click-to-call and directions on every page."],
+      ["Local search basics", "Page titles for your town and a Google profile check."],
+      ["Setup included", "Domain, hosting, SSL and analytics."]
+    ],
+    faqs: [
+      ["What do you need from me?", "One call, your room list and some photos. Phone photos are fine."],
+      ["Do you charge a commission on bookings?", "No. Your booking engine's own fees still apply."]
+    ]
+  }
+];
+
+export function renderAgency(a, demos, v = AUDIENCES[0]) {
+  const base = v.path ? "../" : "";
+  const demo = demos.find((d) => d.slug === v.demoSlug);
+  const others = AUDIENCES.filter((o) => o !== v);
   const mail = (subject) => `mailto:${a.email}?subject=${encodeURIComponent(subject)}`;
-  const included = [
-    ["Up to 8 pages", "Home, services, about, service areas and contact."],
-    ["Copy written for you", "From one 30-minute call."],
-    ["Estimate form", "Requests go straight to your inbox."],
-    ["Built for phones", "Click-to-call on every page."],
-    ["Local search basics", "Service-area pages and Google profile check."],
-    ["Setup included", "Domain, hosting, SSL and analytics."]
-  ];
   const faqs = [
     ["Do I own the website?", "Yes: the domain, content and code."],
-    ["What do you need from me?", "One call, your logo and some job photos. Phone photos are fine."],
+    ...v.faqs,
     ["How do I pay?", "Half to start, half at launch. No long contract."],
     ["What does the care plan cover?", "Hosting, updates, backups and an hour of edits a month. Cancel any time."]
   ];
@@ -25,19 +90,19 @@ export function renderAgency(a, demos) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(a.name)} | Websites for remodelers, roofers and HVAC companies</title>
-<meta name="description" content="Fixed-price websites for home-improvement contractors. ${esc(a.price)}, written for you, built for phones, live in about a week.">
+<title>${esc(a.name)} | ${esc(v.title)}</title>
+<meta name="description" content="Fixed-price websites for ${esc(v.who)}. ${esc(a.price)}, written for you, built for phones, live in about a week.">
 <meta property="og:title" content="${esc(a.name)}">
-<meta property="og:description" content="Fixed-price websites for home-improvement contractors.">
-<meta property="og:image" content="img/hero-1200.jpg">
+<meta property="og:description" content="Fixed-price websites for ${esc(v.who)}.">
+<meta property="og:image" content="${base}img/${demo.hero.image}-1200.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="agency.css">
+<link rel="stylesheet" href="${base}agency.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap top-row">
-    <a class="logo" href="./"><span class="mark" aria-hidden="true"></span>${esc(a.name)}</a>
+    <a class="logo" href="${base || "./"}"><span class="mark" aria-hidden="true"></span>${esc(a.name)}</a>
     <nav aria-label="Main"><a href="#included">What you get</a><a href="#price">Price</a></nav>
     <a class="btn" href="#mockup">Get a free mockup</a>
   </div>
@@ -46,28 +111,28 @@ export function renderAgency(a, demos) {
 <main>
 <section class="hero wrap">
 <div class="hero-text">
-  <h1>Websites that get contractors more calls.</h1>
-  <p class="lede">For remodelers, roofers and HVAC companies. ${esc(a.price)} fixed, live in about a week.</p>
+  <h1>${esc(v.headline)}</h1>
+  <p class="lede">${esc(v.forWhom)} ${esc(a.price)} fixed, live in about a week.</p>
   ${a.special ? `<p class="special-note"><strong>${esc(a.special.name)}:</strong> ${esc(a.special.price)} if you book by ${esc(a.special.deadline)}.</p>` : ""}
   <div class="actions">
     <a class="btn btn-lg" href="#mockup">Get a free homepage mockup</a>
-    <a class="link" href="demo/${demo.slug}/">See a finished demo site</a>
+    <a class="link" href="${base}demo/${demo.slug}/">See a finished demo site</a>
   </div>
 </div>
 <div class="hero-demo">
-  <a class="frame" href="demo/${demo.slug}/" aria-label="Open the ${esc(demo.business.name)} demo site">
+  <a class="frame" href="${base}demo/${demo.slug}/" aria-label="Open the ${esc(demo.business.name)} demo site">
     <div class="frame-bar"><span></span><span></span><span></span><em>Demo site</em></div>
-    <img src="img/hero-1200.jpg" srcset="img/hero-640.jpg 640w, img/hero-1200.jpg 1200w, img/hero-1920.jpg 1920w" sizes="(min-width:1180px) 1100px, 100vw" alt="Homepage of the ${esc(demo.business.name)} demo site" width="1200" height="675">
+    <img src="${base}img/${demo.hero.image}-1200.jpg" srcset="${base}img/${demo.hero.image}-640.jpg 640w, ${base}img/${demo.hero.image}-1200.jpg 1200w, ${base}img/${demo.hero.image}-1920.jpg 1920w" sizes="(min-width:1180px) 1100px, 100vw" alt="Homepage of the ${esc(demo.business.name)} demo site" width="1200" height="675">
     <div class="frame-copy"><strong>${esc(demo.business.name)}</strong><span>${esc(demo.hero.headline)}</span></div>
   </a>
-  <p class="caption">A demo for a fictional remodeler. Try it on your phone.</p>
+  <p class="caption">A demo for a fictional ${esc(v.demoKind)}. Try it on your phone.</p>
 </div>
 </section>
 
 <section id="included" class="section wrap">
   <h2>What you get</h2>
   <dl class="included">
-    ${included.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("\n    ")}
+    ${v.included.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("\n    ")}
   </dl>
 </section>
 
@@ -87,7 +152,7 @@ export function renderAgency(a, demos) {
   <div class="price-main">
     ${a.special ? `<h2>${esc(a.special.name)}</h2>
     <p class="amount">${esc(a.special.price)}</p>
-    <p>Book by ${esc(a.special.deadline)} and launch before the spring rush. Limited to ${esc(a.special.spots)} projects. After that the price is ${esc(a.price)}.</p>` : `<h2>One fixed price</h2>
+    <p>Book by ${esc(a.special.deadline)} and ${esc(v.rush)}. Limited to ${esc(a.special.spots)} projects. After that the price is ${esc(a.price)}.</p>` : `<h2>One fixed price</h2>
     <p class="amount">${esc(a.price)}</p>
     <p>Half to start, half at launch.</p>`}
     <a class="btn btn-lg" href="#mockup">Get a free mockup first</a>
@@ -103,6 +168,13 @@ export function renderAgency(a, demos) {
   <div>
   ${faqs.map(([q, ans]) => `<details><summary>${esc(q)}</summary><p>${esc(ans)}</p></details>`).join("\n  ")}
   </div>
+</section>
+
+<section class="section wrap also">
+  <h2>We also build for</h2>
+  <ul>
+    ${others.map((o) => `<li><a href="${base}${o.path ? `${o.path}/` : base ? "" : "./"}">${esc(o.link)}</a></li>`).join("\n    ")}
+  </ul>
 </section>
 
 <section id="mockup" class="section cta">

@@ -1,13 +1,16 @@
 # Trueframe Sites
 
-The agency offer page and contractor demo sites, published with GitHub Pages.
+The agency offer pages and the contractor, restaurant and hotel demo sites, published with GitHub Pages.
 
-- `/` is the Trueframe Sites offer page (`src/agency.mjs`, settings in `agency.json`).
-- `/demo/<slug>/` is one contractor site per file in `sites/` (`src/contractor.mjs`).
+- `/`, `/restaurants/` and `/hotels/` are the offer pages (`src/agency.mjs`, one entry each in `AUDIENCES`; shared
+  settings such as price are in `agency.json`).
+- `/demo/<slug>/` is one site per file in `sites/`. Files with `"kind": "restaurant"` or `"hotel"` use
+  `src/hospitality.mjs`; the rest use `src/contractor.mjs`.
 
 ## Make a demo for a prospect
 
-1. Copy `sites/kestrel.json` to `sites/<prospect>.json` and change `slug`, the business details, services,
+1. Copy `sites/kestrel.json` (contractor), `sites/trattoria-ondina.json` (restaurant) or `sites/alder-post-inn.json`
+   (hotel) to `sites/<prospect>.json` and change `slug`, the business details, services,
    projects, service areas and `theme` (brand colors and Google Fonts).
 2. Add the prospect's photos to `images.json` (name to URL) and point `hero.image`, `services[].image`,
    `projects[].image` and `about.image` at those names.

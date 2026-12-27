@@ -1,0 +1,44 @@
+{
+  "slug": "catskill-seasons-inn",
+  "kind": "hotel",
+  "mockup": true,
+  "business": {
+    "name": "Catskill Seasons Inn",
+    "short": "the inn",
+    "tagline": "Inn",
+    "city": "Shandaken",
+    "state": "NY",
+    "phone": "(845) 688-2505",
+    "phoneHref": "+18456882505",
+    "address": "178 NY-42, Shandaken, NY 12480"
+  },
+  "theme": {
+    "ink": "#1d2a24",
+    "accent": "#2f6a4a",
+    "accentInk": "#ffffff",
+    "surface": "#eff3f0",
+    "headingFont": "Hanken Grotesk",
+    "bodyFont": "Public Sans"
+  },
+  "hero": {
+    "headline": "22 rooms on more than 60 acres in the Catskills.",
+    "sub": "About 12 minutes from Belleayre, 15 from Hunter and 20 from Windham.",
+    "image": "room_king",
+    "alt": "A guest room with a king bed"
+  },
+  "rooms": [
+    {
+      "name": "Rooms and suites",
+      "text": "Your photos, bed sizes and rates for each room would go here.",
+      "image": "room_suite"
+    }
+  ],
+  "feature": {
+    "nav": "Weddings and groups",
+    "title": "Room for your whole group",
+    "text": "With 22 rooms and over 60 acres, the inn suits medium and large gatherings. Weddings and events are hosted here.",
+    "image": "inn_exterior",
+    "alt": "An inn with a lawn and maple trees"
+  },
+  "formText": "Send your dates and we will confirm by phone."
+}
