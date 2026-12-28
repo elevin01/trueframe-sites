@@ -32,6 +32,7 @@ Every page loads `static/foundation.css` first. It holds the type scale, spacing
 - **Priority:** each section says one thing. A line of small text stays only if a customer would miss it.
 - **Page transitions:** a photo with class `carry` and the same `view-transition-name` on two pages travels between them.
   Demo photos use `shot-<slug>`, so the offer page photo grows into the demo's opening photo.
+  Offer pages prepare the next page when someone points at a link, so its photo is ready for the transition.
 - **Section transitions:** `opens` widens a colored band to the screen edges, `shot` settles a photo in its frame, and
   `stays` lets the next section slide over the opening photo. All follow the scroll position. Text never fades or moves.
 - **Fallbacks:** with reduced motion turned on, or in a browser without these features, pages load and scroll normally.
