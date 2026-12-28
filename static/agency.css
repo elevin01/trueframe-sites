@@ -47,6 +47,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 .included dt{font-weight:700;font-size:1.08rem}
 .included dd{margin:4px 0 0;color:var(--soft)}
 
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px;align-items:start;padding-bottom:0}
+.rule dl{margin:0}
+.rule dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.rule dl div:last-child{border-bottom:1px solid var(--line)}
+.rule dt{color:var(--soft)}
+.rule dd{margin:0;font-weight:800;font-size:1.3rem}
+
 .band{background:var(--band);width:100%}
 .steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;counter-reset:s}
 .steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:16px}
@@ -84,7 +91,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
   .top nav{display:none}
   .top-row{justify-content:space-between}
   .hero{padding:56px 0 28px}
-  .included,.price,.faq,.also{grid-template-columns:1fr}
+  .included,.price,.faq,.also,.rule{grid-template-columns:1fr}
   .faq{gap:16px}
   .steps{grid-template-columns:1fr 1fr}
   .frame-copy{position:static;background:var(--ink);padding:18px 20px}

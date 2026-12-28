@@ -70,7 +70,7 @@ p{margin:0 0 1em}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
 .gallery .g-big img{aspect-ratio:16/8}
 .gallery figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 2px 0;font-size:.95rem}
-.gallery figcaption span{color:color-mix(in srgb,var(--ink) 60%,#fff);white-space:nowrap}
+.gallery figcaption span{color:color-mix(in srgb,var(--ink) 75%,#fff);white-space:nowrap}
 
 /* Steps: numbered because the order is real */
 .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding:0;margin:28px 0 0}
