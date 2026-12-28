@@ -2,13 +2,7 @@
   "name": "Trueframe Sites",
   "domain": "trueframesites.com",
   "email": "emil@trueframesites.com",
-  "price": "$4,000",
+  "price": "$2,500",
   "carePrice": "$150",
-  "legal": "Trueframe Sites, a service of Orchen. 465 Tuckahoe Road #1221, Yonkers, NY 10710",
-  "special": {
-    "name": "Winter special",
-    "price": "$2,500",
-    "deadline": "January 31",
-    "spots": "3"
-  }
+  "legal": "Trueframe Sites, a service of Orchen. 465 Tuckahoe Road #1221, Yonkers, NY 10710"
 }

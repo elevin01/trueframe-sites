@@ -3,7 +3,7 @@
 The agency offer pages and the contractor, restaurant, hotel and medical demo sites, published with GitHub Pages.
 
 - `/`, `/restaurants/`, `/hotels/` and `/medical/` are the offer pages (`src/agency.mjs`, one entry each in `AUDIENCES`; shared
-  settings such as price are in `agency.json`, and an entry's `offer` overrides them for that page).
+  settings are in `agency.json`, including the one price every website has).
 - `/demo/<slug>/` is one site per file in `sites/`. Files with `"kind": "restaurant"` or `"hotel"` use
   `src/hospitality.mjs`; `"medical"` uses `src/medical.mjs`, which has no form on purpose, so the
   site never collects patient information; the rest use `src/contractor.mjs`.

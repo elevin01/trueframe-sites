@@ -73,10 +73,8 @@ export const AUDIENCES = [
     title: "Accessible websites for medical and dental practices",
     who: "medical and dental practices",
     headline: "A practice website every patient can use.",
-    // Overrides agency.json for this page only. The winter special does not apply here.
-    offer: { price: "$6,000", special: null },
     turnaround: "live about four weeks after we have your content",
-    priceNote: "Includes an accessibility audit by an outside specialist and the fixes it calls for on the pages we build. Half to start, half at launch.",
+    priceNote: "Half to start, half at launch. An audit by an outside accessibility specialist is optional, and you pay them directly.",
     rule: {
       title: "The federal deadline",
       text: "Health care providers that receive federal health funding must meet an accessibility standard called WCAG 2.1 AA.",
@@ -84,11 +82,11 @@ export const AUDIENCES = [
       source: ["Read the HHS announcement", "https://www.hhs.gov/press-room/hhs-extends-mobile-and-web-accessibility-deadline.html"]
     },
     callAbout: "30 minutes about your practice and the systems you use.",
-    reviewStep: ["Build and audit", "An outside specialist tests the pages while you check a preview."],
+    reviewStep: ["Build and check", "We test every page for accessibility while you check a preview."],
     included: [
       ["Up to 10 pages", "Home, services, providers, locations, insurance and patient information."],
       ["Built to WCAG 2.1 AA", "Readable contrast, clear labels, and every page usable with a keyboard."],
-      ["An outside audit", "A specialist tests the site by hand, and you keep the written report."],
+      ["Checked before launch", "We test with an automated tool and by keyboard, and fix what we find."],
       ["Patient information as web pages", "Instructions and policies that are now PDFs become pages."],
       ["Your portal and booking linked", "We never collect or store patient information."],
       ["Setup included", "Domain, hosting, SSL and page titles for local search."]
@@ -111,7 +109,7 @@ const shot = (base, demo, sizes, eager) => {
 const article = (word) => (/^[aeiou]/i.test(word) ? "an" : "a");
 
 export function renderAgency(agency, demos, v = AUDIENCES[0]) {
-  const a = { ...agency, ...v.offer };
+  const a = agency;
   const turnaround = v.turnaround || "live in about a week";
   const base = v.path ? "../" : "";
   const home = base || "./";
@@ -121,9 +119,7 @@ export function renderAgency(agency, demos, v = AUDIENCES[0]) {
   const mail = (subject) => `mailto:${a.email}?subject=${encodeURIComponent(subject)}`;
   const reviewStep = v.reviewStep || ["Review", "Check a preview link and ask for changes."];
   const faqs = [["Do I own the website?", "Yes: the domain, content and code."], ...v.faqs];
-  const deal = a.special
-    ? [`${a.special.price} if you book by ${a.special.deadline}.`, `${a.price} after that. It goes ${turnaround}.`]
-    : [`${a.price}, fixed.`, `It goes ${turnaround}.`];
+  const deal = [`${a.price}, fixed.`, `It goes ${turnaround}.`];
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -191,13 +187,11 @@ ${v.rule ? `<section id="deadline" class="section wrap pair rule">
 <section id="price" class="section dark opens">
   <div class="wrap price">
     <div class="price-lead">
-      <h2>${esc(a.special ? a.special.name : "One fixed price")}</h2>
-      <p class="amount">${esc(a.special ? a.special.price : a.price)}</p>
+      <h2>One price for every website</h2>
+      <p class="amount">${esc(a.price)}</p>
     </div>
     <div>
-      <p class="terms">${esc(a.special
-        ? `For ${a.special.spots} projects booked by ${a.special.deadline}, then ${a.price}. Half to start, half at launch.`
-        : v.priceNote || "Half to start, half at launch.")}</p>
+      <p class="terms">${esc(v.priceNote || "Half to start, half at launch.")}</p>
       <a class="btn btn-lg btn-invert" href="#mockup">Get a free mockup first</a>
     </div>
     <div class="price-side">
