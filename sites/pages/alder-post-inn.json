@@ -1,0 +1,64 @@
+{
+  "rooms": {
+    "title": "Rooms",
+    "lede": "Breakfast, Wi-Fi and parking are included in every rate.",
+    "items": [
+      {
+        "slug": "king-room",
+        "facts": [["Bed", "One king"], ["Sleeps", "2"], ["Floor", "First and second"], ["Bathroom", "Walk-in shower"]],
+        "included": ["Breakfast", "Wi-Fi and parking", "Air conditioning", "Coffee and tea in the room"],
+        "more": "Two of the king rooms are on the first floor with no steps from the parking area. Ask for one when you book.",
+        "photo": { "image": "king_bath", "alt": "The king room's bathroom, with a glass walk-in shower" }
+      },
+      {
+        "slug": "queen-room",
+        "facts": [["Bed", "One queen"], ["Sleeps", "2"], ["Floor", "Third, by stairs"], ["Bathroom", "Shower"]],
+        "included": ["Breakfast", "Wi-Fi and parking", "Air conditioning", "Coffee and tea in the room"],
+        "more": "These rooms are up two flights of stairs and have sloped ceilings. They are our lowest rate and the farthest from the street.",
+        "photo": { "image": "queen_desk", "alt": "The writing desk by the window in the queen room" }
+      },
+      {
+        "slug": "fireplace-suite",
+        "facts": [["Beds", "One king and a sofa bed"], ["Sleeps", "4"], ["Floor", "Second"], ["Bathroom", "Tub and walk-in shower"]],
+        "included": ["Breakfast", "Wi-Fi and parking", "Air conditioning", "Gas fireplace, October to April"],
+        "more": "The bedroom has its own door, so children can go to bed while you stay up by the fire.",
+        "photo": { "image": "suite_bed", "alt": "The suite's bedroom, seen from the sitting room" }
+      }
+    ]
+  },
+  "breakfast": {
+    "facts": [["Weekdays", "7:30 to 10:30 AM"], ["Weekends", "8 to 10:30 AM"], ["Price", "Included with your room"]],
+    "menuTitle": "What we cook",
+    "menu": [
+      ["Eggs", "Any way you like, with toast and potatoes"],
+      ["Pancakes", "Buttermilk, with maple syrup"],
+      ["Oatmeal", "With fruit and walnuts. Vegan on request."],
+      ["On the side", "Fruit, yogurt, bacon or sausage"]
+    ],
+    "early": "Leaving before breakfast? Tell us the night before and we will pack something for you.",
+    "photo": { "image": "inn_porch", "alt": "Chairs and a small table on the inn's front porch" }
+  },
+  "area": {
+    "title": "Around Rhinebeck",
+    "photo": { "image": "village", "alt": "Shops along a village main street" },
+    "lede": "The village is a short walk away. You will want a car for the rest.",
+    "groups": [
+      ["On foot", [["The village", "Restaurants, a bookstore and an independent movie theater."], ["Dutchess County Fairgrounds", "The county fair in August, and craft and antique shows in other months."]]],
+      ["A short drive", [["Old Rhinebeck Aerodrome", "Antique airplanes, with weekend air shows in summer and early fall."], ["Wilderstein", "A Queen Anne house and trails above the Hudson River."], ["Poets' Walk Park", "An easy walk through fields to a river view."]]]
+    ],
+    "directions": [
+      ["By train", "Amtrak stops at Rhinecliff-Kingston. Taxis meet some trains, so book one ahead."],
+      ["By car", "Parking is free and behind the inn."]
+    ]
+  },
+  "book": {
+    "title": "Check dates",
+    "text": "Send your dates and we will call you with what is open.",
+    "policies": [
+      ["Check-in and check-out", "Check in from 3 PM and check out by 11 AM."],
+      ["Cancellations", "Free up to 7 days ahead. After that we charge the first night."],
+      ["Children", "Welcome in every room. Cribs are free."],
+      ["Pets", "We can't take pets. Service animals are welcome."]
+    ]
+  }
+}
