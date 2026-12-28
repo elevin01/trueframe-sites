@@ -105,7 +105,7 @@ export const AUDIENCES = [
 // The photo of a demo. "carry" plus a shared view-transition-name lets it grow into the demo's own opening photo.
 const shot = (base, demo, sizes, eager) => {
   const src = (w) => `${base}img/${demo.hero.image}-${w}.jpg`;
-  return `<div class="shot carry" style="view-transition-name:shot-${demo.slug}"><img src="${src(1200)}" srcset="${src(640)} 640w, ${src(1200)} 1200w, ${src(1920)} 1920w" sizes="${sizes}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} width="1200" height="675"></div>`;
+  return `<div class="shot carry" style="view-transition-name:shot-${demo.slug}"><img src="${src(1200)}" srcset="${src(640)} 640w, ${src(1200)} 1200w, ${src(1920)} 1920w" sizes="${sizes}" alt="" ${eager ? 'fetchpriority="high" decoding="sync"' : 'loading="lazy"'} width="1200" height="675"></div>`;
 };
 
 const article = (word) => (/^[aeiou]/i.test(word) ? "an" : "a");
@@ -139,6 +139,7 @@ export function renderAgency(agency, demos, v = AUDIENCES[0]) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap">
 <link rel="stylesheet" href="${base}foundation.css">
 <link rel="stylesheet" href="${base}agency.css">
+<script type="speculationrules">{"prerender":[{"where":{"selector_matches":".frame, .top nav a"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">

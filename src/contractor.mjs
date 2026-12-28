@@ -5,7 +5,7 @@ export const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 export const img = (base, name, alt, { sizes = "100vw", eager = false, cls = "" } = {}) =>
-  `<img class="${cls}" src="${base}img/${name}-1200.jpg" srcset="${base}img/${name}-640.jpg 640w, ${base}img/${name}-1200.jpg 1200w, ${base}img/${name}-1920.jpg 1920w" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" width="1200" height="900">`;
+  `<img class="${cls}" src="${base}img/${name}-1200.jpg" srcset="${base}img/${name}-640.jpg 640w, ${base}img/${name}-1200.jpg 1200w, ${base}img/${name}-1920.jpg 1920w" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high" decoding="sync"' : 'loading="lazy" decoding="async"'} width="1200" height="900">`;
 
 // Archivo has a width axis; headings use it slightly wide.
 const AXES = { Archivo: "wdth,wght@100..125,400..800" };
