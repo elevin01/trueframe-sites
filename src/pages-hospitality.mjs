@@ -2,13 +2,15 @@
 //   restaurant: menu, private parties, about, hours and location, reserve
 //   inn:        rooms, one page per room, breakfast, area, book
 import { esc, img, hoursList, mapLink, page } from "./shell.mjs";
-import { KINDS, bookingForm, BOOKING_SCRIPT } from "./hospitality.mjs";
-import { PREFILL, carry, facts, photo, promises, footerLinks } from "./parts.mjs";
+import { KINDS, bookingForm, bookingScript } from "./hospitality.mjs";
+import { PREFILL, sharedBase, carry, facts, photo, promises, footerLinks } from "./parts.mjs";
 
 const NAV = {
   restaurant: [["menu/", "Menu"], ["private-parties/", "Private parties"], ["about/", "About"], ["visit/", "Hours and location"]],
   hotel: [["rooms/", "Rooms"], ["breakfast/", "Breakfast"], ["area/", "Around Rhinebeck"]]
 };
+// Pages a business may not need. Each exists only when its part of the pages file does.
+const PART = { "private-parties/": "parties", "about/": "about", "visit/": "visit", "breakfast/": "breakfast", "area/": "area" };
 const BOOK = { restaurant: "reserve/", hotel: "book/" };
 
 export function hospitalitySite(d, { root = "", current = "" }) {
@@ -30,7 +32,7 @@ export function hospitalitySite(d, { root = "", current = "" }) {
     <p>${phone}</p>`
     };
   }
-  const nav = NAV[d.kind].map(([p, label], i) => ({ href: root + p, label: p === "area/" ? d.pages.area.title : label, current: p === current, key: i === 0 }));
+  const nav = NAV[d.kind].filter(([p]) => !PART[p] || d.pages[PART[p]]).map(([p, label], i) => ({ href: root + p, label: p === "area/" ? d.pages.area.title : label, current: p === current, key: i === 0 }));
   return {
     nav,
     footer: `    <div>
@@ -38,8 +40,8 @@ export function hospitalitySite(d, { root = "", current = "" }) {
       <p>${esc(b.address)}<br><a href="${mapLink(`${b.name}, ${b.address}`)}">Get directions</a></p>
       <p>${phone}</p>
     </div>
-    ${footerLinks([...nav, { href: root + BOOK[d.kind], label: KINDS[d.kind].cta, current: current === BOOK[d.kind] }])}
-    ${b.hours ? hoursList(b.hours) : `<p>Check in from 3 PM.<br>Check out by 11 AM.</p>`}`
+    ${footerLinks([...nav, ...(d.ordering ? [{ href: esc(d.ordering.url), label: d.ordering.label }] : []), d.booking && !hotel ? { href: esc(d.booking.url), label: d.booking.label } : { href: root + BOOK[d.kind], label: KINDS[d.kind].cta, current: current === BOOK[d.kind] }])}
+    ${b.hours ? hoursList(b.hours) : b.checkTimes ? `<p>${b.checkTimes.map(esc).join("<br>")}</p>` : ""}`
   };
 }
 
@@ -57,21 +59,22 @@ export function hospitalityPages(d, { agency }) {
   const hotel = d.kind === "hotel";
   const book = BOOK[d.kind];
   const cta = d.cta || KINDS[d.kind].cta;
+  const bookHref = (root) => (d.booking ? esc(d.booking.url) : root + book);
   const map = mapLink(`${b.name}, ${b.address}`);
   const call = `<a href="tel:${b.phoneHref}">${esc(b.phone)}</a>`;
 
   const make = (path, p, body) => {
     const root = "../".repeat(path.split("/").length - 1);
-    const base = `${root}../../`;
+    const base = sharedBase(d, root);
     const top = `${path.split("/")[0]}/`;
     const site = hospitalitySite(d, { root, current: top });
     return {
       path,
-      html: page(d, { base, root, agency }, {
+      html: page(d, { base, root, path, agency }, {
         ...p,
         nav: site.nav.map((n) => (n.current && path !== top ? { ...n, current: false } : n)),
         footer: site.footer,
-        cta: { href: top === book ? "#book" : root + book, label: cta },
+        cta: { href: d.booking ? bookHref(root) : top === book ? "#book" : root + book, label: cta },
         body: body({ root, base })
       })
     };
@@ -81,18 +84,21 @@ export function hospitalityPages(d, { agency }) {
   <div class="wrap band-row">
     <h2>${esc(title)}</h2>
     <div class="hero-actions">
-      <a class="btn btn-invert btn-lg" href="${root}${book}">${esc(cta)}</a>
+      <a class="btn btn-invert btn-lg" href="${bookHref(root)}">${esc(cta)}</a>
       <a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>
     </div>
   </div>
 </section>`;
+
+  // Leaves out the optional pages this business has no content for.
+  const some = (part, build) => (P[part] ? [build()] : []);
 
   if (!hotel) {
     const f = d.feature;
     return [
       make("menu/", {
         title: `Menu | ${b.name}`,
-        description: `The dinner menu at ${b.name} in ${b.city}, with prices.`,
+        description: P.menu.description || `The menu at ${b.name} in ${b.city}, with prices.`,
         image: P.menu.photo.image
       }, ({ base, root }) => `<section class="wrap title-row">
   <h1>${esc(P.menu.title)}</h1>
@@ -107,16 +113,16 @@ export function hospitalityPages(d, { agency }) {
   </div>
   <div class="card-photos">
     ${photo(base, P.menu.photo, "(min-width: 900px) 40vw, 100vw")}
-    ${d.photos.map((p) => photo(base, p, "(min-width: 900px) 40vw, 100vw")).join("\n    ")}
+    ${(d.photos || []).map((p) => photo(base, p, "(min-width: 900px) 40vw, 100vw")).join("\n    ")}
   </div>
 </div>
-${ask(root, "Come for dinner.")}`),
+${ask(root, P.ask)}`),
 
-      make("private-parties/", {
+      ...some("parties", () => make("private-parties/", {
         title: `Private parties | ${b.name}`,
         description: f.text,
         image: f.image,
-        script: BOOKING_SCRIPT
+        script: bookingScript(d)
       }, ({ base }) => `<div class="lead-photo">${carry(d, "party", img(base, f.image, f.alt, { eager: true }))}</div>
 <div class="wrap detail-head">
   <div>
@@ -137,9 +143,9 @@ ${ask(root, "Come for dinner.")}`),
     </div>
     ${bookingForm(d, { groups: true, submit: "Ask about this date" })}
   </div>
-</section>`),
+</section>`)),
 
-      make("about/", {
+      ...some("about", () => make("about/", {
         title: `About | ${b.name}`,
         description: P.about.story[0],
         image: P.about.photo.image
@@ -154,11 +160,11 @@ ${ask(root, "Come for dinner.")}`),
   <div class="shot opens">${img(base, P.about.photo2.image, P.about.photo2.alt)}</div>
   <div class="wrap two-col"><h2>${esc(P.about.barTitle)}</h2><p class="lede">${esc(P.about.barText)}</p></div>
 </section>
-${ask(root, "Come for dinner.")}`),
+${ask(root, P.ask)}`)),
 
-      make("visit/", {
+      ...some("visit", () => make("visit/", {
         title: `Hours and location | ${b.name}`,
-        description: `Hours, address, parking and train directions for ${b.name} in ${b.city}.`
+        description: P.visit.description || `Hours, address and directions for ${b.name} in ${b.city}.`
       }, ({ base }) => `<section class="wrap title-row">
   <h1>${esc(P.visit.title)}</h1>
   <p class="lede"><strong>${esc(b.address)}</strong><br>${call}</p>
@@ -167,28 +173,28 @@ ${ask(root, "Come for dinner.")}`),
   <div>
     <h2 class="vh">Hours</h2>
     ${hoursList(b.hours)}
-    <p class="links"><a class="btn btn-primary" href="../${book}">${esc(cta)}</a><a class="text-link" href="${map}">Get directions</a></p>
+    <p class="links"><a class="btn btn-primary" href="${bookHref("../")}">${esc(cta)}</a><a class="text-link" href="${map}">Get directions</a></p>
   </div>
   <div class="shot frame-43">${img(base, d.hero.image, d.hero.alt, { sizes: "(min-width: 900px) 50vw, 100vw", eager: true })}</div>
 </section>
 <section class="section wrap">
   <h2 class="vh">Getting here</h2>
   ${promises(P.visit.info)}
-</section>`),
+</section>`)),
 
-      make("reserve/", {
+      ...(d.booking ? [] : [make("reserve/", {
         title: `Reserve a table | ${b.name}`,
         description: `Ask for a table at ${b.name} in ${b.city}.`,
-        script: BOOKING_SCRIPT
+        script: bookingScript(d)
       }, () => `<section class="wrap estimate form-page" id="book">
   <div>
     <h1>${esc(P.reserve.title)}</h1>
-    <p class="lede">We hold tables for 15 minutes. For more than 8 people, see <a href="../private-parties/">private parties</a>.</p>
+    <p class="lede">${esc(P.reserve.text)}${P.parties ? ' For more than 8 people, see <a href="../private-parties/">private parties</a>.' : ""}</p>
     ${hoursList(b.hours)}
     <p>Or call ${call}.</p>
   </div>
   ${bookingForm(d)}
-</section>`)
+</section>`)])
     ];
   }
 
@@ -228,7 +234,7 @@ ${ask(root, "Come for dinner.")}`),
     <h1>${esc(r.name)}</h1>
     <p class="lede">${esc(r.text)}</p>
     <p class="rate">${esc(r.rate)}</p>
-    <p class="links"><a class="btn btn-primary btn-lg" href="${root}${book}?room=${encodeURIComponent(r.name)}">Check dates for this room</a></p>
+    <p class="links"><a class="btn btn-primary btn-lg" href="${d.booking ? bookHref(root) : `${root}${book}?room=${encodeURIComponent(r.name)}`}">Check dates for this room</a></p>
   </div>
   ${facts(r.facts)}
 </div>
@@ -240,13 +246,13 @@ ${ask(root, "Come for dinner.")}`),
     <p>${esc(r.more)}</p>
   </div>
 </section>
-<a class="next-job" href="${root}rooms/${next.slug}/">
+${rooms.length > 1 ? `<a class="next-job" href="${root}rooms/${next.slug}/">
   <span class="wrap"><span>Next room</span><strong>${esc(next.name)}</strong></span>
   ${carry(d, next.slug, img(base, next.image, ""))}
-</a>`);
+</a>` : ""}`);
     }),
 
-    make("breakfast/", {
+    ...some("breakfast", () => make("breakfast/", {
       title: `Breakfast | ${b.name}`,
       description: f.text,
       image: f.image
@@ -266,9 +272,9 @@ ${ask(root, "Come for dinner.")}`),
     <p>${esc(P.breakfast.early)}</p>
   </div>
 </section>
-${ask(root, "Stay the night.")}`),
+${ask(root, P.ask)}`)),
 
-    make("area/", {
+    ...some("area", () => make("area/", {
       title: `${P.area.title} | ${b.name}`,
       description: P.area.lede,
       image: P.area.photo.image
@@ -292,12 +298,12 @@ ${P.area.groups.map(([t, places]) => `<section class="wrap two-col places">
     ${promises(P.area.directions)}
   </div>
 </section>
-${ask(root, "Stay the night.")}`),
+${ask(root, P.ask)}`)),
 
     make("book/", {
       title: `Check dates | ${b.name}`,
       description: P.book.text,
-      script: BOOKING_SCRIPT + PREFILL
+      script: d.booking ? "" : bookingScript(d) + PREFILL
     }, () => `<section class="wrap estimate form-page" id="book">
   <div>
     <h1>${esc(P.book.title)}</h1>

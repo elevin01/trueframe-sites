@@ -10,7 +10,8 @@
     "state": "NY",
     "phone": "(845) 555-0164",
     "phoneHref": "+18455550164",
-    "address": "Rhinebeck, NY 12572"
+    "address": "Rhinebeck, NY 12572",
+    "checkTimes": ["Check in from 3 PM.", "Check out by 11 AM."]
   },
   "theme": {
     "ink": "#16263a",

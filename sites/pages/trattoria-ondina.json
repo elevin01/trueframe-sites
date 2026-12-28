@@ -1,7 +1,9 @@
 {
+  "ask": "Come for dinner.",
   "homeMenu": ["Pasta", "Mains"],
   "menu": {
     "title": "Menu",
+    "description": "The dinner menu at Trattoria Ondina in Tarrytown, with prices.",
     "photo": { "image": "burrata", "alt": "Burrata with roasted peppers and grilled bread" },
     "sections": [
       { "section": "To start", "items": [
@@ -66,6 +68,7 @@
   },
   "visit": {
     "title": "Hours and location",
+    "description": "Hours, address, parking and train directions for Trattoria Ondina in Tarrytown.",
     "info": [
       ["By train", "Tarrytown station is on the Metro-North Hudson Line. Walk up the hill to Main Street."],
       ["Parking", "There is metered parking on Main Street and in the village lots."],
@@ -73,5 +76,5 @@
       ["Children", "High chairs are here, and the kitchen makes half portions of any pasta."]
     ]
   },
-  "reserve": { "title": "Reserve a table" }
+  "reserve": { "title": "Reserve a table", "text": "We hold tables for 15 minutes." }
 }

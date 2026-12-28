@@ -3,8 +3,12 @@
 
 import { esc, img, heroMedia, page } from "./shell.mjs";
 import { contractorSite, featured } from "./pages-contractor.mjs";
+import { formAttrs, formExtras, sentText, whenValid } from "./lead-form.mjs";
 
-export const estimateForm = (d) => `<form class="form" id="estimate-form" novalidate>
+const CALL_BACK = "We call back the same business day.";
+export const callBack = (d) => d.estimateText || CALL_BACK;
+
+export const estimateForm = (d) => `<form class="form" id="estimate-form"${formAttrs(d)} novalidate>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
       <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
       <div class="field"><label for="f-zip">ZIP code</label><input id="f-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" required></div>
@@ -13,10 +17,10 @@ export const estimateForm = (d) => `<form class="form" id="estimate-form" novali
         .join("")}</select></div>
       <div class="field field-wide"><label for="f-msg">Details <span class="muted">(optional)</span></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
       <p class="form-error" id="form-error" role="alert" hidden>Please add your name, a phone number and a 5-digit ZIP code so we can call you back.</p>
-      <button class="btn btn-primary btn-lg field-wide" type="submit">Request my estimate</button>
+      ${formExtras(d)}<button class="btn btn-primary btn-lg field-wide" type="submit">Request my estimate</button>
       <div class="form-done field-wide" id="form-done" hidden role="status">
         <h3>Thanks, we have your request.</h3>
-        <p>${d.demo || d.mockup ? "This is a mockup, so nothing was sent." : "We will call you back soon."}</p>
+        <p>${sentText(d, "This is a mockup, so nothing was sent.", "We will call you back soon.")}</p>
       </div>
     </form>`;
 
@@ -32,14 +36,14 @@ const SWAP_SCRIPT = `// Pointing at a service shows its photo. The list reads th
 })();
 `;
 
-export const ESTIMATE_SCRIPT = `document.getElementById("estimate-form").addEventListener("submit", function (e) {
+export const estimateScript = (d) => `document.getElementById("estimate-form").addEventListener("submit", function (e) {
   e.preventDefault();
   var f = e.target, err = document.getElementById("form-error");
   var ok = f.name.value.trim() && f.phone.value.replace(/\\D/g, "").length >= 10 && /^\\d{5}$/.test(f.zip.value.trim());
   err.hidden = !!ok;
   if (!ok) return;
-  Array.prototype.forEach.call(f.querySelectorAll(".field, button[type=submit]"), function (el) { el.hidden = true; });
-  document.getElementById("form-done").hidden = false;
+  ${whenValid(d, `Array.prototype.forEach.call(f.querySelectorAll(".field, button[type=submit]"), function (el) { el.hidden = true; });
+  document.getElementById("form-done").hidden = false;`)}
 });
 `;
 
@@ -60,7 +64,7 @@ export function renderContractor(d, { base = "../../", agency } = {}) {
   // On a multi-page site the homepage shows only the featured projects and links on to the inner pages.
   const jobs = d.pages ? featured(d) : d.projects;
   const body = `<section class="hero">
-  ${heroMedia(base, d, `A home in ${b.city} after a ${b.short} project`)}
+  ${heroMedia(base, d, d.hero.alt || `A home in ${b.city} after a ${b.short} project`)}
   <div class="wrap hero-copy">
     <h1>${esc(d.hero.headline)}</h1>
     <div class="hero-side">
@@ -122,7 +126,7 @@ ${d.about ? `<section id="about" class="section">
       <p>${esc(d.about.text)}</p>
       ${d.pages ? `<p><a class="text-link" href="about/">About ${esc(b.short)}</a></p>` : ""}
     </div>
-    <figure class="shot">${img(base, d.about.image, `${b.short} crew at work`, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
+    <figure class="shot">${img(base, d.about.image, d.about.alt || `${b.short} crew at work`, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
   </div>
 </section>` : ""}
 
@@ -137,7 +141,7 @@ ${!d.pages && d.areas && d.areas.length ? `<section id="areas" class="section ar
   <div class="wrap estimate">
     <div>
       <h2>${esc(d.cta || "Get a free estimate")}</h2>
-      <p>${esc(d.estimateText || "We call back the same business day.")} Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
+      <p>${esc(callBack(d))} Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
       ${d.steps && d.steps.length > 1 ? `<h3 class="next-title">What happens next</h3>
       <ol class="next">${d.steps.slice(1).map((s) => `<li>${esc(s.name)}</li>`).join("")}</ol>` : ""}
     </div>
@@ -155,6 +159,6 @@ ${!d.pages && d.areas && d.areas.length ? `<section id="areas" class="section ar
     cta: { href: "#estimate", label: d.ctaShort || "Free estimate" },
     body,
     footer: site.footer,
-    script: SWAP_SCRIPT + ESTIMATE_SCRIPT
+    script: SWAP_SCRIPT + estimateScript(d)
   });
 }

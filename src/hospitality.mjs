@@ -3,6 +3,7 @@
 import { esc, img, heroMedia, hoursList, mapLink, page } from "./shell.mjs";
 import { hospitalitySite } from "./pages-hospitality.mjs";
 import { carry } from "./parts.mjs";
+import { formAttrs, formExtras, sentText, whenValid } from "./lead-form.mjs";
 
 export const KINDS = {
   restaurant: { schema: "Restaurant", cta: "Reserve a table", formTitle: "Reserve a table", submit: "Request this table" },
@@ -11,14 +12,15 @@ export const KINDS = {
 
 export function bookingForm(d, { groups = d.groups, submit = d.submit } = {}) {
   const hotel = d.kind === "hotel";
-  const sample = d.demo || d.mockup;
+  // A client's own booking service (OpenTable, Resy, a hotel booking engine) replaces the form. Party requests keep it.
+  if (d.booking && !groups) return `<div class="form-link"><a class="btn btn-primary btn-lg" href="${esc(d.booking.url)}">${esc(d.booking.label)}</a></div>`;
   const field = (id, label, attrs, wide = "") =>
     `<div class="field ${wide}"><label for="f-${id}">${label}</label><input id="f-${id}" name="${id}" ${attrs} required></div>`;
   const guests = groups ? field("guests", "Number of people", 'type="number" min="1" inputmode="numeric" value="20"') : `<div class="field"><label for="f-guests">Guests</label><select id="f-guests" name="guests">${(hotel ? [1, 2, 3, 4] : [1, 2, 3, 4, 5, 6, 7, 8])
     .map((n) => `<option${n === 2 ? " selected" : ""}>${n}</option>`)
     .join("")}</select></div>`;
 
-  return `<form class="form" id="booking-form" novalidate>
+  return `<form class="form" id="booking-form"${formAttrs(d)} novalidate>
       ${hotel
         ? field("arrive", "Arrive", 'type="date"') + field("depart", "Depart", 'type="date"')
         : field("date", "Date", 'type="date"') + field("time", "Time", 'type="time" value="19:00"')}
@@ -27,15 +29,15 @@ export function bookingForm(d, { groups = d.groups, submit = d.submit } = {}) {
       ${field("phone", "Phone", 'type="tel" autocomplete="tel" inputmode="tel"', hotel && d.pages ? "field-wide" : "")}
       ${field("name", "Your name", 'autocomplete="name"', "field-wide")}
       <p class="form-error" id="form-error" role="alert" hidden></p>
-      <button class="btn btn-primary btn-lg field-wide" type="submit">${esc(submit || KINDS[d.kind].submit)}</button>
+      ${formExtras(d)}<button class="btn btn-primary btn-lg field-wide" type="submit">${esc(submit || KINDS[d.kind].submit)}</button>
       <div class="form-done field-wide" id="form-done" hidden role="status">
         <h3>Thanks, we have your request.</h3>
-        <p>${sample ? "This is a sample site, so nothing was sent." : "We will call you to confirm."}</p>
+        <p>${sentText(d, "This is a sample site, so nothing was sent.", "We will call you to confirm.")}</p>
       </div>
     </form>`;
 }
 
-export const BOOKING_SCRIPT = `(function () {
+export const bookingScript = (d) => `(function () {
   var f = document.getElementById("booking-form"), err = document.getElementById("form-error");
   var now = new Date(), today = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   f.querySelectorAll("input[type=date]").forEach(function (i) { i.min = today; });
@@ -50,8 +52,8 @@ export const BOOKING_SCRIPT = `(function () {
     err.textContent = msg;
     err.hidden = !msg;
     if (msg) return;
-    f.querySelectorAll(".field, button[type=submit]").forEach(function (el) { el.hidden = true; });
-    document.getElementById("form-done").hidden = false;
+    ${whenValid(d, `f.querySelectorAll(".field, button[type=submit]").forEach(function (el) { el.hidden = true; });
+    document.getElementById("form-done").hidden = false;`)}
   });
 })();
 `;
@@ -61,6 +63,7 @@ export function renderHospitality(d, { base = "../../", agency } = {}) {
   const k = KINDS[d.kind];
   const hotel = d.kind === "hotel";
   const cta = d.cta || k.cta;
+  const bookHref = d.booking ? esc(d.booking.url) : "#book";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -74,6 +77,7 @@ export function renderHospitality(d, { base = "../../", agency } = {}) {
   const site = hospitalitySite(d, { base });
   // On a multi-page site the homepage shows part of the menu and links on to the inner pages.
   const multi = !!d.pages;
+  const hasFeaturePage = multi && !!(hotel ? d.pages.breakfast : d.pages.parties);
   const menu = d.menu && multi ? d.menu.filter((s) => d.pages.homeMenu.includes(s.section)) : d.menu;
   const roomPage = (i) => `rooms/${d.pages.rooms.items[i].slug}/`;
   const body = `<section class="hero">
@@ -83,8 +87,9 @@ export function renderHospitality(d, { base = "../../", agency } = {}) {
     <div class="hero-side">
       <p class="lede">${esc(d.hero.sub)}</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="#book">${esc(cta)}</a>
-        ${d.menu ? `<a class="btn btn-ghost btn-lg" href="${multi ? "menu/" : "#menu"}">See the ${esc((d.menuNav || "menu").toLowerCase())}</a>` : `<a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>`}
+        <a class="btn btn-primary btn-lg" href="${bookHref}">${esc(cta)}</a>
+        ${d.ordering ? `<a class="btn btn-ghost btn-lg" href="${esc(d.ordering.url)}">${esc(d.ordering.label)}</a>
+        ` : ""}${d.menu ? `<a class="btn btn-ghost btn-lg" href="${multi ? "menu/" : "#menu"}">See the ${esc((d.menuNav || "menu").toLowerCase())}</a>` : `<a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>`}
       </div>
     </div>
   </div>
@@ -113,7 +118,7 @@ ${d.rooms ? `<section id="rooms" class="section">
         ${r.image ? (multi
           ? `<a href="${roomPage(i)}" tabindex="-1" aria-hidden="true">${carry(d, d.pages.rooms.items[i].slug, img(base, r.image, "", { sizes: "(min-width: 900px) 60vw, 100vw" }))}</a>`
           : `<div class="shot">${img(base, r.image, r.alt || r.name, { sizes: "(min-width: 900px) 60vw, 100vw" })}</div>`) : ""}
-        <div><h3>${esc(r.name)}</h3>${r.rate ? `<p class="rate">${esc(r.rate)}</p>` : ""}<p>${esc(r.text)}</p>${multi ? `<a class="text-link" href="${roomPage(i)}">See the ${esc(r.name.toLowerCase())}</a>` : `<a class="text-link" href="#book">Check dates<span class="vh"> for the ${esc(r.name)}</span></a>`}</div>
+        <div><h3>${esc(r.name)}</h3>${r.rate ? `<p class="rate">${esc(r.rate)}</p>` : ""}<p>${esc(r.text)}</p>${multi ? `<a class="text-link" href="${roomPage(i)}">See the ${esc(r.name.toLowerCase())}</a>` : `<a class="text-link" href="${bookHref}">Check dates<span class="vh"> for the ${esc(r.name)}</span></a>`}</div>
       </li>`).join("\n      ")}
     </ul>
   </div>
@@ -124,9 +129,9 @@ ${d.feature ? `<section id="feature" class="section section-ink opens">
     <div>
       <h2>${esc(d.feature.title)}</h2>
       <p>${esc(d.feature.text)}</p>
-      ${multi ? `<a class="text-link" href="${hotel ? "breakfast/" : "private-parties/"}">${hotel ? "What we cook" : "Party menu and prices"}</a>` : `<a class="text-link" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>`}
+      ${hasFeaturePage ? `<a class="text-link" href="${hotel ? "breakfast/" : "private-parties/"}">${hotel ? "What we cook" : "Party menu and prices"}</a>` : `<a class="text-link" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>`}
     </div>
-    ${multi ? carry(d, hotel ? "breakfast" : "party", img(base, d.feature.image, d.feature.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })) : `<figure class="shot">${img(base, d.feature.image, d.feature.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>`}
+    ${hasFeaturePage ? carry(d, hotel ? "breakfast" : "party", img(base, d.feature.image, d.feature.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })) : `<figure class="shot">${img(base, d.feature.image, d.feature.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>`}
   </div>
 </section>` : ""}
 
@@ -149,9 +154,9 @@ ${d.feature ? `<section id="feature" class="section section-ink opens">
     ogDescription: d.hero.headline,
     jsonLd,
     nav: site.nav,
-    cta: { href: "#book", label: cta },
+    cta: { href: bookHref, label: cta },
     body,
     footer: site.footer,
-    script: BOOKING_SCRIPT
+    script: d.booking && !d.groups ? "" : bookingScript(d)
   });
 }

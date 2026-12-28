@@ -1,8 +1,8 @@
 // Inner pages of a multi-page contractor site: services, projects, one page per featured project, about and estimate.
 // They exist only when there is a sites/pages/<slug>.json file.
 import { esc, img, page } from "./shell.mjs";
-import { estimateForm, ESTIMATE_SCRIPT } from "./contractor.mjs";
-import { PREFILL, carry, facts, photo, promises, faqs, footerLinks } from "./parts.mjs";
+import { estimateForm, estimateScript, callBack } from "./contractor.mjs";
+import { PREFILL, sharedBase, carry, facts, photo, promises, faqs, footerLinks } from "./parts.mjs";
 
 export function contractorSite(d, { root = "", current = "" }) {
   const b = d.business;
@@ -31,12 +31,12 @@ export function contractorSite(d, { root = "", current = "" }) {
     nav,
     footer: `    <div>
       <p class="brand">${esc(b.name)}</p>
-      <p>${esc(b.address)}<br>${esc(b.license)}</p>
+      <p>${esc(b.address)}${b.license ? `<br>${esc(b.license)}` : ""}</p>
     </div>
-    ${footerLinks([...nav, { href: `${root}estimate/`, label: "Free estimate", current: current === "estimate/" }])}
+    ${footerLinks([...nav, { href: `${root}estimate/`, label: d.ctaShort || "Free estimate", current: current === "estimate/" }])}
     <div>
       <p>${phone}</p>
-      <p>${esc(b.hours)}</p>
+      ${b.hours ? `<p>${esc(b.hours)}</p>` : ""}
     </div>`
   };
 }
@@ -51,12 +51,12 @@ export function contractorPages(d, { agency }) {
 
   const make = (path, p, body) => {
     const root = "../".repeat(path.split("/").length - 1);
-    const base = `${root}../../`;
+    const base = sharedBase(d, root);
     const top = `${path.split("/")[0]}/`;
     const site = contractorSite(d, { root, current: top });
     return {
       path,
-      html: page(d, { base, root, agency }, {
+      html: page(d, { base, root, path, agency }, {
         ...p,
         nav: site.nav.map((n) => (n.current && path !== top ? { ...n, current: false } : n)),
         footer: site.footer,
@@ -70,7 +70,7 @@ export function contractorPages(d, { agency }) {
   <div class="wrap band-row">
     <h2>${esc(title)}</h2>
     <div class="hero-actions">
-      <a class="btn btn-primary btn-lg" href="${root}estimate/">Get a free estimate</a>
+      <a class="btn btn-primary btn-lg" href="${root}estimate/">${esc(d.cta || "Get a free estimate")}</a>
       <a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>
     </div>
   </div>
@@ -78,8 +78,8 @@ export function contractorPages(d, { agency }) {
 
   const services = make("services/", {
     title: `Services | ${b.name}`,
-    description: `Kitchens, bathrooms, roofs, basements and decks in ${b.city}, ${b.state}.`,
-    image: "kitchen"
+    description: P.services.description || `${d.services.map((s) => s.name).join(", ")} in ${b.city}, ${b.state}.`,
+    image: d.services[0].image
   }, ({ root, base }) => `<section class="wrap title-row">
   <h1>${esc(P.services.title)}</h1>
   <p class="lede">${esc(P.services.lede)}</p>
@@ -107,7 +107,7 @@ export function contractorPages(d, { agency }) {
   const projects = make("projects/", {
     title: `Projects | ${b.name}`,
     description: P.projects.lede,
-    image: "kitchen"
+    image: jobs[0].image
   }, ({ base, root }) => `<section class="wrap title-row">
   <h1>${esc(P.projects.title)}</h1>
   <p class="lede">${esc(P.projects.lede)}</p>
@@ -118,12 +118,12 @@ export function contractorPages(d, { agency }) {
     <h2>${esc(j.title)}</h2><span>${esc(j.where)}</span>
   </a></li>`).join("\n  ")}
 </ul>
-<section class="wrap more-jobs">
+${d.projects.length > jobs.length ? `<section class="wrap more-jobs">
   <h2>More of our work</h2>
   <div class="pair">
   ${d.projects.slice(jobs.length).map((p) => photo(base, { image: p.image, alt: p.title, caption: `${p.title}, ${p.where}` })).join("\n  ")}
   </div>
-</section>
+</section>` : ""}
 ${ask(root, "Tell us about your house.")}`);
 
   const details = jobs.map((j, i) => {
@@ -145,15 +145,15 @@ ${ask(root, "Tell us about your house.")}`);
   <section><h2>What they wanted</h2><p>${esc(j.wanted)}</p></section>
   <section><h2>What we did</h2><p>${esc(j.did)}</p></section>
 </div>
-<div class="wrap pair pair-uneven">
+${j.before && j.detail ? `<div class="wrap pair pair-uneven">
   ${photo(base, j.before)}
   ${photo(base, j.detail)}
-</div>
+</div>` : ""}
 </article>
-<a class="next-job" href="${root}projects/${next.slug}/">
+${jobs.length > 1 ? `<a class="next-job" href="${root}projects/${next.slug}/">
   <span class="wrap"><span>Next project</span><strong>${esc(next.title)}</strong></span>
   ${carry(d, next.slug, img(base, next.image, ""))}
-</a>`);
+</a>` : ""}`);
   });
 
   const about = make("about/", {
@@ -165,7 +165,7 @@ ${ask(root, "Tell us about your house.")}`);
     <h1>${esc(d.about.title)}</h1>
     <p class="lede">${esc(d.about.text)}</p>
   </div>
-  <div class="shot">${img(base, d.about.image, `${b.short} crew at work`, { sizes: "(min-width: 900px) 50vw, 100vw", eager: true })}</div>
+  <div class="shot">${img(base, d.about.image, d.about.alt || `${b.short} crew at work`, { sizes: "(min-width: 900px) 50vw, 100vw", eager: true })}</div>
 </section>
 <section class="section wrap two-col">
   <h2>What you can count on</h2>
@@ -184,13 +184,13 @@ ${ask(root, "Tell us about your house.")}`);
 ${ask(root, "Tell us about your house.")}`);
 
   const estimate = make("estimate/", {
-    title: `Free estimate | ${b.name}`,
+    title: `${d.ctaShort || "Free estimate"} | ${b.name}`,
     description: d.hero.sub,
-    script: ESTIMATE_SCRIPT + PREFILL
+    script: estimateScript(d) + PREFILL
   }, () => `<section class="wrap estimate form-page" id="estimate">
   <div>
     <h1>${esc(P.estimate.title)}</h1>
-    <p class="lede">We call back the same business day. Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
+    <p class="lede">${esc(callBack(d))} Or call <a href="tel:${b.phoneHref}">${esc(b.phone)}</a>.</p>
     <h2 class="next-title small-title">What happens next</h2>
     <ol class="next">${d.steps.slice(1).map((s) => `<li>${esc(s.name)}</li>`).join("")}</ol>
   </div>
