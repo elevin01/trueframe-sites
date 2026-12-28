@@ -1,0 +1,69 @@
+{
+  "slug": "larch-street-family-medicine",
+  "kind": "medical",
+  "demo": true,
+  "business": {
+    "name": "Larch Street Family Medicine",
+    "tagline": "Family doctors",
+    "city": "White Plains",
+    "state": "NY",
+    "phone": "(914) 555-0142",
+    "phoneHref": "+19145550142"
+  },
+  "theme": {
+    "ink": "#14262b",
+    "accent": "#0b5c66",
+    "accentInk": "#ffffff",
+    "surface": "#e9f1f2",
+    "headingFont": "Atkinson Hyperlegible",
+    "bodyFont": "Atkinson Hyperlegible"
+  },
+  "hero": {
+    "headline": "Family doctors in White Plains and Yonkers.",
+    "sub": "We see adults and children for checkups, sick visits and long-term conditions. New patients are welcome.",
+    "image": "clinic_waiting",
+    "alt": "The waiting room, with a front desk, wooden chairs and a wide clear aisle"
+  },
+  "services": [
+    { "name": "Checkups and vaccines", "text": "Yearly physicals, school and camp forms, and vaccines for children and adults." },
+    { "name": "Sick visits", "text": "Call before noon and we will try to see you the same day." },
+    { "name": "Long-term conditions", "text": "Ongoing care for diabetes, high blood pressure, asthma and thyroid conditions." },
+    { "name": "Women's health", "text": "Routine exams, screening tests and birth control." }
+  ],
+  "providers": [
+    { "name": "Dana Okafor, MD", "role": "Family medicine", "note": "Sees patients in White Plains." },
+    { "name": "Luis Ferrante, MD", "role": "Family medicine", "note": "Sees patients in both offices. Speaks Spanish." },
+    { "name": "Priya Raman, NP", "role": "Nurse practitioner", "note": "Sees patients in Yonkers." },
+    { "name": "Sam Whitlock, PA", "role": "Physician assistant", "note": "Sees patients in White Plains." }
+  ],
+  "visit": {
+    "title": "Your first visit",
+    "image": "clinic_exam",
+    "alt": "An exam room with an adjustable-height table",
+    "items": [
+      { "name": "What to bring", "text": "Bring your insurance card, a photo ID and a list of the medicines you take. Please arrive 15 minutes early." },
+      { "name": "Insurance", "text": "We take Medicare, Medicaid and most major plans. Call us with your plan name and we will check it for you." },
+      { "name": "Help during your visit", "text": "Tell us when you book if you need an interpreter, large-print papers or help getting onto the exam table." }
+    ]
+  },
+  "locations": [
+    {
+      "name": "White Plains office",
+      "address": "White Plains, NY 10601",
+      "phone": "(914) 555-0142",
+      "phoneHref": "+19145550142",
+      "hours": [["Monday to Thursday", "8 AM to 6 PM"], ["Friday", "8 AM to 4 PM"], ["Saturday", "9 AM to 1 PM"]],
+      "access": "Step-free entrance and accessible parking beside the door."
+    },
+    {
+      "name": "Yonkers office",
+      "address": "Yonkers, NY 10701",
+      "phone": "(914) 555-0187",
+      "phoneHref": "+19145550187",
+      "hours": [["Monday to Friday", "9 AM to 5 PM"], ["Saturday", "Closed"]],
+      "access": "The office is on the second floor, with an elevator from the lobby."
+    }
+  ],
+  "book": { "text": "The front desk answers during office hours. For medical questions, please call instead of emailing." },
+  "accessibility": "We want everyone to be able to use this website. It is designed to follow the WCAG 2.1 AA guidelines, so it works with a keyboard, larger text and screen readers."
+}
