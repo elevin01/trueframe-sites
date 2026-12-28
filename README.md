@@ -8,6 +8,10 @@ The agency offer pages and the contractor, restaurant, hotel and medical demo si
   `src/hospitality.mjs`; `"medical"` uses `src/medical.mjs`, which has no form on purpose, so the
   site never collects patient information; the rest use `src/contractor.mjs`.
 
+- `/demo/<slug>/<page>/` are the inner pages of the four demos: services, projects, menu, rooms and so on. A site gets them
+  when `sites/pages/<slug>.json` exists; without that file it stays a single page, as the prospect mockups do. The layouts
+  are in `src/pages-*.mjs` and `static/pages.css`, and `src/shell.mjs` holds the header and footer every page shares.
+
 ## Make a demo for a prospect
 
 1. Copy `sites/kestrel.json` (contractor), `sites/trattoria-ondina.json` (restaurant) or `sites/alder-post-inn.json`
@@ -33,6 +37,8 @@ Every page loads `static/foundation.css` first. It holds the type scale, spacing
 - **Page transitions:** a photo with class `carry` and the same `view-transition-name` on two pages travels between them.
   Demo photos use `shot-<slug>`, so the offer page photo grows into the demo's opening photo.
   Offer pages prepare the next page when someone points at a link, so its photo is ready for the transition.
+  On sites with inner pages, project, room and feature photos use `shot-<slug>-<id>` (`carry()` in `src/parts.mjs`), so
+  the photo someone presses grows into the top of the next page. An id can appear only once on a page.
 - **Section transitions:** `opens` widens a colored band to the screen edges, `shot` settles a photo in its frame, and
   `stays` lets the next section slide over the opening photo. All follow the scroll position. Text never fades or moves.
 - **Fallbacks:** with reduced motion turned on, or in a browser without these features, pages load and scroll normally.

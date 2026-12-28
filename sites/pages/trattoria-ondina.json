@@ -1,0 +1,77 @@
+{
+  "homeMenu": ["Pasta", "Mains"],
+  "menu": {
+    "title": "Menu",
+    "photo": { "image": "burrata", "alt": "Burrata with roasted peppers and grilled bread" },
+    "sections": [
+      { "section": "To start", "items": [
+        { "name": "Fried artichokes", "text": "Lemon and mint", "price": "$15" },
+        { "name": "Burrata", "text": "Roasted peppers, grilled bread", "price": "$17" },
+        { "name": "Meatballs", "text": "Tomato, pecorino", "price": "$14" },
+        { "name": "White bean soup", "text": "Rosemary, olive oil. Vegan.", "price": "$11" },
+        { "name": "Chicory salad", "text": "Anchovy dressing, breadcrumbs", "price": "$14" }
+      ] },
+      { "section": "Pasta", "note": "Made here every afternoon. Gluten-free rigatoni on request.", "items": [
+        { "name": "Rigatoni with pork ragu", "text": "Cooked four hours, pecorino", "price": "$26" },
+        { "name": "Linguine with clams", "text": "White wine, garlic, chili", "price": "$28" },
+        { "name": "Ricotta gnocchi", "text": "Brown butter and sage. Vegetarian.", "price": "$25" },
+        { "name": "Spaghetti with tomato", "text": "Basil, garlic. Vegan.", "price": "$21" }
+      ] },
+      { "section": "Mains", "items": [
+        { "name": "Whole roasted branzino", "text": "Lemon and herbs", "price": "$38" },
+        { "name": "Chicken under a brick", "text": "Broccoli rabe", "price": "$31" },
+        { "name": "Eggplant parmigiana", "text": "Basil, mozzarella. Vegetarian.", "price": "$24" },
+        { "name": "Pork chop", "text": "Vinegar peppers, potatoes", "price": "$34" }
+      ] },
+      { "section": "Sides", "items": [
+        { "name": "Broccoli rabe", "text": "Garlic and chili", "price": "$10" },
+        { "name": "Roasted potatoes", "text": "Rosemary", "price": "$9" }
+      ] },
+      { "section": "Dessert", "items": [
+        { "name": "Tiramisu", "text": "", "price": "$12" },
+        { "name": "Olive oil cake", "text": "Seasonal fruit", "price": "$11" },
+        { "name": "Affogato", "text": "Vanilla gelato, espresso", "price": "$9" }
+      ] },
+      { "section": "Wine and drinks", "note": "Wine prices are by the glass and by the bottle.", "items": [
+        { "name": "Vermentino", "text": "Sardinia, white", "price": "$13 / $48" },
+        { "name": "Barbera d'Asti", "text": "Piedmont, red", "price": "$14 / $52" },
+        { "name": "Chianti Classico", "text": "Tuscany, red", "price": "$16 / $60" },
+        { "name": "Negroni", "text": "", "price": "$15" },
+        { "name": "Blood orange soda", "text": "No alcohol", "price": "$6" }
+      ] }
+    ]
+  },
+  "parties": {
+    "facts": [["Seats", "Up to 24, at one long table"], ["Dinner", "$75 a person, plus drinks, tax and tip"], ["Deposit", "$200, taken off the bill"], ["Nights", "Tuesday to Sunday"]],
+    "menuTitle": "A sample party menu",
+    "menu": [
+      ["To share", "Fried artichokes, burrata and meatballs"],
+      ["Pasta", "Rigatoni with pork ragu or ricotta gnocchi"],
+      ["Mains", "Branzino, chicken under a brick or eggplant parmigiana"],
+      ["Dessert", "Tiramisu and coffee"]
+    ],
+    "formTitle": "Ask about a date",
+    "formText": "Tell us the date and the size of your group. We will call you back the next day we are open."
+  },
+  "about": {
+    "title": "We make the pasta here, every afternoon.",
+    "photo": { "image": "gnocchi_hands", "alt": "A cook rolling gnocchi on a floured board" },
+    "story": [
+      "Ondina is a neighborhood restaurant with 48 seats, a short menu and an open kitchen window.",
+      "The dough is rolled between two and four. When a pasta runs out for the night, we take it off the menu, so come early if you have your heart set on one."
+    ],
+    "photo2": { "image": "ondina_bar", "alt": "The bar, with six stools and shelves of wine" },
+    "barTitle": "The bar is for walk-ins",
+    "barText": "Six stools, the full menu, and no reservations taken. It fills up by seven on weekends."
+  },
+  "visit": {
+    "title": "Hours and location",
+    "info": [
+      ["By train", "Tarrytown station is on the Metro-North Hudson Line. Walk up the hill to Main Street."],
+      ["Parking", "There is metered parking on Main Street and in the village lots."],
+      ["Getting in", "The entrance is step-free, and so is the restroom. Call if you need a table with extra room."],
+      ["Children", "High chairs are here, and the kitchen makes half portions of any pasta."]
+    ]
+  },
+  "reserve": { "title": "Reserve a table" }
+}

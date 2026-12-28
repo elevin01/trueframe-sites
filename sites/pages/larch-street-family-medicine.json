@@ -1,0 +1,64 @@
+{
+  "services": {
+    "title": "Services",
+    "lede": "If you are not sure who to see, call us and we will point you to the right visit.",
+    "items": [
+      { "id": "checkups", "points": ["Yearly physicals for adults and children", "School, camp and work forms", "Flu, childhood and travel vaccines", "Blood tests, drawn in the office"] },
+      { "id": "sick-visits", "points": ["Colds, flu, fevers and sore throats", "Rashes and minor skin problems", "Sprains and small cuts", "Urinary and ear infections"], "note": "For chest pain, trouble breathing or signs of a stroke, call 911." },
+      { "id": "long-term", "points": ["Regular visits to check how treatment is going", "Medicine reviews and refills", "Blood pressure and blood sugar checks", "Referrals to specialists when you need one"] },
+      { "id": "womens-health", "points": ["Yearly exams", "Pap tests and mammogram referrals", "Birth control advice and prescriptions", "Menopause care"] }
+    ],
+    "photo": { "image": "clinic_bp", "alt": "A nurse fitting a blood pressure cuff on a patient's arm" }
+  },
+  "providers": {
+    "title": "Our providers",
+    "lede": "You can choose who you see, and keep the same person for every visit.",
+    "items": [
+      { "text": "Dr. Okafor sees adults and children, and has a special interest in asthma.", "languages": "English", "office": "White Plains", "new": "Yes" },
+      { "text": "Dr. Ferrante looks after many patients with diabetes and high blood pressure.", "languages": "English and Spanish", "office": "White Plains and Yonkers", "new": "Yes" },
+      { "text": "Priya sees patients of all ages and does most of our women's health visits.", "languages": "English", "office": "Yonkers", "new": "Yes" },
+      { "text": "Sam sees most of our same-day sick visits.", "languages": "English", "office": "White Plains", "new": "Same-day visits only" }
+    ]
+  },
+  "newPatients": {
+    "title": "New patients",
+    "lede": "Call to book your first visit. It takes about 10 minutes, and we will tell you what to bring.",
+    "bringTitle": "What to bring",
+    "bring": ["Your insurance card", "A photo ID", "A list of the medicines you take, with doses", "Vaccine records for children", "The name of your last doctor, so we can ask for your records"],
+    "sections": [
+      ["Insurance", "We take Medicare, Medicaid and most major plans. Call us with your plan name and we will check it for you before your visit."],
+      ["If you do not have insurance", "We will tell you the cost before you book, and you can pay over time."],
+      ["Forms", "You can fill out forms at the front desk, or ask us to mail them to you. We can also read them with you."],
+      ["Help during your visit", "Tell us when you book if you need an interpreter, large-print papers or help getting onto the exam table. There is no charge."],
+      ["Changing a visit", "Please call at least one day ahead, so we can offer the time to someone else."]
+    ]
+  },
+  "locations": {
+    "title": "Locations and hours",
+    "photo": { "image": "clinic_entrance", "alt": "The step-free entrance to the White Plains office" },
+    "details": [
+      [["Getting there", "The office is a short walk from the White Plains Metro-North station."], ["Parking", "Free parking behind the building, with accessible spaces beside the door."], ["Getting in", "The entrance is step-free and the door opens with a button."]],
+      [["Getting there", "The office is a short walk from the Yonkers Metro-North station."], ["Parking", "Paid parking in the garage next door."], ["Getting in", "The entrance is step-free. Take the elevator from the lobby to the second floor."]]
+    ],
+    "closedTitle": "When we are closed",
+    "closed": "Call either office and the answering service will reach the provider on call. In an emergency, call 911."
+  },
+  "book": {
+    "title": "Book a visit",
+    "otherTitle": "Other things we can help with",
+    "other": [
+      ["Prescription refills", "Ask your pharmacy to send us the request. Allow two working days."],
+      ["Test results", "We call you with any result that needs action."],
+      ["Medical records", "Ask at the front desk. We can print them or send them to another office."]
+    ]
+  },
+  "accessibility": {
+    "title": "Accessibility",
+    "sections": [
+      ["What we aim for", ["We want everyone to be able to use this website. It is designed to follow the Web Content Accessibility Guidelines (WCAG) 2.1, level AA."]],
+      ["What that means here", ["You can use every page with a keyboard.", "Text can be made twice as large without losing anything.", "Pages have headings and labels that screen readers can use.", "Movement on the page stops if your device is set to reduce motion."]],
+      ["Our offices", ["Both offices have step-free entrances, accessible restrooms and an exam table that lowers.", "Service animals are welcome."]]
+    ],
+    "help": "If something on this site is hard to use, call us. We will give you the information another way and fix the page."
+  }
+}

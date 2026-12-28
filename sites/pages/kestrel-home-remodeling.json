@@ -1,0 +1,93 @@
+{
+  "services": {
+    "title": "Services",
+    "lede": "One project lead runs your job from the first visit to the final walkthrough.",
+    "items": [
+      {
+        "id": "kitchens",
+        "text": "We handle the whole job, including permits, plumbing and electrical. You keep a working sink for as long as we can manage it.",
+        "included": ["Cabinets and counters", "Tile and flooring", "Lighting and outlets", "Moving or removing walls"],
+        "time": "Most kitchens take 6 to 9 weeks on site.",
+        "type": "Kitchen",
+        "project": "galley-kitchen"
+      },
+      {
+        "id": "bathrooms",
+        "text": "Every shower gets a waterproof membrane and a 24-hour flood test before any tile goes on.",
+        "included": ["Walk-in and curbless showers", "Tub conversions", "Vanities and fixtures", "Fans and lighting"],
+        "time": "Most bathrooms take 3 to 5 weeks on site.",
+        "type": "Bathroom",
+        "project": "walk-in-shower"
+      },
+      {
+        "id": "roofs",
+        "text": "We take the old roof down to the deck, so bad wood gets found and replaced instead of covered.",
+        "included": ["Full replacement", "Leak repairs", "Flashing and vents", "Storm damage reports for your insurer"],
+        "time": "Most roofs take 2 to 3 days.",
+        "type": "Roof",
+        "project": "shingle-roof"
+      },
+      {
+        "id": "basements",
+        "text": "We check for water first. If the basement is damp, we fix that before we frame a wall.",
+        "included": ["Framing and drywall", "Flooring and ceilings", "Bathrooms and wet bars", "Egress windows"],
+        "time": "Most basements take 5 to 8 weeks on site.",
+        "type": "Basement"
+      },
+      {
+        "id": "decks",
+        "text": "Footings go below the frost line and railings are built to code. We pull the permit for you.",
+        "included": ["Composite and wood decks", "Stairs and railings", "Built-in lighting", "Repairs and resurfacing"],
+        "time": "Most decks take 1 to 2 weeks.",
+        "type": "Deck"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "lede": "Three recent jobs from start to finish, and two more we liked.",
+    "items": [
+      {
+        "slug": "galley-kitchen",
+        "facts": [["Where", "Clintonville"], ["On site", "8 weeks"], ["Work", "Wall removal, cabinets, counters, tile, lighting"]],
+        "wanted": "The owners cooked with their backs to everyone else. They wanted to see the dining room from the stove.",
+        "did": "We took out the wall between the two rooms and set a beam above the ceiling, so there is no post in the way. The sink stayed where it was, which kept the plumbing bill down.",
+        "before": { "image": "kitchen_before", "alt": "The old kitchen, with oak cabinets and a wall closing it off", "caption": "Before the wall came out" },
+        "detail": { "image": "kitchen_corner", "alt": "The corner where the new counter meets the tile and cabinets", "caption": "New counter, tile and cabinets" }
+      },
+      {
+        "slug": "walk-in-shower",
+        "facts": [["Where", "Upper Arlington"], ["On site", "4 weeks"], ["Work", "Tub removal, floor rebuild, tile, fixtures"]],
+        "wanted": "Stepping over the side of the tub had become a worry. The owners wanted a shower they could walk straight into.",
+        "did": "We lowered the floor under the shower so the tile runs level from the door to the drain. The walls are braced for grab bars, whenever they are needed.",
+        "before": { "image": "bath_before", "alt": "The old bathroom, with a tub and small square tile", "caption": "Before the tub came out" },
+        "detail": { "image": "bath_floor", "alt": "The shower floor, level with the bathroom floor", "caption": "Level floor and drain" }
+      },
+      {
+        "slug": "shingle-roof",
+        "facts": [["Where", "Westerville"], ["On site", "3 days"], ["Work", "Tear-off, deck repair, shingles, flashing"]],
+        "wanted": "The roof leaked at the chimney after every hard rain, and two repairs had not fixed it.",
+        "did": "The flashing behind the chimney had been sealed with tar instead of replaced. We tore the roof down to the deck, changed the rotted boards and put in new metal flashing.",
+        "before": { "image": "roof_before", "alt": "The old roof, with curled and patched shingles", "caption": "Before the tear-off" },
+        "detail": { "image": "roof_flashing", "alt": "New metal flashing where the roof meets the chimney", "caption": "New chimney flashing" }
+      }
+    ]
+  },
+  "about": {
+    "title": "About Kestrel",
+    "stepsTitle": "How a job runs",
+    "promises": [
+      ["The price", "Your estimate is itemized. If something changes, you approve the cost in writing before we do the work."],
+      ["The crew", "The same crew stays on your job until it is done. We are licensed and insured in Ohio."],
+      ["The warranty", "Our work is covered for two years, in writing. Call us and we come back."]
+    ]
+  },
+  "estimate": {
+    "title": "Get a free estimate",
+    "faqs": [
+      ["Does the visit cost anything?", "No. We measure, talk through options and send a written estimate within a week."],
+      ["Do you handle permits?", "Yes. We pull the permits and meet the inspector."],
+      ["How soon can you start?", "Your estimate includes a start date. Leaks and storm damage go first."]
+    ]
+  }
+}
