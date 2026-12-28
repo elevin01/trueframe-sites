@@ -1,6 +1,6 @@
 // Renders one restaurant or lodging site from a JSON config (sites/*.json with "kind": "restaurant" or "hotel").
 // Shares contractor.css for the base (header, buttons, hero, form, footer) and adds hospitality.css.
-import { esc, img, fontLink } from "./contractor.mjs";
+import { esc, img, fontLink, heroMedia } from "./contractor.mjs";
 
 const KINDS = {
   restaurant: { schema: "Restaurant", cta: "Reserve a table", formTitle: "Reserve a table", submit: "Request this table" },
@@ -13,6 +13,7 @@ export function renderHospitality(d, { base = "../../", agency } = {}) {
   const k = KINDS[d.kind];
   const hotel = d.kind === "hotel";
   const cta = d.cta || k.cta;
+  const offer = `${base}${hotel ? "hotels" : "restaurants"}/`;
   const sample = d.demo || d.mockup;
   const hoursList = b.hours && b.hours.length
     ? `<dl class="hours">${b.hours.map(([day, time]) => `<div><dt>${esc(day)}</dt><dd>${esc(time)}</dd></div>`).join("")}</dl>`
@@ -61,17 +62,18 @@ ${sample ? '<meta name="robots" content="noindex">' : ""}
 <meta property="og:description" content="${esc(d.hero.headline)}">
 <meta property="og:image" content="${base}img/${d.hero.image}-1200.jpg">
 ${fontLink(t)}
+<link rel="stylesheet" href="${base}foundation.css">
 <link rel="stylesheet" href="${base}contractor.css">
 <link rel="stylesheet" href="${base}hospitality.css">
 <style>:root{--ink:${t.ink};--accent:${t.accent};--accent-ink:${t.accentInk};--surface:${t.surface};--font-head:"${t.headingFont}",system-ui,sans-serif;--font-body:"${t.bodyFont}",system-ui,sans-serif}</style>
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 </head>
-<body>
+<body class="${d.kind}">
 ${
   d.demo
-    ? `<div class="demo-bar">This is a demo site by <a href="${base}">${esc(agency.name)}</a>. ${esc(b.name)} is a fictional business and the phone number is not in service.</div>`
+    ? `<aside class="demo-bar" aria-label="About this sample">This is a demo site by <a href="${offer}">${esc(agency.name)}</a>. ${esc(b.name)} is a fictional business and the phone number is not in service.</aside>`
     : d.mockup
-    ? `<div class="demo-bar">A homepage mockup made by <a href="${base}">${esc(agency.name)}</a> for ${esc(b.name)}. Not the business's official site. Photos are placeholders.</div>`
+    ? `<aside class="demo-bar" aria-label="About this sample">A homepage mockup made by <a href="${offer}">${esc(agency.name)}</a> for ${esc(b.name)}. Not the business's official site. Photos are placeholders.</aside>`
     : ""
 }
 <header class="site-header">
@@ -92,22 +94,22 @@ ${
 
 <main id="top">
 <section class="hero">
-  ${img(base, d.hero.image, d.hero.alt, { eager: true, cls: "hero-img" })}
-  <div class="hero-shade"></div>
+  ${heroMedia(base, d, d.hero.alt)}
   <div class="wrap hero-copy">
     <h1>${esc(d.hero.headline)}</h1>
-    <p class="lede">${esc(d.hero.sub)}</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary btn-lg" href="#book">${esc(cta)}</a>
-      ${d.menu ? `<a class="btn btn-ghost btn-lg" href="#menu">See the ${esc((d.menuNav || "menu").toLowerCase())}</a>` : `<a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>`}
+    <div class="hero-side">
+      <p class="lede">${esc(d.hero.sub)}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#book">${esc(cta)}</a>
+        ${d.menu ? `<a class="btn btn-ghost btn-lg" href="#menu">See the ${esc((d.menuNav || "menu").toLowerCase())}</a>` : `<a class="btn btn-ghost btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>`}
+      </div>
     </div>
   </div>
 </section>
 
 ${d.menu ? `<section id="menu" class="section">
   <div class="wrap">
-    <h2>${esc(d.menuTitle || "Menu")}</h2>
-    ${d.menuNote ? `<p class="muted">${esc(d.menuNote)}</p>` : ""}
+    <div class="menu-head"><h2>${esc(d.menuTitle || "Menu")}</h2>${d.menuNote ? `<p class="muted">${esc(d.menuNote)}</p>` : ""}</div>
     <div class="menu">
       ${d.menu.map((s) => `<div class="menu-part"><h3>${esc(s.section)}</h3><ul>
         ${s.items.map((i) => `<li><div><strong>${esc(i.name)}</strong>${i.text ? `<span>${esc(i.text)}</span>` : ""}</div>${i.price ? `<b>${esc(i.price)}</b>` : ""}</li>`).join("\n        ")}
@@ -117,7 +119,7 @@ ${d.menu ? `<section id="menu" class="section">
 </section>` : ""}
 
 ${d.photos ? `<section class="photo-pair wrap" aria-label="Photos">
-  ${d.photos.map((p) => `<figure>${img(base, p.image, p.alt, { sizes: "(min-width: 900px) 50vw, 100vw" })}</figure>`).join("\n  ")}
+  ${d.photos.map((p) => `<figure class="shot">${img(base, p.image, p.alt, { sizes: "(min-width: 900px) 50vw, 100vw" })}</figure>`).join("\n  ")}
 </section>` : ""}
 
 ${d.rooms ? `<section id="rooms" class="section">
@@ -125,25 +127,25 @@ ${d.rooms ? `<section id="rooms" class="section">
     <h2>${esc(d.roomsTitle || "Rooms")}</h2>
     <ul class="rooms">
       ${d.rooms.map((r) => `<li${r.image ? "" : ' class="no-photo"'}>
-        ${r.image ? img(base, r.image, r.alt || r.name, { sizes: "(min-width: 900px) 45vw, 100vw" }) : ""}
-        <div><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p>${r.rate ? `<p class="rate">${esc(r.rate)}</p>` : ""}<a class="text-link" href="#book">Check dates for this room</a></div>
+        ${r.image ? `<div class="shot">${img(base, r.image, r.alt || r.name, { sizes: "(min-width: 900px) 60vw, 100vw" })}</div>` : ""}
+        <div><h3>${esc(r.name)}</h3>${r.rate ? `<p class="rate">${esc(r.rate)}</p>` : ""}<p>${esc(r.text)}</p><a class="text-link" href="#book">Check dates<span class="vh"> for the ${esc(r.name)}</span></a></div>
       </li>`).join("\n      ")}
     </ul>
   </div>
 </section>` : ""}
 
-${d.feature ? `<section id="feature" class="section section-tint">
+${d.feature ? `<section id="feature" class="section section-ink opens">
   <div class="wrap about">
     <div>
       <h2>${esc(d.feature.title)}</h2>
       <p>${esc(d.feature.text)}</p>
       <a class="text-link" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a>
     </div>
-    <figure>${img(base, d.feature.image, d.feature.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
+    <figure class="shot">${img(base, d.feature.image, d.feature.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
   </div>
 </section>` : ""}
 
-<section id="book" class="section">
+<section id="book" class="section${d.feature ? "" : " section-tint opens"}">
   <div class="wrap estimate">
     <div id="visit">
       <h2>${esc(d.formTitle || k.formTitle)}</h2>
@@ -163,14 +165,14 @@ ${d.feature ? `<section id="feature" class="section section-tint">
       <p>${esc(b.address)}</p>
     </div>
     <p><a href="tel:${b.phoneHref}">${esc(b.phone)}</a></p>
-    <p class="fine">Website by <a href="${base}">${esc(agency.name)}</a></p>
+    <p class="fine">Website by <a href="${offer}">${esc(agency.name)}</a></p>
   </div>
 </footer>
 
-<div class="call-bar">
+<nav class="call-bar" aria-label="Contact">
   <a class="btn btn-ghost-dark" href="tel:${b.phoneHref}">Call now</a>
   <a class="btn btn-primary" href="#book">${esc(cta)}</a>
-</div>
+</nav>
 
 <script>
 (function () {

@@ -1,0 +1,73 @@
+/* Shared by every page: type scale, spacing, page transitions and section transitions.
+   Loaded before agency.css or contractor.css. See "Design rules" in README.md. */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  /* Type scale. Use these steps only; do not add one-off font sizes. */
+  --t-sm:.9375rem;
+  --t-base:1.0625rem;
+  --t-md:clamp(1.1875rem,1.1rem + .4vw,1.4375rem);
+  --t-lg:clamp(1.5rem,1.25rem + 1.1vw,2.25rem);
+  --t-xl:clamp(2.125rem,1.45rem + 2.9vw,4rem);
+  --t-2xl:clamp(2.75rem,1.3rem + 6.1vw,6.75rem);
+
+  --t-3xl:clamp(5.5rem,20vw,19rem); /* one figure per page at most */
+
+  --gutter:clamp(20px,4vw,64px);
+  --wide:1360px;
+  --section:clamp(72px,10vw,152px);
+
+  --ease:cubic-bezier(.2,0,0,1);
+  --t-press:150ms;
+  --t-open:280ms;
+  --t-page:560ms;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-size:var(--t-base);line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1{font-size:var(--t-2xl);line-height:.98;letter-spacing:-.04em}
+h2{font-size:var(--t-xl);line-height:1.04;letter-spacing:-.032em}
+h3{font-size:var(--t-md);line-height:1.25;letter-spacing:-.015em}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{width:min(var(--wide),100% - 2*var(--gutter));margin-inline:auto}
+
+/* Photo that fills its frame */
+.shot{overflow:hidden;margin:0}
+.shot img{width:100%;height:100%;object-fit:cover}
+
+/* FAQ rows open and close smoothly where the browser supports it */
+@supports (interpolate-size:allow-keywords){
+  @media (prefers-reduced-motion:no-preference){
+    :root{interpolate-size:allow-keywords}
+    details::details-content{height:0;overflow:clip;transition:height var(--t-open) var(--ease),content-visibility var(--t-open) allow-discrete}
+    details[open]::details-content{height:auto}
+  }
+}
+
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+
+  /* Page transitions. A photo with class "carry" and the same view-transition-name on both pages
+     travels and grows into its place on the next page. Browsers without support load the page normally. */
+  @view-transition{navigation:auto}
+  ::view-transition-old(root){animation-duration:200ms}
+  ::view-transition-new(root){animation-duration:360ms;animation-timing-function:var(--ease)}
+  .carry{view-transition-class:carry}
+  ::view-transition-group(.carry){animation-duration:var(--t-page);animation-timing-function:var(--ease);overflow:clip}
+  ::view-transition-image-pair(.carry){height:100%}
+  ::view-transition-old(.carry),::view-transition-new(.carry){width:100%;height:100%;object-fit:cover;animation-duration:var(--t-page)}
+
+  /* Section transitions, tied to scroll position. Nothing is hidden and text never moves.
+     .opens  a full-width band starts at the width of the text column and opens to the screen edges
+     .shot   the photo settles back inside its frame as it comes into view
+     .stays  the opening photo scrolls slower than the page, so the next section slides over it */
+  @supports (animation-timeline:view()){
+    @keyframes band-open{from{clip-path:inset(0 var(--gutter) round 16px)}to{clip-path:inset(0 0 round 0px)}}
+    @keyframes photo-settle{from{transform:scale(1.16)}to{transform:none}}
+    @keyframes photo-stay{to{transform:translateY(24%)}}
+    .opens{animation:band-open linear both;animation-timeline:view();animation-range:cover 5vh cover 42vh}
+    .shot img{animation:photo-settle linear both;animation-timeline:view();animation-range:cover 0% cover 55%}
+    .stays{animation:photo-stay linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+  }
+}
