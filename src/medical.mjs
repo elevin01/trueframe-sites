@@ -30,12 +30,13 @@ ${sample ? '<meta name="robots" content="noindex">' : ""}
 <meta property="og:description" content="${esc(d.hero.headline)}">
 <meta property="og:image" content="${base}img/${d.hero.image}-1200.jpg">
 ${fontLink(t)}
+<link rel="stylesheet" href="${base}foundation.css">
 <link rel="stylesheet" href="${base}contractor.css">
 <link rel="stylesheet" href="${base}medical.css">
 <style>:root{--ink:${t.ink};--accent:${t.accent};--accent-ink:${t.accentInk};--surface:${t.surface};--font-head:"${t.headingFont}",system-ui,sans-serif;--font-body:"${t.bodyFont}",system-ui,sans-serif}</style>
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 </head>
-<body>
+<body class="medical">
 <a class="skip" href="#main">Skip to main content</a>
 ${
   d.demo
@@ -59,8 +60,8 @@ ${
 
 <main id="main" tabindex="-1">
 <section class="wrap opening">
-  <div>
-    <h1>${esc(d.hero.headline)}</h1>
+  <h1>${esc(d.hero.headline)}</h1>
+  <div class="opening-side">
     <p class="lede">${esc(d.hero.sub)}</p>
     <div class="hero-actions">
       <a class="btn btn-primary btn-lg" href="#book">Book a visit</a>
@@ -68,7 +69,7 @@ ${
     </div>
     <p class="urgent">In an emergency, call 911.</p>
   </div>
-  ${img(base, d.hero.image, d.hero.alt, { eager: true, sizes: "(min-width: 900px) 50vw, 100vw" })}
+  <div class="shot carry" style="view-transition-name:shot-${d.slug}">${img(base, d.hero.image, d.hero.alt, { eager: true, sizes: "(min-width: 900px) 66vw, 100vw" })}</div>
 </section>
 
 <section id="services" class="section">
@@ -80,11 +81,11 @@ ${
   </div>
 </section>
 
-${d.providers ? `<section id="providers" class="section section-tint">
+${d.providers ? `<section id="providers" class="section section-tint opens">
   <div class="wrap split">
     <h2>Our providers</h2>
     <ul class="providers">
-      ${d.providers.map((p) => `<li><h3>${esc(p.name)}</h3><p>${esc(p.role)}</p><p>${esc(p.note)}</p></li>`).join("\n      ")}
+      ${d.providers.map((p) => `<li><h3>${esc(p.name)}</h3><p>${esc(p.role)}. ${esc(p.note)}</p></li>`).join("\n      ")}
     </ul>
   </div>
 </section>` : ""}
@@ -95,11 +96,11 @@ ${d.providers ? `<section id="providers" class="section section-tint">
       <h2>${esc(d.visit.title)}</h2>
       ${d.visit.items.map((i) => `<h3>${esc(i.name)}</h3><p>${esc(i.text)}</p>`).join("\n      ")}
     </div>
-    <figure>${img(base, d.visit.image, d.visit.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
+    <figure class="shot">${img(base, d.visit.image, d.visit.alt, { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
   </div>
 </section>
 
-<section id="locations" class="section section-tint">
+<section id="locations" class="section section-tint opens">
   <div class="wrap">
     <h2>Locations and hours</h2>
     <div class="locations">
@@ -125,7 +126,7 @@ ${d.providers ? `<section id="providers" class="section section-tint">
   </div>
 </section>
 
-<section id="accessibility" class="section section-tint">
+<section id="accessibility" class="section section-tint opens">
   <div class="wrap split">
     <h2>Accessibility</h2>
     <div>
