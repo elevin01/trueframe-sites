@@ -1,0 +1,87 @@
+{
+  "slug": "m-and-j-paving",
+  "mockup": true,
+  "business": {
+    "name": "M&J Paving",
+    "short": "M&J Paving",
+    "city": "Bridgeport",
+    "state": "CT",
+    "phone": "(203) 242-7294",
+    "phoneHref": "+12032427294",
+    "address": "Bridgeport, CT"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Driveways, walkways and patios in Bridgeport.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "More than 20 years in business."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Asphalt driveways",
+      "text": "New asphalt driveways and repaving.",
+      "image": "hero"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    },
+    {
+      "name": "Driveways and patios",
+      "text": "Paver driveways, patios and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Retaining walls",
+      "text": "Walls that hold the grade and look right.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Asphalt driveways",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Asphalt driveways",
+    "Sidewalks and concrete",
+    "Driveways and patios",
+    "Retaining walls",
+    "Something else"
+  ]
+}
