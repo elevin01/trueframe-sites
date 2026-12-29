@@ -1,0 +1,101 @@
+{
+  "slug": "rn-roofing",
+  "mockup": true,
+  "business": {
+    "name": "RN Roofing and Waterproofing",
+    "short": "RN Roofing and Waterproofing",
+    "city": "Brooklyn",
+    "state": "NY",
+    "phone": "(646) 400-8212",
+    "phoneHref": "+16464008212",
+    "address": "Brooklyn, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and waterproofing in Brooklyn.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "roof",
+    "note": "Roofing, waterproofing and brickwork in Brooklyn."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Brickwork and pointing",
+      "text": "Brick repair, pointing and restoration.",
+      "image": "stone"
+    },
+    {
+      "name": "Exterior painting",
+      "text": "Siding, trim and doors.",
+      "image": "paint_ext"
+    },
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof repair",
+      "image": "hero"
+    },
+    {
+      "title": "Waterproofing",
+      "image": "stone"
+    },
+    {
+      "title": "Exterior painting",
+      "image": "paint_ext"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof repair",
+    "Waterproofing",
+    "Brickwork and pointing",
+    "Exterior painting",
+    "Kitchen remodeling",
+    "Something else"
+  ]
+}

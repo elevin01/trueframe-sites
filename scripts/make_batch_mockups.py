@@ -84,6 +84,7 @@ S = {  # service name -> (line, image)
  "Brownstone restoration": ("Restoration of brownstone fronts and stoops.", "stone"),
  "Stone pointing": ("Repointing and repair of stone walls.", "stone"),
  "Facade restoration": ("Repair and restoration of building fronts.", "stone"),
+ "Asphalt driveways": ("New asphalt driveways and repaving.", "hero"),
 }
 # slug: (short name, theme, headline, hero image, services, note, about or None, areas)
 P = {
@@ -181,6 +182,13 @@ P = {
  "city-roofing": ("City Roofing Company", "roof", "Flat, shingle and metal roofs in the Bronx.", "roof", ["Flat roofs", "Shingle roofs", "Metal roofs", "Roof repair", "Gutters"], "More than 20 years of experience.", None, []),
  "arman-construction": ("Arman Construction", "remodel", "Remodeling and roofing in Brooklyn.", "bath", ["Kitchen remodeling", "Bathroom remodeling", "Roof repair", "Decks", "Interior painting"], "More than 12 years of Brooklyn experience.", None, []),
  "newbridge-contracting": ("Newbridge Contracting", "mason", "Masonry, roofing and waterproofing in Brooklyn.", "stone", ["Masonry", "Roof repair", "Waterproofing", "Facade restoration"], "Masonry, roofing and facade work in Brooklyn.", None, []),
+ # Batch 3 replacements, checked on each company's own site 2026-12-28.
+ "m-and-j-paving": ("M&J Paving", "mason", "Driveways, walkways and patios in Bridgeport.", "pavers", ["Asphalt driveways", "Sidewalks and concrete", "Driveways and patios", "Retaining walls"], "More than 20 years in business.", None, []),
+ "rn-roofing": ("RN Roofing and Waterproofing", "roof", "Roofing and waterproofing in Brooklyn.", "roof", ["Roof repair", "Waterproofing", "Brickwork and pointing", "Exterior painting", "Kitchen remodeling"], "Roofing, waterproofing and brickwork in Brooklyn.", None, []),
+ "davids-roofing": ("David's Roofing and Restorations", "roof", "Roofing and gutters in Armonk.", "metal_roof", ["Roof replacement", "Roof repair", "Commercial roofing", "Gutters", "Exterior painting"], "More than 15 years of experience.", None, []),
+ "sp-roofing": ("SP Roofing", "roof", "Roofing and siding in Stratford since 2004.", "hero", ["Roof replacement", "Roof repair", "Metal roofs", "Flat roofs", "Siding"], "Operating since 2004.", None, []),
+ "zeetek-contracting": ("Zeetek Contracting", "mason", "Roofing, masonry and sidewalks in the Bronx.", "stone", ["Masonry", "Roof repair", "Waterproofing", "Sidewalks and concrete", "Brickwork and pointing"], "Roofing, masonry and waterproofing in the Bronx.", None, []),
+ "jc-rockland-paving": ("JC Rockland Paving", "mason", "Paving and hardscaping in Rockland County.", "pavers", ["Asphalt driveways", "Driveways and patios", "Sidewalks and concrete", "Drainage"], "In business since 2005.", None, []),
 }
 assert set(rows) <= set(P), set(rows) - set(P)
 STEPS = [

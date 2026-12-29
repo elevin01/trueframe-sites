@@ -1,0 +1,101 @@
+{
+  "slug": "sp-roofing",
+  "mockup": true,
+  "business": {
+    "name": "SP Roofing",
+    "short": "SP Roofing",
+    "city": "Stratford",
+    "state": "CT",
+    "phone": "(203) 301-8999",
+    "phoneHref": "+12033018999",
+    "address": "Stratford, CT"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and siding in Stratford since 2004.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hero",
+    "note": "Operating since 2004."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Metal roofs",
+      "text": "Standing seam and other metal roofing.",
+      "image": "metal_roof"
+    },
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Metal roofs",
+      "image": "metal_roof"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Roof repair",
+    "Metal roofs",
+    "Flat roofs",
+    "Siding",
+    "Something else"
+  ]
+}
