@@ -146,7 +146,7 @@ ${!d.pages && d.areas && d.areas.length ? `<section id="areas" class="section ar
 </section>`;
 
   return page(d, { base, agency }, {
-    title: `${b.name} | ${d.services.slice(0, 2).map((s) => s.name).join(" and ")} in ${b.city}, ${b.state}`,
+    title: `${b.name} | ${d.services.slice(0, 2).map((s) => s.name).join(" and ")} in ${b.city}${b.state ? `, ${b.state}` : ""}`,
     description: d.hero.sub,
     ogTitle: b.name,
     ogDescription: d.hero.headline,

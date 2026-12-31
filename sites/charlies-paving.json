@@ -1,0 +1,93 @@
+{
+  "slug": "charlies-paving",
+  "mockup": true,
+  "business": {
+    "name": "Charlie's Paving",
+    "short": "Charlie's Paving",
+    "city": "Great Meadows",
+    "state": "NJ",
+    "phone": "(908) 799-3062",
+    "phoneHref": "+19087993062",
+    "address": "Great Meadows, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Driveways and paving in Warren County.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "Residential and commercial paving."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Asphalt driveways",
+      "text": "New asphalt driveways and repaving.",
+      "image": "hero"
+    },
+    {
+      "name": "Sealcoating",
+      "text": "Sealcoating and crack filling for asphalt.",
+      "image": "hero"
+    },
+    {
+      "name": "Drainage",
+      "text": "Drainage systems that move water away.",
+      "image": "pavers"
+    },
+    {
+      "name": "Driveways and patios",
+      "text": "Paver driveways, patios and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Parking lots",
+      "text": "Paving and repair for commercial lots.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Asphalt driveways",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Asphalt driveways",
+    "Sealcoating",
+    "Drainage",
+    "Driveways and patios",
+    "Parking lots",
+    "Something else"
+  ]
+}

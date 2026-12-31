@@ -1,0 +1,95 @@
+{
+  "slug": "city2construction",
+  "mockup": true,
+  "business": {
+    "name": "City2Construction",
+    "short": "City2Construction",
+    "city": "Bronx",
+    "state": "NY",
+    "phone": "(347) 476-3691",
+    "phoneHref": "+13474763691",
+    "address": "Bronx, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, masonry and sidewalks in the Bronx.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "metal_roof",
+    "note": "Roofing, masonry and waterproofing in the Bronx."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    },
+    {
+      "name": "Sidewalks and concrete",
+      "text": "Sidewalks, steps and concrete repair.",
+      "image": "pavers"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Waterproofing",
+      "image": "stone"
+    },
+    {
+      "title": "Sidewalks and concrete",
+      "image": "pavers"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof replacement",
+    "Waterproofing",
+    "Sidewalks and concrete",
+    "Masonry",
+    "Something else"
+  ]
+}

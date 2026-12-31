@@ -1,0 +1,101 @@
+{
+  "slug": "6d-construction",
+  "mockup": true,
+  "business": {
+    "name": "6D Construction",
+    "short": "6D Construction",
+    "city": "New Rochelle",
+    "state": "NY",
+    "phone": "(914) 688-2332",
+    "phoneHref": "+19146882332",
+    "address": "New Rochelle, NY"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing and chimneys in Westchester.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hero",
+    "note": "More than 15 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Roof replacement",
+      "text": "Full tear-off and new roofs.",
+      "image": "roof"
+    },
+    {
+      "name": "Chimney repair",
+      "text": "Chimney repairs and flashing.",
+      "image": "stone"
+    },
+    {
+      "name": "Gutters",
+      "text": "Seamless gutters and gutter repair.",
+      "image": "gutters"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Roof replacement",
+      "image": "roof"
+    },
+    {
+      "title": "Chimney repair",
+      "image": "stone"
+    },
+    {
+      "title": "Gutters",
+      "image": "gutters"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof repair",
+    "Roof replacement",
+    "Chimney repair",
+    "Gutters",
+    "Masonry",
+    "Something else"
+  ]
+}

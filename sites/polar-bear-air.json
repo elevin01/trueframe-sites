@@ -1,0 +1,101 @@
+{
+  "slug": "polar-bear-air",
+  "mockup": true,
+  "business": {
+    "name": "Polar Bear Air",
+    "short": "Polar Bear Air",
+    "city": "Medford",
+    "state": "NY",
+    "phone": "(631) 698-4617",
+    "phoneHref": "+16316984617",
+    "address": "Medford, NY"
+  },
+  "theme": {
+    "ink": "#0f2a3d",
+    "accent": "#1d6fd1",
+    "surface": "#eef3f7",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Heating and cooling in Suffolk County.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "ac_unit",
+    "note": "More than 27 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Heat pumps",
+      "text": "High-efficiency heating and cooling in one system.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Ductless mini-splits",
+      "text": "Heating and cooling for rooms without ducts.",
+      "image": "minisplit"
+    },
+    {
+      "name": "Boilers and water heaters",
+      "text": "Installs and replacements.",
+      "image": "boiler"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Heating",
+      "image": "hvac_tech"
+    },
+    {
+      "title": "Ductless mini-splits",
+      "image": "minisplit"
+    },
+    {
+      "title": "Boilers and water heaters",
+      "image": "boiler"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Air conditioning",
+    "Heat pumps",
+    "Heating",
+    "Ductless mini-splits",
+    "Boilers and water heaters",
+    "Something else"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "world-class-remodeling",
+  "mockup": true,
+  "business": {
+    "name": "World Class Remodeling",
+    "short": "World Class Remodeling",
+    "city": "Old Bridge",
+    "state": "NJ",
+    "phone": "(732) 630-6858",
+    "phoneHref": "+17326306858",
+    "address": "Old Bridge, NJ"
+  },
+  "theme": {
+    "ink": "#1b2733",
+    "accent": "#b5531f",
+    "surface": "#f2f3f4",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Kitchens, baths and extensions in Old Bridge.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "kitchen",
+    "note": "Serving Central and Northern New Jersey."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Kitchen remodeling",
+      "text": "Cabinets, counters, tile and layout changes.",
+      "image": "kitchen"
+    },
+    {
+      "name": "Bathroom remodeling",
+      "text": "Showers, vanities and full bathroom renovations.",
+      "image": "bath"
+    },
+    {
+      "name": "Additions",
+      "text": "More space, from one room to a full level.",
+      "image": "cape"
+    },
+    {
+      "name": "Basement remodeling",
+      "text": "Finished, usable basements.",
+      "image": "basement"
+    },
+    {
+      "name": "Waterproofing",
+      "text": "Keeping water out of walls and foundations.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Bathroom remodeling",
+      "image": "bath"
+    },
+    {
+      "title": "Additions",
+      "image": "cape"
+    },
+    {
+      "title": "Basement remodeling",
+      "image": "basement"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Additions",
+    "Basement remodeling",
+    "Waterproofing",
+    "Something else"
+  ]
+}

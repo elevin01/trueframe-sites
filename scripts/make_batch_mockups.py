@@ -85,6 +85,9 @@ S = {  # service name -> (line, image)
  "Stone pointing": ("Repointing and repair of stone walls.", "stone"),
  "Facade restoration": ("Repair and restoration of building fronts.", "stone"),
  "Asphalt driveways": ("New asphalt driveways and repaving.", "hero"),
+ "Sealcoating": ("Sealcoating and crack filling for asphalt.", "hero"),
+ "Parking lots": ("Paving and repair for commercial lots.", "pavers"),
+ "Asphalt repair": ("Patching and resurfacing.", "stone"),
 }
 # slug: (short name, theme, headline, hero image, services, note, about or None, areas)
 P = {
@@ -189,6 +192,33 @@ P = {
  "sp-roofing": ("SP Roofing", "roof", "Roofing and siding in Stratford since 2004.", "hero", ["Roof replacement", "Roof repair", "Metal roofs", "Flat roofs", "Siding"], "Operating since 2004.", None, []),
  "zeetek-contracting": ("Zeetek Contracting", "mason", "Roofing, masonry and sidewalks in the Bronx.", "stone", ["Masonry", "Roof repair", "Waterproofing", "Sidewalks and concrete", "Brickwork and pointing"], "Roofing, masonry and waterproofing in the Bronx.", None, []),
  "jc-rockland-paving": ("JC Rockland Paving", "mason", "Paving and hardscaping in Rockland County.", "pavers", ["Asphalt driveways", "Driveways and patios", "Sidewalks and concrete", "Drainage"], "In business since 2005.", None, []),
+ # Batch 4, checked on each company's own site 2026-12-31.
+ "air-plus": ("AIR PLUS HVAC & Plumbing", "hvac", "Heating, cooling and plumbing in New Jersey.", "ac_unit", ["Air conditioning", "Heating", "Plumbing", "Heat pumps", "Drain and sewer"], "Residential and commercial service across New Jersey.", None, []),
+ "eastland-masonry": ("Eastland Masonry", "mason", "Patios, driveways and stoops in Lindenhurst.", "pavers", ["Driveways and patios", "Stoops and walkways", "Retaining walls", "Outdoor kitchens", "Pool decks"], "More than 20 years of experience.", None, []),
+ "onrho-home-improvement": ("Onrho Home Improvement", "remodel", "Remodeling, roofing and masonry in the Bronx.", "kitchen", ["Kitchen remodeling", "Bathroom remodeling", "Masonry", "Sidewalks and concrete", "Interior painting"], "Founded in 2021. Licensed, bonded and insured.", None, []),
+ "world-class-remodeling": ("World Class Remodeling", "remodel", "Kitchens, baths and extensions in Old Bridge.", "kitchen", ["Kitchen remodeling", "Bathroom remodeling", "Additions", "Basement remodeling", "Waterproofing"], "Serving Central and Northern New Jersey.", None, []),
+ "timeline-remodeling": ("Timeline Remodeling", "remodel", "Kitchens, baths and basements in Central Jersey.", "bath", ["Kitchen remodeling", "Bathroom remodeling", "Basement remodeling", "Decks"], "More than 25 years of experience.", None, []),
+ "charlies-paving": ("Charlie's Paving", "mason", "Driveways and paving in Warren County.", "pavers", ["Asphalt driveways", "Sealcoating", "Drainage", "Driveways and patios", "Parking lots"], "Residential and commercial paving.", None, []),
+ "on-time-roofing": ("On Time Roofing", "roof", "Roofing and siding in New Rochelle since 2008.", "roof", ["Roof replacement", "Roof repair", "Flat roofs", "Siding", "Gutters"], "Residential and commercial roofing.", None, []),
+ "milestone-restoration": ("Milestone Restoration", "mason", "Masonry and exterior restoration in Queens.", "stone", ["Brickwork and pointing", "Waterproofing", "Sidewalks and concrete", "Facade restoration", "Exterior painting"], "More than 20 years of experience.", None, []),
+ "gallettair": ("GallettAir", "hvac", "Heating and cooling on Long Island since 1983.", "hvac_tech", ["Heating", "Air conditioning", "Ductless mini-splits", "Heat pumps", "Boilers and water heaters"], "Residential and commercial service.", None, []),
+ "long-island-hvac": ("Long Island HVAC", "hvac", "Heating and cooling in Bohemia.", "ac_unit", ["Air conditioning", "Ductless mini-splits", "Heat pumps", "Heating"], "Heating and cooling for Long Island homes.", None, []),
+ "polar-bear-air": ("Polar Bear Air", "hvac", "Heating and cooling in Suffolk County.", "ac_unit", ["Air conditioning", "Heat pumps", "Heating", "Ductless mini-splits", "Boilers and water heaters"], "More than 27 years of experience.", None, []),
+ "pb-heating": ("P & B Heating & Air Conditioning", "hvac", "Family-owned heating and cooling since 1970.", "hvac_tech", ["Heating", "Air conditioning", "Ductless mini-splits", "Ductwork"], "Residential and commercial service.", None, []),
+ "klein-contracting": ("Klein Contracting", "roof", "Roofing, siding and masonry on Long Island.", "siding", ["Roof repair", "Siding", "Masonry", "Gutters", "Skylights"], "Serving Nassau and Suffolk counties.", None, []),
+ "city2construction": ("City2Construction", "roof", "Roofing, masonry and sidewalks in the Bronx.", "metal_roof", ["Roof replacement", "Waterproofing", "Sidewalks and concrete", "Masonry"], "Roofing, masonry and waterproofing in the Bronx.", None, []),
+ "6d-construction": ("6D Construction", "roof", "Roofing and chimneys in Westchester.", "hero", ["Roof repair", "Roof replacement", "Chimney repair", "Gutters", "Masonry"], "More than 15 years of experience.", None, []),
+ "g-and-v-roofing": ("G & V Roofing", "roof", "Roofing and siding in Merrick.", "roof", ["Roof repair", "Roof replacement", "Commercial roofing", "Siding", "Gutters"], "More than 50 years of hands-on experience.", None, []),
+ "winslow-hvac": ("Winslow HVAC Solutions", "hvac", "Heating and cooling in the Hudson Valley since 1984.", "hvac_tech", ["Heating", "Air conditioning", "Heat pumps", "Boilers and water heaters", "Drain and sewer"], "A third-generation family business.", None, []),
+ "revive-remodeling": ("Revive Remodeling & Restoring", "remodel", "Remodeling and mini-splits in Yorktown Heights.", "bath", ["Kitchen remodeling", "Bathroom remodeling", "Basement remodeling", "Ductless mini-splits"], "Remodeling and ductless heating and cooling.", None, []),
+ "roof-works-nj": ("Roof Works", "roof", "Roofing and siding in Middletown.", "roof", ["Residential roofing", "Commercial roofing", "Siding", "Gutters"], "30 years of combined experience.", None, []),
+ "jersey-craft-asphalt": ("Jersey Craft Asphalt", "mason", "Asphalt paving in Fair Lawn since 1982.", "pavers", ["Asphalt driveways", "Parking lots", "Sealcoating", "Asphalt repair"], "Driveways, parking lots and sealcoating.", None, []),
+ "luxury-rebuilding": ("Luxury Rebuilding", "roof", "Roofing and siding in Montclair.", "siding", ["Roof repair", "Roof replacement", "Flat roofs", "Siding", "Gutters"], "Roofing, siding and gutters in North Jersey.", None, []),
+ "focus-on-construction": ("Focus On Construction", "roof", "Roofing, chimneys and siding in Fort Lee.", "hero", ["Roof repair", "Flat roofs", "Chimney repair", "Siding", "Masonry"], "More than 6 years of experience.", None, []),
+ "rupcoe-plumbing": ("RupCoe Plumbing, Heating & Air", "plumb", "Plumbing, heating and air since 1985.", "boiler", ["Plumbing", "Heating", "Air conditioning", "Boilers and water heaters", "Generators"], "Locally owned and operated since 1985.", None, []),
+ "queen-b-plumbing": ("Queen B Plumbing Heating Cooling", "plumb", "Plumbing, heating and cooling in Warren.", "boiler", ["Plumbing", "Heating", "Air conditioning", "Boilers and water heaters", "Drain and sewer"], "Woman-owned. More than 40 years of combined experience.", None, []),
+ "gugliocciello-masonry": ("Gugliocciello Masonry", "mason", "Fourth-generation masonry in Toms River.", "stone", ["Masonry", "Driveways and patios", "Retaining walls", "Sidewalks and concrete"], "A fourth-generation family business.", None, []),
+ "aa-home-design": ("A & A Home Design", "mason", "Driveways, patios and stonework in Bridgewater.", "pavers", ["Asphalt driveways", "Driveways and patios", "Retaining walls", "Decks", "Residential fencing"], "More than 20 years of experience.", None, []),
 }
 assert set(rows) <= set(P), set(rows) - set(P)
 STEPS = [

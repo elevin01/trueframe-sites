@@ -1,0 +1,93 @@
+{
+  "slug": "eastland-masonry",
+  "mockup": true,
+  "business": {
+    "name": "Eastland Masonry",
+    "short": "Eastland Masonry",
+    "city": "Lindenhurst",
+    "state": "NY",
+    "phone": "(631) 592-9284",
+    "phoneHref": "+16315929284",
+    "address": "Lindenhurst, NY"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Patios, driveways and stoops in Lindenhurst.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "More than 20 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Driveways and patios",
+      "text": "Paver driveways, patios and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Stoops and walkways",
+      "text": "Steps, stoops and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Retaining walls",
+      "text": "Walls that hold the grade and look right.",
+      "image": "stone"
+    },
+    {
+      "name": "Outdoor kitchens",
+      "text": "Built-in grills, counters and seating.",
+      "image": "pavers"
+    },
+    {
+      "name": "Pool decks",
+      "text": "Paver decks around the pool.",
+      "image": "pavers"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Retaining walls",
+      "image": "stone"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Driveways and patios",
+    "Stoops and walkways",
+    "Retaining walls",
+    "Outdoor kitchens",
+    "Pool decks",
+    "Something else"
+  ]
+}
