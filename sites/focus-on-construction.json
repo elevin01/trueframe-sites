@@ -1,0 +1,101 @@
+{
+  "slug": "focus-on-construction",
+  "mockup": true,
+  "business": {
+    "name": "Focus On Construction",
+    "short": "Focus On Construction",
+    "city": "Fort Lee",
+    "state": "NJ",
+    "phone": "(201) 667-5663",
+    "phoneHref": "+12016675663",
+    "address": "Fort Lee, NJ"
+  },
+  "theme": {
+    "ink": "#1f2326",
+    "accent": "#a8322a",
+    "surface": "#f1f1f0",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Roofing, chimneys and siding in Fort Lee.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "hero",
+    "note": "More than 6 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Roof repair",
+      "text": "Leaks and damaged roofing fixed.",
+      "image": "hero"
+    },
+    {
+      "name": "Flat roofs",
+      "text": "Flat and low-slope roofing.",
+      "image": "roof"
+    },
+    {
+      "name": "Chimney repair",
+      "text": "Chimney repairs and flashing.",
+      "image": "stone"
+    },
+    {
+      "name": "Siding",
+      "text": "New siding and siding repair.",
+      "image": "siding"
+    },
+    {
+      "name": "Masonry",
+      "text": "Steps, walls and stonework.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Flat roofs",
+      "image": "roof"
+    },
+    {
+      "title": "Chimney repair",
+      "image": "stone"
+    },
+    {
+      "title": "Siding",
+      "image": "siding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Roof repair",
+    "Flat roofs",
+    "Chimney repair",
+    "Siding",
+    "Masonry",
+    "Something else"
+  ]
+}

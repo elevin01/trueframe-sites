@@ -1,0 +1,101 @@
+{
+  "slug": "rupcoe-plumbing",
+  "mockup": true,
+  "business": {
+    "name": "RupCoe Plumbing, Heating & Air",
+    "short": "RupCoe Plumbing, Heating & Air",
+    "city": "South Plainfield",
+    "state": "NJ",
+    "phone": "(908) 259-4326",
+    "phoneHref": "+19082594326",
+    "address": "South Plainfield, NJ"
+  },
+  "theme": {
+    "ink": "#12283a",
+    "accent": "#0e7c86",
+    "surface": "#eef4f5",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Plumbing, heating and air since 1985.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "boiler",
+    "note": "Locally owned and operated since 1985."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Plumbing",
+      "text": "Repairs, fixtures and new lines.",
+      "image": "bath"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Boilers and water heaters",
+      "text": "Installs and replacements.",
+      "image": "boiler"
+    },
+    {
+      "name": "Generators",
+      "text": "Backup power for your home.",
+      "image": "panel"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Plumbing",
+      "image": "bath"
+    },
+    {
+      "title": "Heating",
+      "image": "hvac_tech"
+    },
+    {
+      "title": "Air conditioning",
+      "image": "ac_unit"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Plumbing",
+    "Heating",
+    "Air conditioning",
+    "Boilers and water heaters",
+    "Generators",
+    "Something else"
+  ]
+}

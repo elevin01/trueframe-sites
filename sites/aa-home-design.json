@@ -1,0 +1,101 @@
+{
+  "slug": "aa-home-design",
+  "mockup": true,
+  "business": {
+    "name": "A & A Home Design",
+    "short": "A & A Home Design",
+    "city": "Bridgewater",
+    "state": "NJ",
+    "phone": "(201) 243-4668",
+    "phoneHref": "+12012434668",
+    "address": "Bridgewater, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Driveways, patios and stonework in Bridgewater.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "More than 20 years of experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Asphalt driveways",
+      "text": "New asphalt driveways and repaving.",
+      "image": "hero"
+    },
+    {
+      "name": "Driveways and patios",
+      "text": "Paver driveways, patios and walkways.",
+      "image": "pavers"
+    },
+    {
+      "name": "Retaining walls",
+      "text": "Walls that hold the grade and look right.",
+      "image": "stone"
+    },
+    {
+      "name": "Decks",
+      "text": "New decks and deck rebuilds.",
+      "image": "deck"
+    },
+    {
+      "name": "Residential fencing",
+      "text": "Wood, chain link, steel and aluminum fences.",
+      "image": "fence"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Asphalt driveways",
+      "image": "hero"
+    },
+    {
+      "title": "Retaining walls",
+      "image": "stone"
+    },
+    {
+      "title": "Decks",
+      "image": "deck"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Asphalt driveways",
+    "Driveways and patios",
+    "Retaining walls",
+    "Decks",
+    "Residential fencing",
+    "Something else"
+  ]
+}

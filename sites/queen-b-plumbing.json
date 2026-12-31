@@ -1,0 +1,101 @@
+{
+  "slug": "queen-b-plumbing",
+  "mockup": true,
+  "business": {
+    "name": "Queen B Plumbing Heating Cooling",
+    "short": "Queen B Plumbing Heating Cooling",
+    "city": "Warren",
+    "state": "NJ",
+    "phone": "(908) 633-1333",
+    "phoneHref": "+19086331333",
+    "address": "Warren, NJ"
+  },
+  "theme": {
+    "ink": "#12283a",
+    "accent": "#0e7c86",
+    "surface": "#eef4f5",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Plumbing, heating and cooling in Warren.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "boiler",
+    "note": "Woman-owned. More than 40 years of combined experience."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Plumbing",
+      "text": "Repairs, fixtures and new lines.",
+      "image": "bath"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    },
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Boilers and water heaters",
+      "text": "Installs and replacements.",
+      "image": "boiler"
+    },
+    {
+      "name": "Drain and sewer",
+      "text": "Drain cleaning, camera inspections and sewer lines.",
+      "image": "bath"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Plumbing",
+      "image": "bath"
+    },
+    {
+      "title": "Heating",
+      "image": "hvac_tech"
+    },
+    {
+      "title": "Air conditioning",
+      "image": "ac_unit"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Plumbing",
+    "Heating",
+    "Air conditioning",
+    "Boilers and water heaters",
+    "Drain and sewer",
+    "Something else"
+  ]
+}

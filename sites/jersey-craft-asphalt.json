@@ -1,0 +1,87 @@
+{
+  "slug": "jersey-craft-asphalt",
+  "mockup": true,
+  "business": {
+    "name": "Jersey Craft Asphalt",
+    "short": "Jersey Craft Asphalt",
+    "city": "Fair Lawn",
+    "state": "NJ",
+    "phone": "(201) 694-4509",
+    "phoneHref": "+12016944509",
+    "address": "Fair Lawn, NJ"
+  },
+  "theme": {
+    "ink": "#2a2522",
+    "accent": "#8a5a2b",
+    "surface": "#f3f1ee",
+    "headingFont": "Archivo",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Asphalt paving in Fair Lawn since 1982.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "pavers",
+    "note": "Driveways, parking lots and sealcoating."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Asphalt driveways",
+      "text": "New asphalt driveways and repaving.",
+      "image": "hero"
+    },
+    {
+      "name": "Parking lots",
+      "text": "Paving and repair for commercial lots.",
+      "image": "pavers"
+    },
+    {
+      "name": "Sealcoating",
+      "text": "Sealcoating and crack filling for asphalt.",
+      "image": "hero"
+    },
+    {
+      "name": "Asphalt repair",
+      "text": "Patching and resurfacing.",
+      "image": "stone"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Asphalt driveways",
+      "image": "hero"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Asphalt driveways",
+    "Parking lots",
+    "Sealcoating",
+    "Asphalt repair",
+    "Something else"
+  ]
+}

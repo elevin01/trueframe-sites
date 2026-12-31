@@ -1,0 +1,87 @@
+{
+  "slug": "long-island-hvac",
+  "mockup": true,
+  "business": {
+    "name": "Long Island HVAC",
+    "short": "Long Island HVAC",
+    "city": "Bohemia",
+    "state": "NY",
+    "phone": "(631) 821-5246",
+    "phoneHref": "+16318215246",
+    "address": "Bohemia, NY"
+  },
+  "theme": {
+    "ink": "#0f2a3d",
+    "accent": "#1d6fd1",
+    "surface": "#eef3f7",
+    "headingFont": "Manrope",
+    "bodyFont": "Public Sans",
+    "accentInk": "#ffffff"
+  },
+  "hero": {
+    "headline": "Heating and cooling in Bohemia.",
+    "sub": "Call or send a few details for an estimate.",
+    "image": "ac_unit",
+    "note": "Heating and cooling for Long Island homes."
+  },
+  "cta": "Get an estimate",
+  "ctaShort": "Get an estimate",
+  "estimateText": "Send a few details and we will get back to you.",
+  "services": [
+    {
+      "name": "Air conditioning",
+      "text": "Central air and ductless systems.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Ductless mini-splits",
+      "text": "Heating and cooling for rooms without ducts.",
+      "image": "minisplit"
+    },
+    {
+      "name": "Heat pumps",
+      "text": "High-efficiency heating and cooling in one system.",
+      "image": "ac_unit"
+    },
+    {
+      "name": "Heating",
+      "text": "Furnace and boiler installs, repair and service.",
+      "image": "hvac_tech"
+    }
+  ],
+  "projectsTitle": "Our work",
+  "servicesTitle": "What we do",
+  "projects": [
+    {
+      "title": "Ductless mini-splits",
+      "image": "minisplit"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Call or send the form",
+      "text": "Tell us about the job."
+    },
+    {
+      "name": "We take a look",
+      "text": "We see the job and answer questions."
+    },
+    {
+      "name": "Your estimate",
+      "text": "A clear price before work starts."
+    },
+    {
+      "name": "The work",
+      "text": "Done, cleaned up and checked with you."
+    }
+  ],
+  "reviews": [],
+  "areas": [],
+  "projectTypes": [
+    "Air conditioning",
+    "Ductless mini-splits",
+    "Heat pumps",
+    "Heating",
+    "Something else"
+  ]
+}
