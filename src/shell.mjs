@@ -38,16 +38,20 @@ const CHROME = {
 /**
  * One full HTML page.
  *   d       the site's JSON
- *   ctx     { base: path to dist/, root: path to this site's homepage ("" on the homepage itself), agency }
+ *   ctx     { base: path to dist/, root: path to this site's homepage ("" on the homepage itself), agency,
+ *             path: this page's own path within the site, such as "services/" }
  *   p       { title, description, ogTitle, ogDescription, image, jsonLd, nav, cta: {href, label}, body, script, footer }
  * nav is a list of { href, label, current, key }. `key` keeps that link visible in the header on phones.
  */
-export function page(d, { base, root = "", agency }, p) {
+export function page(d, { base, root = "", path = "", agency }, p) {
   const b = d.business;
   const t = d.theme;
   const c = CHROME[d.kind || "contractor"];
-  const sample = d.demo || d.mockup;
-  const offer = `${base}${c.offer}`;
+  const sample = d.demo || d.mockup || d.preview;
+  // Client sites are built on their own, away from the offer pages, so their links to us are full addresses.
+  const offer = d.client ? `https://${agency.domain}/${c.offer}` : `${base}${c.offer}`;
+  const url = d.live && `https://${d.live.domain}/${path}`;
+  const shareImage = `${d.live ? `https://${d.live.domain}/` : base}img/${p.image || d.hero.image}-1200.jpg`;
   const multi = !!d.pages;
   const home = root || (multi ? "./" : c.medical ? "#main" : "#top");
   const tel = `<a class="phone" href="tel:${b.phoneHref}">${esc(b.phone)}</a>`;
@@ -65,7 +69,10 @@ export function page(d, { base, root = "", agency }, p) {
 ${sample ? '<meta name="robots" content="noindex">' : ""}
 <meta property="og:title" content="${esc(p.ogTitle || p.title)}">
 <meta property="og:description" content="${esc(p.ogDescription || p.description)}">
-<meta property="og:image" content="${base}img/${p.image || d.hero.image}-1200.jpg">
+<meta property="og:image" content="${shareImage}">${url ? `
+<meta property="og:url" content="${url}">
+<link rel="canonical" href="${url}">` : ""}${d.client ? `
+<link rel="icon" href="${base}favicon.svg" type="image/svg+xml">` : ""}
 ${fontLink(t)}
 <link rel="stylesheet" href="${base}foundation.css">
 <link rel="stylesheet" href="${base}contractor.css">
@@ -73,7 +80,7 @@ ${c.css.map((f) => `<link rel="stylesheet" href="${base}${f}">`).join("\n")}
 ${multi ? `<link rel="stylesheet" href="${base}pages.css">
 <script type="speculationrules">{"prerender":[{"where":{"selector_matches":"a[href$='/']"},"eagerness":"moderate"}]}</script>` : ""}
 <style>:root{--ink:${t.ink};--accent:${t.accent};--accent-ink:${t.accentInk};--surface:${t.surface};--font-head:"${t.headingFont}",system-ui,sans-serif;--font-body:"${t.bodyFont}",system-ui,sans-serif}</style>
-${p.jsonLd ? `<script type="application/ld+json">${JSON.stringify(p.jsonLd)}</script>` : ""}
+${p.jsonLd ? `<script type="application/ld+json">${JSON.stringify(url ? { ...p.jsonLd, url, image: shareImage } : p.jsonLd).replace(/</g, "\\u003c")}</script>` : ""}
 </head>
 <body${[d.kind, multi && "multi"].some(Boolean) ? ` class="${[d.kind, multi && "multi"].filter(Boolean).join(" ")}"` : ""}>
 ${c.medical || multi ? '<a class="skip" href="#main">Skip to main content</a>' : ""}
@@ -82,6 +89,8 @@ ${
     ? `<aside class="demo-bar" aria-label="About ${c.about}">This is a demo site by <a href="${offer}">${esc(agency.name)}</a>. ${esc(b.name)} is a fictional ${c.bar} and the ${c.phones} not in service.</aside>`
     : d.mockup
     ? `<aside class="demo-bar" aria-label="About this sample">A homepage mockup made by <a href="${offer}">${esc(agency.name)}</a> for ${esc(b.name)}. Not the ${c.owner} official site. Photos are placeholders.</aside>`
+    : d.preview
+    ? `<aside class="demo-bar" aria-label="About this preview">A preview of the new ${esc(b.name)} website. It is not live yet, and the form does not send.</aside>`
     : ""
 }
 <header class="site-header">
@@ -111,7 +120,7 @@ ${p.body}
 <footer class="site-footer">
   <div class="wrap footer-row">
 ${p.footer}
-    <p${c.medical ? "" : ' class="fine"'}>Website by <a href="${offer}">${esc(agency.name)}</a></p>
+    <p${c.medical ? "" : ' class="fine"'}>${d.privacyPage ? `<a href="${root}privacy/">Privacy</a><br>` : ""}Website by <a href="${offer}">${esc(agency.name)}</a></p>
   </div>
 </footer>
 ${c.medical ? "" : `
@@ -130,7 +139,8 @@ ${c.medical ? "" : `
 </script>` : ""}${p.script ? `
 <script>
 ${p.script}
-</script>` : ""}
+</script>` : ""}${d.live && d.live.analyticsToken ? `
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${esc(d.live.analyticsToken)}"}'></script>` : ""}
 </body>
 </html>
 `;

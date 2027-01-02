@@ -17,7 +17,7 @@ export const AUDIENCES = [
       ["Copy written for you", "From one 30-minute call."],
       ["Estimate form", "Requests go to your inbox."],
       ["Click-to-call on every page"],
-      ["Local search basics", "Service-area pages and a Google profile check."],
+      ["Local search basics", "Your service areas on the site and a Google profile check."],
       ["Setup included", "Domain, hosting, SSL and analytics."]
     ],
     faqs: [["What do you need from me?", "One call, your logo and some job photos. Phone photos are fine."]]

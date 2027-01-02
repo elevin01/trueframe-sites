@@ -1,7 +1,7 @@
 // Inner pages of a multi-page medical site: services, providers, new patients, locations, book and accessibility.
 // They exist only when there is a sites/pages/<slug>.json file. No forms, for the reason given in medical.mjs.
 import { esc, img, hoursList, mapLink, page } from "./shell.mjs";
-import { carry, facts, photo, promises, footerLinks } from "./parts.mjs";
+import { sharedBase, carry, facts, photo, promises, footerLinks } from "./parts.mjs";
 
 export function medicalSite(d, { root = "", current = "" }) {
   const b = d.business;
@@ -45,11 +45,11 @@ export function medicalPages(d, { agency }) {
 
   const make = (path, p, body) => {
     const root = "../";
-    const base = "../../../";
+    const base = sharedBase(d, root);
     const site = medicalSite(d, { root, current: path });
     return {
       path,
-      html: page(d, { base, root, agency }, {
+      html: page(d, { base, root, path, agency }, {
         ...p,
         nav: site.nav,
         footer: site.footer,
@@ -74,7 +74,7 @@ export function medicalPages(d, { agency }) {
   return [
     make("services/", {
       title: `Services | ${b.name}`,
-      description: `Checkups, sick visits, long-term conditions and women's health in ${b.city} and Yonkers.`,
+      description: P.services.description || `${d.services.map((s) => s.name).join(", ")} in ${b.city}, ${b.state}.`,
       image: P.services.photo.image
     }, ({ base }) => `${title(P.services.title, esc(P.services.lede))}
 <div class="wrap card">
@@ -131,7 +131,7 @@ ${ask}`),
 
     make("locations/", {
       title: `Locations and hours | ${b.name}`,
-      description: `Addresses, hours, parking and step-free access for our ${b.city} and Yonkers offices.`,
+      description: P.locations.description || `Addresses, hours, parking and access for ${b.name}.`,
       image: P.locations.photo.image
     }, ({ base }) => `<section class="wrap lead-split">
   <div>
@@ -161,7 +161,7 @@ ${ask}`),
     ${hoursList(l.hours)}
   </div>`).join("\n  ")}
 </section>
-${d.demo || d.mockup ? `<p class="wrap after-call">On the finished site, a button here opens the practice's own online booking system or patient portal.</p>` : `<p class="wrap after-call"><a class="text-link" href="${esc(d.book.url)}">${esc(d.book.label)}</a></p>`}
+${d.demo || d.mockup || (d.preview && !d.book.url) ? `<p class="wrap after-call">On the finished site, a button here opens the practice's own online booking system or patient portal.</p>` : d.book.url ? `<p class="wrap after-call"><a class="text-link" href="${esc(d.book.url)}">${esc(d.book.label)}</a></p>` : ""}
 <section class="section section-tint opens">
   <div class="wrap two-col">
     <h2>${esc(P.book.otherTitle)}</h2>

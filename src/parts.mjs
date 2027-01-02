@@ -1,6 +1,9 @@
 // Small pieces shared by the inner pages of every kind of site. Styles are in static/pages.css.
 import { esc, img } from "./shell.mjs";
 
+// Path from an inner page to the shared files. Demos share them two folders up; a client site has its own copy.
+export const sharedBase = (d, root) => (d.client ? root : `${root}../../`);
+
 // A photo that travels between pages: the same `id` on two pages gives it the same view-transition-name.
 export const carry = (d, id, frame) => `<div class="shot carry" style="view-transition-name:shot-${d.slug}-${id}">${frame}</div>`;
 

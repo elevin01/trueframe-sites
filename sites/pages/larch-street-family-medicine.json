@@ -1,6 +1,7 @@
 {
   "services": {
     "title": "Services",
+    "description": "Checkups, sick visits, long-term conditions and women's health in White Plains and Yonkers.",
     "lede": "If you are not sure who to see, call us and we will point you to the right visit.",
     "items": [
       { "id": "checkups", "points": ["Yearly physicals for adults and children", "School, camp and work forms", "Flu, childhood and travel vaccines", "Blood tests, drawn in the office"] },
@@ -35,6 +36,7 @@
   },
   "locations": {
     "title": "Locations and hours",
+    "description": "Addresses, hours, parking and step-free access for our White Plains and Yonkers offices.",
     "photo": { "image": "clinic_entrance", "alt": "The step-free entrance to the White Plains office" },
     "details": [
       [["Getting there", "The office is a short walk from the White Plains Metro-North station."], ["Parking", "Free parking behind the building, with accessible spaces beside the door."], ["Getting in", "The entrance is step-free and the door opens with a button."]],

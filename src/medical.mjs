@@ -7,7 +7,7 @@ import { carry } from "./parts.mjs";
 
 export function renderMedical(d, { base = "../../", agency } = {}) {
   const b = d.business;
-  const sample = d.demo || d.mockup;
+  const sample = d.demo || d.mockup || (d.preview && !d.book.url);
   const tel = (o) => `<a href="tel:${o.phoneHref}">${esc(o.phone)}</a>`;
 
   const jsonLd = {
@@ -84,7 +84,7 @@ ${d.pages ? "" : `<section id="book" class="section">
     <div>
       <p class="lede">${esc(d.book.text)}</p>
       <p><a class="btn btn-primary btn-lg" href="tel:${b.phoneHref}">Call ${esc(b.phone)}</a></p>
-      ${sample ? `<p>On the finished site, a second button here opens the practice's own online booking system or patient portal.</p>` : `<p><a class="text-link" href="${esc(d.book.url)}">${esc(d.book.label)}</a></p>`}
+      ${sample ? `<p>On the finished site, a second button here opens the practice's own online booking system or patient portal.</p>` : d.book.url ? `<p><a class="text-link" href="${esc(d.book.url)}">${esc(d.book.label)}</a></p>` : ""}
     </div>
   </div>
 </section>
